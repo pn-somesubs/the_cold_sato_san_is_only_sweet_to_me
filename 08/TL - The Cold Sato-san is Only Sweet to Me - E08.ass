@@ -1,0 +1,414 @@
+[Script Info]
+Title: pn-SomeSubs - The Cold Sato-san is Only Sweet to Me
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Default Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:10.00,Default,KOHARU,0,0,0,,{\fs17\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever\pos(6,-5.67)}\N{\pos(20,1)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&}Umav\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Umav\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:00:06.37,0:00:08.03,Default,KOHARU,0,0,0,,Ne!
+Dialogue: 0,0:00:13.53,0:00:16.79,Default,KOHARU,0,0,0,,Ah, az kalsın başarıyordum.
+Dialogue: 0,0:00:16.79,0:00:18.91,Default,KOHARU,0,0,0,,Pekâlâ, bir kez daha!
+Dialogue: 0,0:00:18.91,0:00:19.50,Default,KOHARU,0,0,0,,Ha?
+Dialogue: 0,0:00:19.93,0:00:21.17,Default,KOHARU,0,0,0,,Sıfır mı?
+Dialogue: 0,0:00:21.17,0:00:24.38,Default,KOHARU,0,0,0,,Oynamak için daha fazla cana ihtiyacım var!
+Dialogue: 0,0:00:27.34,0:00:29.01,Default,SIGN,0,0,0,,{\p1\bord0\an8\shad0\c&HF3F4F1&\fad(187,1)\fscx107\fscy38\frz8.144\pos(322.5,156)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:00:27.34,0:00:29.01,Default,SIGN,0,0,0,,{\c&HD29AC5&\shad0\bord0\b1\an7\pos(235,175)\frz7.084\fad(187,1)}Oshio Sota sana bir\Ncan gönderdi.
+Dialogue: 0,0:00:27.83,0:00:29.01,Default,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:00:29.01,0:00:34.01,Default,KOHARU,0,0,0,,Ah, evet! Arkadaş listendeki oyunculara\Ncan gönderebiliyorsun.
+Dialogue: 0,0:00:36.55,0:00:40.23,Default,KOHARU,0,0,0,,Demek bu can Oshio-kun’dan geldi?
+Dialogue: 0,0:00:41.17,0:00:42.48,Default,KOHARU,0,0,0,,Bunu saklayacağım.
+Dialogue: 0,0:00:42.77,0:00:44.52,Default,SIGN,0,0,0,,{\fad(64,1)\shad0\fs32\c&HF8F4ED&\3c&H988E00&\pos(356,265)\frz4.881\bord0}Bilinmeyen Numara
+Dialogue: 0,0:00:43.48,0:00:44.50,Default,KOHARU,0,0,0,,Ne?!
+Dialogue: 0,0:00:46.53,0:00:48.24,Default,KOHARU,0,0,0,,Hop!
+Dialogue: 0,0:00:48.97,0:00:50.58,Default,KOHARU,0,0,0,,O-Oshio-kun?
+Dialogue: 0,0:00:51.55,0:00:52.24,Default,KOHARU,0,0,0,,Miyav?
+Dialogue: 0,0:00:52.89,0:00:54.83,Italics,MADOKA,0,0,0,,Üzgünüm, umduğun kişi ben değilim.
+Dialogue: 0,0:00:54.83,0:00:55.67,Default,KOHARU,0,0,0,,Ne?!
+Dialogue: 0,0:00:55.67,0:00:58.27,Italics,MADOKA,0,0,0,,Telefonla konuşmak için sözleştiğimizi unuttun mu?
+Dialogue: 0,0:00:58.27,0:00:59.99,Italics,MADOKA,0,0,0,,Beni daha ne kadar bekleteceksin?
+Dialogue: 0,0:00:59.99,0:01:01.50,Default,KOHARU,0,0,0,,M-Madoka-chan!
+Dialogue: 0,0:01:01.67,0:01:03.19,Default,KOHARU,0,0,0,,D-Doğru ya!
+Dialogue: 0,0:01:03.19,0:01:05.50,Default,KOHARU,0,0,0,,Oyuna kendimi fazla kaptırmışım...
+Dialogue: 0,0:01:05.50,0:01:07.51,Default,KOHARU,0,0,0,,Özür dilerim! Hemen çıkıyorum!
+Dialogue: 0,0:01:08.01,0:01:10.51,Italics,MADOKA,0,0,0,,S-Sen var ya...
+Dialogue: 0,0:01:10.76,0:01:12.06,Default,KOHARU,0,0,0,,Ha?
+Dialogue: 0,0:01:15.51,0:01:16.74,Default,KOHARU,0,0,0,,Hayır!
+Dialogue: 0,0:01:16.74,0:01:20.33,Default,KOHARU,0,0,0,,Madoka-chan, ne kadar sapıksın!
+Dialogue: 0,0:01:18.45,0:01:21.02,Italics Top,MADOKA,0,0,0,,Asıl bunu ben söylemeliyim, aptal!
+Dialogue: 1,0:02:51.15,0:02:55.65,Default,SIGN,0,0,0,,{\fad(527,471)\fnArial\fs16\bord1\shad1\c&H3CAB77&\4c&HFFF5FF&\3c&HFFF5FF&\pos(160,269)}8. Bölüm
+Dialogue: 0,0:02:51.15,0:02:55.65,Default,SIGN,0,0,0,,{\fad(527,471)\p1\bord0\an8\shad0\c&HF77BE7&\frz359.9\fscx28\fscy2\pos(160.5,272)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:02:51.15,0:02:55.65,Default,SIGN,0,0,0,,{\fad(527,471)\fnArial\fs20\bord1\shad1\c&H3CAB77&\4c&HFFF5FF&\3c&HFFF5FF&\pos(198.667,344.667)}Sana Âşık Olmaktan Kendimi Alamıyorum
+Dialogue: 0,0:02:51.15,0:02:55.65,Default,SIGN,0,0,0,,{\fad(527,471)\p1\bord0\an8\shad0\c&HF77BE7&\frz359.9\fscx121\fscy2\pos(161.5,349)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 0,0:02:53.40,0:02:55.28,Italics Top,KOHARU,0,0,0,,Kusura bakma, Madoka-chan.
+Dialogue: 0,0:02:55.28,0:02:57.91,Default Top,MADOKA,0,0,0,,Bari saçını kurut!
+Dialogue: 0,0:02:57.91,0:03:00.69,Default,MADOKA,0,0,0,,Tamam, yaz mevsimindeyiz ama\Nyine de soğuk alabilirsin.
+Dialogue: 0,0:03:00.69,0:03:02.30,Italics,KOHARU,0,0,0,,Ben iyiyim.
+Dialogue: 0,0:03:02.30,0:03:05.98,Italics,KOHARU,0,0,0,,Canım bitene kadar sıcak banyoda oyun oynuyordum.
+Dialogue: 0,0:03:05.98,0:03:07.00,Default,MADOKA,0,0,0,,Can mı?
+Dialogue: 0,0:03:07.00,0:03:07.67,Italics,KOHARU,0,0,0,,Aynen.
+Dialogue: 0,0:03:07.67,0:03:12.32,Italics,KOHARU,0,0,0,,Canın olduğu sürece \Noynayabiliyorsun ama benimkiler bitti.
+Dialogue: 0,0:03:12.32,0:03:14.17,Italics,KOHARU,0,0,0,,Ama biri bana daha fazla can gönderdi!
+Dialogue: 0,0:03:14.17,0:03:15.80,Italics,KOHARU,0,0,0,,Sence kim gönderdi!
+Dialogue: 0,0:03:15.80,0:03:17.52,Default,MADOKA,0,0,0,,Peki, sonra konuşuruz.
+Dialogue: 0,0:03:17.52,0:03:18.93,Italics,KOHARU,0,0,0,,B-Bekle! Neden?!
+Dialogue: 0,0:03:18.93,0:03:21.10,Italics,KOHARU,0,0,0,,Daha doğru dürüst konuşmadık bile!
+Dialogue: 0,0:03:21.10,0:03:22.18,Default,MADOKA,0,0,0,,Tabii ki o çocuk gönderdi, değil mi?
+Dialogue: 0,0:03:22.18,0:03:24.68,Italics,KOHARU,0,0,0,,"O çocuk" değil! Oshio-kun gönderdi!
+Dialogue: 0,0:03:24.68,0:03:27.01,Default,MADOKA,0,0,0,,Gördün mü? İşte o çocuk.
+Dialogue: 0,0:03:27.01,0:03:28.44,Italics,KOHARU,0,0,0,,Off.
+Dialogue: 0,0:03:30.57,0:03:32.34,Italics,MADOKA,0,0,0,,Neye gülüyorsun?
+Dialogue: 0,0:03:32.34,0:03:34.40,Default,KOHARU,0,0,0,,Sadece çok eğleniyorum.
+Dialogue: 0,0:03:34.40,0:03:38.01,Default,KOHARU,0,0,0,,Başka bir kızla böyle konuşmak\Nilk kez başıma geliyor.
+Dialogue: 0,0:03:38.01,0:03:39.07,Italics,MADOKA,0,0,0,,Peki.
+Dialogue: 0,0:03:39.34,0:03:43.08,Default,KOHARU,0,0,0,,Madoka-chan, böyle konuştuğum\Nilk kız olduğun için çok mutluyum.
+Dialogue: 0,0:03:43.08,0:03:46.92,Italics,MADOKA,0,0,0,,S-Seni saf çapkın.
+Dialogue: 0,0:03:46.92,0:03:50.08,Italics,MADOKA,0,0,0,,Öyle şeyleri herkese\Nsöyleyip durma.
+Dialogue: 0,0:03:50.08,0:03:51.22,Italics,MADOKA,0,0,0,,Özellikle de erkeklere!
+Dialogue: 0,0:03:51.22,0:03:52.70,Default,KOHARU,0,0,0,,Ha? Neden?
+Dialogue: 0,0:03:52.70,0:03:57.34,Default,MADOKA,0,0,0,,Ciddi misin? Şu üniversiteli havalı tiplerin\Nseni çevrelediği zamanı hatırlasana.
+Dialogue: 0,0:03:57.34,0:04:01.01,Default,MADOKA,0,0,0,,Bir daha onlar gibi erkeklerle\N uğraşmak istemezsin, değil mi?
+Dialogue: 0,0:04:01.01,0:04:03.17,Default,KOHARU,0,0,0,,Ah, evet. Öyle bir şey olmuştu.
+Dialogue: 0,0:04:03.17,0:04:05.52,Italics,MADOKA,0,0,0,,Ne? O zaman ödün kopmuştu.
+Dialogue: 0,0:04:05.52,0:04:08.57,Default,KOHARU,0,0,0,,Ama sonra... Oshio-kun imdadıma yetişti!
+Dialogue: 0,0:04:08.57,0:04:09.78,Default,MADOKA,0,0,0,,Ne?
+Dialogue: 0,0:04:09.78,0:04:11.62,Default,KOHARU,0,0,0,,Orada Oshio-kun.
+Dialogue: 0,0:04:11.62,0:04:14.53,Default,KOHARU,0,0,0,,O kadar hayranlık uyandırıcıydı ki!
+Dialogue: 0,0:04:15.48,0:04:17.40,Default,MADOKA,0,0,0,,Ne diyeceğimi bile bilmiyorum.
+Dialogue: 0,0:04:17.74,0:04:19.33,Default,MADOKA,0,0,0,,Neyse, şu anki hâline bakılırsa.
+Dialogue: 0,0:04:19.33,0:04:22.20,Default,MADOKA,0,0,0,,Sonrasında başın bir daha \Nbelaya girmemiş gibi görünüyor.
+Dialogue: 0,0:04:22.20,0:04:24.71,Italics,KOHARU,0,0,0,,Aslında başımız yine derde girdi!
+Dialogue: 0,0:04:24.71,0:04:25.41,Default,MADOKA,0,0,0,,Ne?!
+Dialogue: 0,0:04:25.41,0:04:30.43,Italics,KOHARU,0,0,0,,Yüzme bilmiyorum, bu yüzden\N Oshio-kun bana öğretmeyi teklif etti...
+Dialogue: 0,0:04:31.00,0:04:32.13,Flashback,SHIZUKU,0,0,0,,Hoppala!
+Dialogue: 0,0:04:40.63,0:04:43.39,Flashback,KOHARU,0,0,0,,Y-Yapabiliyor muyum, Oshio-kun?
+Dialogue: 0,0:04:43.39,0:04:45.40,Flashback,SOTA,0,0,0,,Evet, yapıyorsun! Aferin!
+Dialogue: 0,0:04:45.40,0:04:46.97,Flashback,SOTA,0,0,0,,Pekâlâ, şimdi bırakıyorum.
+Dialogue: 0,0:04:46.97,0:04:47.93,Flashback,KOHARU,0,0,0,,Ha? Ne?
+Dialogue: 0,0:05:02.02,0:05:03.21,Flashback,KOHARU,0,0,0,,Oshio-kun?
+Dialogue: 0,0:05:03.21,0:05:05.08,Flashback,SOTA,0,0,0,,B-Biraz fazla oldu...
+Dialogue: 0,0:05:08.95,0:05:10.54,Flashback,KOHARU,0,0,0,,O-Oshio-kun!
+Dialogue: 0,0:05:10.54,0:05:12.26,Flashback,KOHARU,0,0,0,,Öyle şeyler yapamazsın!
+Dialogue: 0,0:05:12.26,0:05:13.03,Flashback,SOTA,0,0,0,,Ne?
+Dialogue: 0,0:05:14.46,0:05:17.30,Flashback,SOTA,0,0,0,,Şey, yani, bilerek yapmıyorum...
+Dialogue: 0,0:05:17.30,0:05:20.16,Flashback,SOTA,0,0,0,,Yani sana öyle bakmak istemiyorum.
+Dialogue: 0,0:05:22.52,0:05:24.31,Flashback,KOHARU,0,0,0,,O-O-O-O-Oshio-kun!
+Dialogue: 0,0:05:24.31,0:05:27.31,Flashback,KOHARU,0,0,0,,İ-İnsanların önünde öyle şeyler yapamazsın!
+Dialogue: 0,0:05:27.31,0:05:27.97,Flashback,SOTA,0,0,0,,Ne?
+Dialogue: 0,0:05:30.48,0:05:32.58,Flashback,KOHARU,0,0,0,,Hayır! Öyle yapmamalısın!
+Dialogue: 0,0:05:32.58,0:05:34.99,Flashback,KOHARU,0,0,0,,Böyle şeylerin bir yeri ve zamanı var!
+Dialogue: 0,0:05:34.99,0:05:37.23,Flashback,SOTA,0,0,0,,Gerçekten neden bahsettiğini hiç anlamıyorum!
+Dialogue: 0,0:05:37.23,0:05:41.60,Flashback,KOHARU,0,0,0,,B-Bacağıma ve kalçama\Ndokunup duruyordun, değil mi?
+Dialogue: 0,0:05:41.60,0:05:43.24,Flashback,KOHARU,0,0,0,,Öyle şeyler yapmamalısın!
+Dialogue: 0,0:05:43.87,0:05:45.49,Flashback,SOTA,0,0,0,,N-Ne?!
+Dialogue: 0,0:05:49.31,0:05:50.73,Flashback,KOHARU,0,0,0,,Hey, bu da ne...
+Dialogue: 0,0:05:50.73,0:05:52.35,Flashback,SOTA,0,0,0,,O bir denizanası.
+Dialogue: 0,0:05:52.35,0:05:54.91,Flashback,KOHARU,0,0,0,,Demek bana dokunan şey...
+Dialogue: 0,0:05:54.91,0:05:56.50,Flashback,SOTA,0,0,0,,Bu denizanasıymış.
+Dialogue: 0,0:05:59.00,0:06:02.54,Flashback,KOHARU,0,0,0,,Ö-Özür dilerim! Tamamen yanlış anlamışım.
+Dialogue: 0,0:06:02.54,0:06:05.19,Flashback,SOTA,0,0,0,,S-Sorun değil ama iyi misin?
+Dialogue: 0,0:06:05.19,0:06:06.47,Flashback,SOTA,0,0,0,,Seni soktu mu?
+Dialogue: 0,0:06:06.47,0:06:08.26,Flashback,KOHARU,0,0,0,,Hayır, iyiyim.
+Dialogue: 0,0:06:08.26,0:06:10.27,Flashback,SOTA,0,0,0,,Oh, çok şükür.
+Dialogue: 0,0:06:10.27,0:06:13.02,Flashback,SOTA,0,0,0,,Babamı da uzun zaman önce bir denizanası sokmuştu.
+Dialogue: 0,0:06:13.91,0:06:18.22,Flashback,SOTA,0,0,0,,Sokulan yere sirke sürmenin iyi geldiğini duymuştuk, biz de üstüne bolca sirke dökmüştük.
+Dialogue: 0,0:06:18.22,0:06:20.94,Flashback,SOTA,0,0,0,,Ama çok canı yanmış gibi görünüyordu.\NHâlâ hatırlıyorum.
+Dialogue: 0,0:06:20.94,0:06:22.53,Flashback,KOHARU,0,0,0,,Öyle mi?
+Dialogue: 0,0:06:22.53,0:06:26.01,Flashback,SOTA,0,0,0,,Bugün bütün gün\Ngarip şeylerle karşılaşıyoruz.
+Dialogue: 0,0:06:26.78,0:06:29.05,Flashback,KOHARU,0,0,0,,B-Ben de öyle diyorum!
+Dialogue: 0,0:06:29.98,0:06:31.02,Flashback,KOHARU,0,0,0,,Bir dakika.
+Dialogue: 0,0:06:31.02,0:06:34.96,Flashback,KOHARU,0,0,0,,Yani beni de soksaydı,\Nüstüme sirke mi dökecektiniz?!
+Dialogue: 0,0:06:39.00,0:06:40.32,Flashback,KOHARU,0,0,0,,Daha fazla denizanası!
+Dialogue: 0,0:06:39.54,0:06:40.32,Flashback Top,SOTA,0,0,0,,Ha?
+Dialogue: 0,0:06:41.21,0:06:44.71,Flashback,KOHARU,0,0,0,,Bizi de sokacaklar!\NSirke tedavisi istemiyorum!
+Dialogue: 0,0:06:43.98,0:06:45.45,Flashback Top,SOTA,0,0,0,,Sato-san! Bir dakika!
+Dialogue: 0,0:06:45.45,0:06:47.02,Flashback,SOTA,0,0,0,,Bana değiyorlar!
+Dialogue: 0,0:06:48.04,0:06:51.72,Flashback,SOTA,0,0,0,,S-Sato-san!
+Dialogue: 0,0:06:53.64,0:06:54.74,Default,MADOKA,0,0,0,,Ne kadar aptalca.
+Dialogue: 0,0:06:54.74,0:06:55.96,Italics,KOHARU,0,0,0,,Çok acımasızsın!
+Dialogue: 0,0:06:55.96,0:06:59.39,Default,MADOKA,0,0,0,,Birinin ilişkisini ballandıra ballandıra anlatmasını\Ndinlemekten daha sinir bozucu bir şey yok.
+Dialogue: 0,0:06:59.39,0:07:01.42,Italics,KOHARU,0,0,0,,Ballandıra ballandıra anlatmıyorum ki!
+Dialogue: 0,0:07:01.42,0:07:04.15,Default,MADOKA,0,0,0,,Peki, başka ne olabilir ki?
+Dialogue: 0,0:07:04.15,0:07:05.60,Default,MADOKA,0,0,0,,Öyle değil mi, Leo?
+Dialogue: 0,0:07:06.64,0:07:09.51,Default,KOHARU,0,0,0,,P-Peki ya sen, Madoka-chan?
+Dialogue: 0,0:07:09.51,0:07:10.94,Italics,MADOKA,0,0,0,,Ha? Benim neyim?
+Dialogue: 0,0:07:10.94,0:07:15.44,Default,KOHARU,0,0,0,,Biz ayrılırken Ren-kun yanımızda değildi.
+Dialogue: 0,0:07:15.44,0:07:19.16,Italics,KOHARU,0,0,0,,Acaba neden bizimle değildi?
+Dialogue: 0,0:07:23.04,0:07:23.79,Default,SIGN,0,0,0,,{\fs30\t(0,3920,\fs20)\blur0.5\fnComic Sans MS\b1\bord0\shad0\c&H4F5776&\frx8\fry0\move(426.67,262.67,446,225.33,27,3817)}Ren
+Dialogue: 0,0:07:23.04,0:07:23.79,Default,SIGN,0,0,0,,{\fs30\t(0,3920,\fs20)\blur0.5\fnComic Sans MS\b0\bord0\shad0\c&H598189&\frx8\fry0\move(289.33,260,344.67,223.33,27,3567)}Madoka
+Dialogue: 0,0:07:25.75,0:07:27.53,Default,KOHARU,0,0,0,,Ah? Yoksa kızardın mı?
+Dialogue: 0,0:07:27.53,0:07:29.48,Default,KOHARU,0,0,0,,Ne gizem ama, değil mi Leo?
+Dialogue: 0,0:07:30.00,0:07:32.56,Italics,MADOKA,0,0,0,,H-Her neyse. Hiçbir şey olmadı.
+Dialogue: 0,0:07:32.56,0:07:33.46,Default,KOHARU,0,0,0,,Yalan söylüyorsun!
+Dialogue: 0,0:07:33.46,0:07:35.34,Default,KOHARU,0,0,0,,Yüzünden belli, kesin bir şey olmuş!
+Dialogue: 0,0:07:35.58,0:07:37.17,Italics,KOHARU,0,0,0,,Sadece benim anlatmam haksızlık!
+Dialogue: 0,0:07:37.17,0:07:39.60,Italics,KOHARU,0,0,0,,Ben de senin aşk hayatını\Ndinlemek istiyorum, Madoka-chan!
+Dialogue: 0,0:07:39.97,0:07:43.56,Default,MADOKA,0,0,0,,Vay canına, benimle ne çabuk samimi oldun, ha?
+Dialogue: 0,0:07:43.56,0:07:45.65,Default,KOHARU,0,0,0,,Bu! Bu!
+Dialogue: 0,0:07:45.65,0:07:46.97,Default,MADOKA,0,0,0,,Kes sesini!
+Dialogue: 0,0:07:46.97,0:07:48.59,Default,MADOKA,0,0,0,,Ben senin gibi ilişkimi\Növüp durmak için.
+Dialogue: 0,0:07:48.59,0:07:50.03,Default,MADOKA,0,0,0,,Bahane aramıyorum!
+Dialogue: 0,0:07:50.03,0:07:51.46,Default,KOHARU,0,0,0,,Tabii ki!
+Dialogue: 0,0:07:51.46,0:07:55.12,Default,KOHARU,0,0,0,,Oshio-kun dünyanın en yakışıklı\Nve en harika erkek arkadaşı!
+Dialogue: 0,0:07:55.42,0:07:58.95,Default,MADOKA,0,0,0,,Erkek arkadaşınla övünmende sorun yok ama... Bir dakika.
+Dialogue: 0,0:07:58.95,0:08:02.04,Default,MADOKA,0,0,0,,Kendinle övünecek hiçbir şeyin yok, öyle mi?
+Dialogue: 0,0:08:02.04,0:08:03.75,Italics,KOHARU,0,0,0,,Neden bu kadar acımasızsın?
+Dialogue: 0,0:08:03.75,0:08:07.26,Default,KOHARU,0,0,0,,Benim de kendimle övünebileceğim\Nbir iki özelliğim var!
+Dialogue: 0,0:08:07.26,0:08:10.88,Default,MADOKA,0,0,0,,Öyle mi? Hadi, anlat bakalım.
+Dialogue: 0,0:08:10.88,0:08:13.63,Default,KOHARU,0,0,0,,Ş-Şey.
+Dialogue: 0,0:08:13.72,0:08:15.63,Default,SIGN,0,0,0,,{\an8\fs22\shad0\bord0\c&H97939B&\b1\fs16\pos(172,188)}Sato Kahoru
+Dialogue: 0,0:08:13.63,0:08:15.63,Default,SIGN,0,0,0,,{\an8\fs22\shad0\bord0\c&H97939B&\b1\fs16\pos(380,91)}1 Gönderi       1 Takipçi       0 Takip
+Dialogue: 0,0:08:14.32,0:08:15.56,Default,KOHARU,0,0,0,,Minsta kullanıyorum!
+Dialogue: 0,0:08:15.56,0:08:16.53,Default,MADOKA,0,0,0,,Herkes gibi.
+Dialogue: 0,0:08:17.14,0:08:19.10,Default,KOHARU,0,0,0,,B-Benim de sevimli bir gülüşüm var.
+Dialogue: 0,0:08:19.10,0:08:20.68,Default,MADOKA,0,0,0,,Kendini pek beğenmişsin, ha?
+Dialogue: 0,0:08:21.56,0:08:24.12,Default,KOHARU,0,0,0,,O-O zaman, O-Oshio-kun benim erkek arkadaşım!
+Dialogue: 0,0:08:24.12,0:08:25.68,Default,MADOKA,0,0,0,,İlişkin hakkında konuşmayı {\i1}kes{\i0} artık!
+Dialogue: 0,0:08:25.68,0:08:30.15,Italics Top,MADOKA,0,0,0,,Bir dahaki görüşmemizde sana bir tane patlatacağım.
+Dialogue: 0,0:08:28.19,0:08:30.15,Default,KOHARU,0,0,0,,Ama bu hiç adil değil!
+Dialogue: 0,0:08:30.15,0:08:32.67,Default,MADOKA,0,0,0,,Ama Sota hakkında konuşmayı\Nbir türlü bırakamıyorsun.
+Dialogue: 0,0:08:32.67,0:08:34.68,Default,MADOKA,0,0,0,,Onda ne buluyorsun ki?
+Dialogue: 0,0:08:34.68,0:08:36.52,Default,KOHARU,0,0,0,,Minsta için harika fotoğraflar çekiyor.
+Dialogue: 0,0:08:36.52,0:08:38.34,Default,MADOKA,0,0,0,,Bu hiç de etkileyici değil.
+Dialogue: 0,0:08:38.34,0:08:41.96,Default,KOHARU,0,0,0,,Gülüşü çok güzel. Yani,\Nbütün yüz ifadeleri harika!
+Dialogue: 0,0:08:41.96,0:08:42.91,Default,MADOKA,0,0,0,,Cidden.
+Dialogue: 0,0:08:42.91,0:08:45.54,Default,MADOKA,0,0,0,,Sana bir tane patlatacağım! Döveceğim seni!
+Dialogue: 0,0:08:45.72,0:08:48.02,Default,KOHARU,0,0,0,,Şey, şey... O her zaman...
+Dialogue: 0,0:08:48.02,0:08:50.13,Default,KOHARU,0,0,0,,Her zaman bana yardım ediyor!
+Dialogue: 0,0:08:51.06,0:08:52.88,Default,KOHARU,0,0,0,,O gün bile...
+Dialogue: 0,0:08:58.55,0:09:00.60,Default,KOHARU,0,0,0,,Kış mevsimiydi ve ben\Nlise birinci sınıftaydım.
+Dialogue: 0,0:09:00.60,0:09:04.81,Default,KOHARU,0,0,0,,Öyle çok kar yağıyordu ki\Nevime nasıl döneceğimi bilemedim.
+Dialogue: 0,0:09:05.06,0:09:07.14,Flashback,KOHARU,0,0,0,,Ne yapacağım?
+Dialogue: 0,0:09:12.74,0:09:14.45,Flashback,SOTA,0,0,0,,Sato-san, sen misin?
+Dialogue: 0,0:09:19.15,0:09:21.16,Flashback,SOTA,0,0,0,,Otobüs mü bekliyorsun?
+Dialogue: 0,0:09:22.05,0:09:24.15,Flashback,KOHARU,0,0,0,,H-Hayır, beklemiyorum.
+Dialogue: 0,0:09:24.15,0:09:26.51,Flashback,SOTA,0,0,0,,Peki, ailen gelip\Nseni alacak mı?
+Dialogue: 0,0:09:26.51,0:09:27.87,Flashback,KOHARU,0,0,0,,Hayır.
+Dialogue: 0,0:09:30.00,0:09:33.04,Flashback,SOTA,0,0,0,,Yoksa telefonunun şarjı mı bitti?
+Dialogue: 0,0:09:33.99,0:09:37.05,Flashback,KOHARU,0,0,0,,Ekran birden kapandı.
+Dialogue: 0,0:09:37.05,0:09:39.70,Flashback,SOTA,0,0,0,,Evet, bugün hava çok soğuk olduğu için\Nböyle şeyler olabiliyor.
+Dialogue: 0,0:09:39.70,0:09:41.16,Flashback,SOTA,0,0,0,,Taşınabilir şarj cihazın var mı?
+Dialogue: 0,0:09:41.16,0:09:42.56,Flashback,KOHARU,0,0,0,,Yok.
+Dialogue: 0,0:09:42.56,0:09:44.96,Flashback,SOTA,0,0,0,,Aileni aramak için\Nkontörlü bir telefon kullansana?
+Dialogue: 0,0:09:44.96,0:09:47.31,Flashback,KOHARU,0,0,0,,Cüzdanımı unutmuşum...
+Dialogue: 0,0:09:47.31,0:09:52.09,Flashback,SOTA,0,0,0,,O zaman otobüse binsene...\NAh, cüzdanın yoktu.
+Dialogue: 0,0:09:52.09,0:09:53.31,Flashback,SOTA,0,0,0,,Bir saniye bekle.
+Dialogue: 0,0:09:56.19,0:09:58.07,Flashback,SOTA,0,0,0,,Al, bunu kullan.
+Dialogue: 0,0:09:58.07,0:09:59.11,Flashback,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:09:59.11,0:10:00.67,Flashback,SOTA,0,0,0,,Bu bir powerbank.
+Dialogue: 0,0:10:00.67,0:10:02.57,Flashback,KOHARU,0,0,0,,E-Emin misin?
+Dialogue: 0,0:10:02.86,0:10:05.83,Flashback,SOTA,0,0,0,,Evet. Ben de zaten otobüsü bekleyeceğim.
+Dialogue: 0,0:10:05.83,0:10:08.15,Flashback,SOTA,0,0,0,,Otobüs gelene kadar kullanabilirsin.
+Dialogue: 0,0:10:08.15,0:10:11.33,Flashback,KOHARU,0,0,0,,Ç-Çok teşekkür ederim.
+Dialogue: 0,0:10:23.08,0:10:25.07,Flashback,KOHARU,0,0,0,,Ailem gelip beni alacak.
+Dialogue: 0,0:10:25.59,0:10:27.32,Flashback,SOTA,0,0,0,,Ne güzel.
+Dialogue: 0,0:10:33.32,0:10:36.32,Default,SIGN,0,0,0,,{\shad0\fs8\bord0\c&HCAC8C5&\pos(531,98)}Otobüs Durağı
+Dialogue: 0,0:10:36.32,0:10:38.32,Flashback,KOHARU,0,0,0,,Çok teşekkür ederim.
+Dialogue: 0,0:10:38.32,0:10:39.95,Flashback,SOTA,0,0,0,,Lafı bile olmaz. Görüşürüz.
+Dialogue: 0,0:10:54.95,0:10:57.40,Flashback,SOTA,0,0,0,,Ailen gelene kadar\Nseninle bekleyebilirim.
+Dialogue: 0,0:10:57.40,0:10:59.22,Flashback,BUS OPERATOR,0,0,0,,Lütfen hemen binin.
+Dialogue: 0,0:11:31.71,0:11:36.16,Italics,KOHARU,0,0,0,,Giriş sınavlarından beri neredeyse hiç\N konuşmamıştık ama yine de çok nazikti!
+Dialogue: 0,0:11:36.16,0:11:39.16,Italics,KOHARU,0,0,0,,Üstelik adımı bile hatırlıyordu.
+Dialogue: 0,0:11:39.16,0:11:40.72,Italics,KOHARU,0,0,0,,Bu beni çok mutlu etti!
+Dialogue: 0,0:11:41.03,0:11:43.43,Italics,KOHARU,0,0,0,,Ve şimdi Oshio-kun benim erkek arkadaşım!
+Dialogue: 0,0:11:43.43,0:11:44.79,Italics,KOHARU,0,0,0,,Bununla bütün gün övünebilirim.
+Dialogue: 0,0:11:44.79,0:11:46.99,Italics,KOHARU,0,0,0,,Onun ne kadar harika biri olduğunu bilmeni istiyorum!
+Dialogue: 0,0:11:47.20,0:11:51.68,Default,MADOKA,0,0,0,,Of, yeter artık gerçekten.\NMidem yanmaya başladı.
+Dialogue: 0,0:11:51.68,0:11:53.99,Default,KOHARU,0,0,0,,Neden benim adıma sevinemiyorsun?! Hmh!
+Dialogue: 0,0:11:54.89,0:11:58.08,Default,MADOKA,0,0,0,,Pekâlâ. Kendimi zorlayıp dinleyeceğim.
+Dialogue: 0,0:11:58.08,0:11:58.99,Italics,KOHARU,0,0,0,,Gerçekten mi?
+Dialogue: 0,0:11:59.01,0:12:00.99,Italics,KOHARU,0,0,0,,Geçen gün...
+Dialogue: 0,0:12:02.50,0:12:05.13,Default,KOHARU,0,0,0,,Oshio-kun çok havalıydı!
+Dialogue: 0,0:12:05.13,0:12:06.19,Default,KOHARU,0,0,0,,Ne olduğunu biliyor musun?
+Dialogue: 0,0:12:06.57,0:12:09.08,Italics,MADOKA,0,0,0,,Git de saçını kurut artık!
+Dialogue: 0,0:12:09.08,0:12:11.69,Default,KOHARU,0,0,0,,Bir şey olmaz! Neyse, dediğim gibi.
+Dialogue: 0,0:12:15.33,0:12:16.96,Default,KIYOMI,0,0,0,,Sende artık!
+Dialogue: 0,0:12:17.17,0:12:20.69,Default,KIYOMI,0,0,0,,İşte bu yüzden saçın ıslakken\Nuzun süre telefonda konuşmamalısın.
+Dialogue: 0,0:12:20.69,0:12:21.77,Default,KIYOMI,0,0,0,,Yani.
+Dialogue: 0,0:12:21.77,0:12:23.99,Default,KIYOMI,0,0,0,,Yazın ancak aptallar\Nsoğuk algınlığına yakalanır derler.
+Dialogue: 0,0:12:23.99,0:12:25.72,Default,KOHARU,0,0,0,,Ama ben aptal değilim ki.
+Dialogue: 0,0:12:25.72,0:12:27.29,Default,KOHARU,0,0,0,,Sadece çok eğleniyordum.
+Dialogue: 0,0:12:27.29,0:12:28.40,Default,KIYOMI,0,0,0,,Tamam, tamam.
+Dialogue: 0,0:12:28.40,0:12:30.48,Default,KIYOMI,0,0,0,,Hadi uyu ve dinlen, tamam mı?
+Dialogue: 0,0:12:34.27,0:12:35.76,Default,KOHARU,0,0,0,,Bu oda...
+Dialogue: 0,0:12:36.43,0:12:40.23,Default,KOHARU,0,0,0,,Tavanla duvarlar\Nher zaman bu kadar beyaz mıydı?
+Dialogue: 0,0:12:41.28,0:12:44.40,Default,KOHARU,0,0,0,,Hava soğuk, bir de kar yağıyor.
+Dialogue: 0,0:12:46.04,0:12:48.96,Italics,KOHARU,0,0,0,,E-Eğer...
+Dialogue: 0,0:12:49.60,0:12:51.12,Italics,KOHARU,0,0,0,,Doğru hatırlıyorsam...
+Dialogue: 0,0:12:58.64,0:13:01.87,Flashback,YOUNG KOHARU,0,0,0,,Vay canına! İnanılmaz! Çok güzel!
+Dialogue: 0,0:13:02.16,0:13:05.68,Flashback,KIYOMI,0,0,0,,O kadar şaşırma. \NAz kalsın gözlerin yuvalarından fırlayacak.
+Dialogue: 0,0:13:08.40,0:13:10.88,Flashback,KIYOMI,0,0,0,,Hadi ama, şaka yapıyorum!
+Dialogue: 0,0:13:10.88,0:13:11.88,Flashback,KAZUHARU,0,0,0,,Hadi gidelim.
+Dialogue: 0,0:13:11.88,0:13:12.90,Flashback,YOUNG KOHARU,0,0,0,,Evet!
+Dialogue: 0,0:13:26.05,0:13:26.95,Flashback,KAZUHARU,0,0,0,,Al.
+Dialogue: 0,0:13:27.30,0:13:29.20,Flashback,YOUNG KOHARU,0,0,0,,Vay!
+Dialogue: 0,0:13:29.20,0:13:30.44,Flashback,KAZUHARU,0,0,0,,Ona iyi bak.
+Dialogue: 0,0:13:30.44,0:13:30.96,Flashback,YOUNG KOHARU,0,0,0,,Tamam!
+Dialogue: 0,0:13:30.96,0:13:31.95,Flashback,KIYOMI,0,0,0,,Ne şanslısın!
+Dialogue: 0,0:13:32.46,0:13:33.78,Flashback,GIRL A,0,0,0,,İnanılmaz!
+Dialogue: 0,0:13:35.72,0:13:37.08,Flashback,BOY A,0,0,0,,Harika!
+Dialogue: 0,0:13:37.08,0:13:38.84,Flashback,BOY B,0,0,0,,Ben de denemek istiyorum!
+Dialogue: 0,0:13:38.84,0:13:40.26,Flashback,YOUNG KOHARU,0,0,0,,Vay be...
+Dialogue: 0,0:13:50.06,0:13:51.46,Flashback,YOUNG KOHARU,0,0,0,,Şunu istiyorum!
+Dialogue: 0,0:13:51.46,0:13:53.80,Flashback,KIYOMI,0,0,0,,Bu çok tatlı! Hadi alalım.
+Dialogue: 0,0:13:53.80,0:13:54.56,Flashback,YOUNG KOHARU,0,0,0,,Evet!
+Dialogue: 0,0:13:54.77,0:13:59.81,Flashback,KAZUHARU,0,0,0,,Ama sadece bir hediye alacağımız konusunda \Nanlaşmıştık ve o da bebeği seçmişti.
+Dialogue: 0,0:14:01.31,0:14:06.32,Flashback,KIYOMI,0,0,0,,Ama bebeğin fiyatı yüksek değildi\Nve bu sadece küçük bir jest.
+Dialogue: 0,0:14:06.32,0:14:08.32,Flashback,KAZUHARU,0,0,0,,Konu para değil.
+Dialogue: 0,0:14:08.32,0:14:10.28,Flashback,KIYOMI,0,0,0,,Biliyorum ama.
+Dialogue: 0,0:14:10.28,0:14:12.74,Flashback,KAZUHARU,0,0,0,,Kiyomi, Koharu’yu böyle şımartamazsın.
+Dialogue: 0,0:14:13.24,0:14:14.24,Flashback,KIYOMI,0,0,0,,Ne?
+Dialogue: 0,0:14:14.24,0:14:19.50,Flashback,KAZUHARU,0,0,0,,Koharu’yu verdiği sözleri tutamayan\Nbir yetişkin olarak yetiştirmek istemiyorum.
+Dialogue: 0,0:14:19.72,0:14:22.64,Flashback,KIYOMI,0,0,0,,Ne sözü? Daha yedi yaşında.
+Dialogue: 0,0:14:22.64,0:14:25.24,Flashback,KAZUHARU,0,0,0,,Ona küçük yaşta öğretmeliyiz.
+Dialogue: 0,0:14:25.24,0:14:27.75,Flashback,KAZUHARU,0,0,0,,Ebeveyn olarak görevimiz bu, değil mi?
+Dialogue: 0,0:14:27.75,0:14:32.26,Flashback,KAZUHARU,0,0,0,,Görevini yerine getiremeyen\Nbir baba olmak istemiyorum.
+Dialogue: 0,0:14:32.58,0:14:34.62,Flashback,KIYOMI,0,0,0,,Bununla ne demek istedin?
+Dialogue: 0,0:14:34.62,0:14:37.27,Flashback,KIYOMI,0,0,0,,Yoksa bu görevimi\Nyerine getiremediğimi mi söylüyorsun?
+Dialogue: 0,0:14:37.27,0:14:38.92,Flashback,KAZUHARU,0,0,0,,Öyle demek istemedim.
+Dialogue: 0,0:14:39.52,0:14:41.50,Flashback,KAZUHARU,0,0,0,,Ben görevin kendisinden bahsediyorum.
+Dialogue: 0,0:14:41.50,0:14:42.52,Flashback,KIYOMI,0,0,0,,Ne demek istiyorsun?
+Dialogue: 0,0:14:42.52,0:14:45.52,Flashback,KAZUHARU,0,0,0,,Benim de bu görevi yerine getirmek için kendime özgü bir...
+Dialogue: 0,0:14:45.52,0:14:48.53,Flashback,KIYOMI,0,0,0,,Sen öyle düşünüyorsun\Nama unutma ki...
+Dialogue: 0,0:14:48.81,0:14:52.53,Flashback,YOUNG KOHARU,0,0,0,,Baba... Anne...
+Dialogue: 0,0:15:14.92,0:15:19.19,Flashback,YOUNG KOHARU,0,0,0,,Baba? Anne? Neredesiniz?
+Dialogue: 0,0:15:19.19,0:15:21.69,Flashback,YOUNG KOHARU,0,0,0,,Baba... Anne...
+Dialogue: 0,0:15:22.08,0:15:24.44,Flashback,YOUNG KOHARU,0,0,0,,Baba! Anne!
+Dialogue: 0,0:15:25.56,0:15:26.65,Flashback,MAN A,0,0,0,,O da neydi?
+Dialogue: 0,0:15:26.65,0:15:27.69,Flashback,WOMAN A,0,0,0,,Ne oldu?
+Dialogue: 0,0:15:27.69,0:15:30.47,Flashback,YOUNG KOHARU,0,0,0,,Ha? Ş-Şey...
+Dialogue: 0,0:15:39.50,0:15:42.08,Flashback,YOUNG KOHARU,0,0,0,,Baba... Anne...
+Dialogue: 0,0:15:42.51,0:15:43.81,Flashback,YOUNG KOHARU,0,0,0,,Özür dilerim...
+Dialogue: 0,0:15:43.81,0:15:47.64,Flashback,YOUNG KOHARU,0,0,0,,Artık hiçbir şey istemeyeceğim, o yüzden...
+Dialogue: 0,0:15:47.64,0:15:49.14,Flashback,YOUNG SOTA,0,0,0,,Hey, hey! Sen, oradaki!
+Dialogue: 0,0:15:51.24,0:15:54.59,Flashback,YOUNG SOTA,0,0,0,,Bak! Bunu kendim yaptım!
+Dialogue: 0,0:15:55.28,0:15:57.10,Flashback,YOUNG SOTA,0,0,0,,Şimdi dönüşümümü izle.
+Dialogue: 0,0:15:57.40,0:15:58.35,Flashback,YOUNG SOTA,0,0,0,,Tamam!
+Dialogue: 0,0:15:58.35,0:16:01.77,Flashback,YOUNG SOTA,0,0,0,,Dönüşüm! Ta-daa!
+Dialogue: 0,0:16:01.77,0:16:02.60,Flashback,YOUNG SOTA,0,0,0,,Nasıl buldun?
+Dialogue: 0,0:16:04.86,0:16:08.11,Flashback,YOUNG SOTA,0,0,0,,Yalnız mısın? Annenle baban nerede?
+Dialogue: 0,0:16:10.55,0:16:12.91,Flashback,YOUNG SOTA,0,0,0,,Yoksa kayboldun mu?
+Dialogue: 0,0:16:13.80,0:16:15.55,Flashback,YOUNG SOTA,0,0,0,,Aslında ben de kayboldum.
+Dialogue: 0,0:16:15.55,0:16:16.36,Flashback,YOUNG KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:16:16.36,0:16:19.00,Flashback,YOUNG SOTA,0,0,0,,Bilmiyormuş gibi davranıyorum ama her yıl.
+Dialogue: 0,0:16:19.00,0:16:24.36,Flashback,YOUNG SOTA,0,0,0,,Noel Baba değil, annemle babam buraya gelip bana Noel hediyesi alıyor.
+Dialogue: 0,0:16:24.84,0:16:27.77,Flashback,YOUNG KOHARU,0,0,0,,Bir dakika, Noel Baba gerçek değil mi?
+Dialogue: 0,0:16:27.77,0:16:31.35,Flashback,YOUNG SOTA,0,0,0,,Bu kemerim olduğu için onlara\Nhiçbir şey istemediğimi söyledim ama.
+Dialogue: 0,0:16:31.35,0:16:33.97,Flashback,YOUNG SOTA,0,0,0,,Alışveriş yaparken kayboldum.
+Dialogue: 0,0:16:33.97,0:16:36.26,Flashback,YOUNG KOHARU,0,0,0,,Neden bu kadar sakinsin?
+Dialogue: 0,0:16:36.26,0:16:37.29,Flashback,YOUNG SOTA,0,0,0,,Ne demek istiyorsun?
+Dialogue: 0,0:16:37.29,0:16:38.64,Flashback,YOUNG KOHARU,0,0,0,,Ya şöyle olursa...
+Dialogue: 0,0:16:38.64,0:16:42.22,Flashback,YOUNG KOHARU,0,0,0,,Ya annenle baban seni bulamazsa?
+Dialogue: 0,0:16:42.22,0:16:43.92,Flashback,YOUNG SOTA,0,0,0,,Bulurlar, merak etme.
+Dialogue: 0,0:16:44.40,0:16:46.85,Flashback,YOUNG SOTA,0,0,0,,Bu Noel ağacı en büyük olanı.
+Dialogue: 0,0:16:46.85,0:16:49.40,Flashback,YOUNG SOTA,0,0,0,,Kaybolursak burada buluşacağımıza sözleştik.
+Dialogue: 0,0:16:50.18,0:16:53.01,Flashback,YOUNG SOTA,0,0,0,,Burada beklersen ailenin\Nseni bulacağına eminim.
+Dialogue: 0,0:16:53.70,0:16:55.00,Flashback,YOUNG KOHARU,0,0,0,,Belki de gelmezler...
+Dialogue: 0,0:16:55.00,0:16:55.65,Flashback,YOUNG SOTA,0,0,0,,Ne?
+Dialogue: 0,0:16:55.95,0:17:00.66,Flashback,YOUNG KOHARU,0,0,0,,Annemle babam... Belki de gelmezler.
+Dialogue: 0,0:17:00.88,0:17:02.98,Flashback,YOUNG KOHARU,0,0,0,,Çünkü çok şımarığım...
+Dialogue: 0,0:17:02.98,0:17:06.44,Flashback,YOUNG KOHARU,0,0,0,,Annemle babam... Belki de benden nefret ediyorlar...
+Dialogue: 0,0:17:10.53,0:17:11.92,Flashback,YOUNG SOTA,0,0,0,,Bir saniye bekle.
+Dialogue: 0,0:17:14.63,0:17:15.58,Flashback,YOUNG SOTA,0,0,0,,Bak.
+Dialogue: 0,0:17:16.03,0:17:18.20,Flashback,YOUNG KOHARU,0,0,0,,Aa, bu...
+Dialogue: 0,0:17:18.20,0:17:20.68,Flashback,YOUNG SOTA,0,0,0,,Bunu bana annem\NNoel hediyesi olarak almıştı.
+Dialogue: 0,0:17:23.92,0:17:25.32,Flashback,YOUNG SOTA,0,0,0,,Al bakalım.
+Dialogue: 0,0:17:27.04,0:17:28.18,Flashback,YOUNG KOHARU,0,0,0,,Bunu bana mı veriyorsun?
+Dialogue: 0,0:17:28.18,0:17:30.07,Flashback,YOUNG SOTA,0,0,0,,Evet. Annem şöyle demişti...
+Dialogue: 0,0:17:30.56,0:17:33.21,Flashback,YOUNG SOTA,0,0,0,,“Çikolata özel bir ikramdır.
+Dialogue: 0,0:17:33.21,0:17:36.40,Flashback,YOUNG SOTA,0,0,0,,Özel bir günde, özel biriyle birlikte\Nyenecek bir şeydir.”
+Dialogue: 0,0:17:37.11,0:17:38.92,Flashback,YOUNG KOHARU,0,0,0,,Ben özel biri miyim?
+Dialogue: 0,0:17:38.92,0:17:41.58,Flashback,YOUNG SOTA,0,0,0,,Kayboldun, değil mi? İşte bu özel!
+Dialogue: 0,0:17:44.42,0:17:48.40,Flashback,YOUNG SOTA,0,0,0,,Eminim annenle baban için de özel birisin.
+Dialogue: 0,0:17:48.40,0:17:49.66,Flashback,YOUNG KOHARU,0,0,0,,Öyle mi dersin?
+Dialogue: 0,0:17:49.66,0:17:51.04,Flashback,YOUNG SOTA,0,0,0,,Bunu test etmek ister misin?
+Dialogue: 0,0:17:51.04,0:17:51.75,Flashback,YOUNG KOHARU,0,0,0,,Ha?
+Dialogue: 0,0:17:51.75,0:17:53.26,Flashback,YOUNG SOTA,0,0,0,,Adın ne?
+Dialogue: 0,0:17:54.32,0:17:57.84,Flashback,YOUNG KOHARU,0,0,0,,S-Sato Koharu...
+Dialogue: 0,0:18:01.05,0:18:03.73,Flashback,YOUNG SOTA,0,0,0,,Sato Koharu-san’ın\N
+Dialogue: 0,0:18:03.73,0:18:08.29,Flashback,YOUNG SOTA,0,0,0,,Annesi ve babası aranıyor!
+Dialogue: 0,0:18:08.72,0:18:11.73,Flashback,YOUNG SOTA,0,0,0,,Burada mısınız?
+Dialogue: 0,0:18:11.92,0:18:14.68,Flashback,YOUNG SOTA,0,0,0,,Sato Koharu-san’ın\N
+Dialogue: 0,0:18:14.68,0:18:19.20,Flashback,YOUNG SOTA,0,0,0,,Annesi ve babası aranıyor!
+Dialogue: 0,0:18:24.40,0:18:25.17,Flashback,KAZUHARU,0,0,0,,Koharu!
+Dialogue: 0,0:18:25.17,0:18:26.75,Flashback,KIYOMI,0,0,0,,Koharu!
+Dialogue: 0,0:18:27.33,0:18:30.00,Flashback,YOUNG KOHARU,0,0,0,,Baba! Anne!
+Dialogue: 0,0:18:30.24,0:18:33.14,Flashback,KAZUHARU,0,0,0,,Koharu, bir yerin incindi mi? Her şey yolunda mı?
+Dialogue: 0,0:18:33.14,0:18:35.40,Flashback,YOUNG KOHARU,0,0,0,,E-Evet. İyiyim.
+Dialogue: 0,0:18:35.40,0:18:36.65,Flashback,KAZUHARU,0,0,0,,Oh, çok şükür.
+Dialogue: 0,0:18:36.65,0:18:38.50,Flashback,KIYOMI,0,0,0,,İyi olduğuna çok sevindim.
+Dialogue: 0,0:18:38.50,0:18:39.53,Flashback,KIYOMI,0,0,0,,Çok özür dilerim.
+Dialogue: 0,0:19:05.77,0:19:07.77,Flashback Italics,YOUNG KOHARU,0,0,0,,Onu tekrar görebilecek miyim?
+Dialogue: 0,0:19:08.41,0:19:10.24,Flashback Italics,YOUNG KOHARU,0,0,0,,Umarım görürüm.
+Dialogue: 0,0:19:13.26,0:19:16.91,Default,KOHARU,0,0,0,,Yıldızı... buldum...
+Dialogue: 0,0:19:18.47,0:19:20.84,Default,SOTA,0,0,0,,Şey, Sato-san...
+Dialogue: 0,0:19:20.84,0:19:24.69,Default,SOTA,0,0,0,,Elimi bu kadar sıkı tuttuğunda...
+Dialogue: 0,0:19:24.69,0:19:27.19,Default,SOTA,0,0,0,,Biraz utandırıcı.
+Dialogue: 0,0:19:32.32,0:19:34.31,Default,SOTA,0,0,0,,Daha yeni geldim.
+Dialogue: 0,0:19:34.31,0:19:36.20,Default,KOHARU,0,0,0,,Oshio-kun?
+Dialogue: 0,0:19:36.69,0:19:38.08,Default,KOHARU,0,0,0,,Ne?!
+Dialogue: 0,0:19:38.08,0:19:40.35,Default,KOHARU,0,0,0,,Dur, dur, dur, dur!
+Dialogue: 0,0:19:40.35,0:19:42.64,Default,SOTA,0,0,0,,Ö-Özür dilerim! Seni şaşırttım mı?
+Dialogue: 0,0:19:42.64,0:19:45.08,Default,KOHARU,0,0,0,,Hayır, b-burada olmana sevindim.
+Dialogue: 0,0:19:45.08,0:19:49.08,Default,KOHARU,0,0,0,,Ama geleceğini bana\Nönceden haber vermeliydin.
+Dialogue: 0,0:19:49.08,0:19:50.19,Default,SOTA,0,0,0,,Neden?
+Dialogue: 0,0:19:50.19,0:19:54.05,Default,KOHARU,0,0,0,,Geleceğini bilseydim\Nodamı toplardım!
+Dialogue: 0,0:19:54.05,0:19:57.60,Default,KOHARU,0,0,0,,Saçımı tarar ve üstümü değiştirirdim, çünkü ter içindeyim.
+Dialogue: 0,0:19:57.76,0:20:01.09,Default,SOTA,0,0,0,,O zaman bunun bir anlamı kalmaz.\NDinlenmen gerekiyor.
+Dialogue: 0,0:20:02.11,0:20:05.74,Default,SOTA,0,0,0,,Hem odan zaten düzenli.
+Dialogue: 0,0:20:05.74,0:20:08.48,Default,SOTA,0,0,0,,Aa, öyle dikkatlice bakmak istememiştim.
+Dialogue: 0,0:20:08.72,0:20:11.97,Default,SOTA,0,0,0,,Her hâlükârda, seni gördüğüme\Nsevindim Sato-san.
+Dialogue: 0,0:20:13.32,0:20:14.74,Italics,KOHARU,0,0,0,,B-Ben de sevindim!
+Dialogue: 0,0:20:14.74,0:20:15.99,Italics,KOHARU,0,0,0,,Çok naziksin! Seni seviyorum!
+Dialogue: 0,0:20:16.28,0:20:17.99,Default,SOTA,0,0,0,,Bu da senin için.
+Dialogue: 0,0:20:18.95,0:20:20.97,Default,SOTA,0,0,0,,Kolayca yiyebileceğin, aynı zamanda \Nlezzetli bir şey yapmak istedim.
+Dialogue: 0,0:20:21.30,0:20:23.10,Default,SOTA,0,0,0,,Ben de puding yaptım.
+Dialogue: 0,0:20:23.10,0:20:26.01,Default,KOHARU,0,0,0,,Oshio-kun, bunu kendin mi yaptın?
+Dialogue: 0,0:20:26.01,0:20:28.12,Default,SOTA,0,0,0,,Babam bana nasıl yapıldığını öğretti.
+Dialogue: 0,0:20:28.12,0:20:31.00,Default,SOTA,0,0,0,,İlk denememdi, o yüzden pek güzel olmamış olabilir.
+Dialogue: 0,0:20:35.68,0:20:37.68,Default,KOHARU,0,0,0,,Hemen yemek istiyorum.
+Dialogue: 0,0:20:37.68,0:20:39.92,Default,SOTA,0,0,0,,Öyle mi? O zaman buraya koyayım.
+Dialogue: 0,0:20:40.17,0:20:42.93,Default,KOHARU,0,0,0,,Oshio-kun. Bana sen yedir.
+Dialogue: 0,0:20:42.93,0:20:43.75,Default,SOTA,0,0,0,,Ne?
+Dialogue: 0,0:20:43.75,0:20:45.50,Default,KOHARU,0,0,0,,Hâlâ kendimi güçsüz hissediyorum...
+Dialogue: 0,0:20:45.50,0:20:46.92,Default,KOHARU,0,0,0,,Bu yüzden Oshio-kun.
+Dialogue: 0,0:20:47.17,0:20:49.56,Default,KOHARU,0,0,0,,Onu yememe yardım eder misin?
+Dialogue: 0,0:20:50.73,0:20:52.93,Default,SOTA,0,0,0,,O-Olur.
+Dialogue: 0,0:20:53.31,0:20:55.68,Default,SOTA,0,0,0,,Annem hep şöyle derdi...
+Dialogue: 0,0:20:56.64,0:20:57.65,Italics,KOHARU,0,0,0,,Yıldız şeklinde olanı...!
+Dialogue: 0,0:20:57.65,0:21:02.21,Default,SOTA,0,0,0,,“Çikolata, özel bir günde\Nözel biriyle birlikte yenecek bir şeydir.”
+Dialogue: 0,0:21:02.21,0:21:04.00,Default,SOTA,0,0,0,,Yani özel bir ikramdır.
+Dialogue: 0,0:21:04.35,0:21:05.83,Flashback,YOUNG SOTA,0,0,0,,Annem şöyle demişti.
+Dialogue: 0,0:21:06.23,0:21:08.87,Flashback,YOUNG SOTA,0,0,0,,Çikolata özel bir ikramdır.
+Dialogue: 0,0:21:11.68,0:21:13.81,Italics,KOHARU,0,0,0,,Demek o çocuk Oshio-kun’muş...
+Dialogue: 0,0:21:15.19,0:21:20.40,Italics,KOHARU,0,0,0,,Oshio-kun’a üç ayrı kez\Nâşık oldum.
+Dialogue: 0,0:21:22.09,0:21:24.23,Default,SOTA,0,0,0,,Hastayken çikolata yemek iyi değil.
+Dialogue: 0,0:21:24.23,0:21:25.77,Default,SOTA,0,0,0,,bu yüzden sadece çikolata aromalı ama...
+Dialogue: 0,0:21:31.20,0:21:31.84,Default,SOTA,0,0,0,,Ne oluyor?
+Dialogue: 0,0:21:32.04,0:21:34.41,Default,SOTA,0,0,0,,Ateşin mi yükseliyor?
+Dialogue: 0,0:21:34.41,0:21:36.58,Default,SOTA,0,0,0,,Affedersiniz! Koharu-san’ın annesi!
+Dialogue: 0,0:21:36.58,0:21:37.60,Default,SOTA,0,0,0,,Hanımefendi!
+Dialogue: 0,0:21:37.63,0:21:40.05,Default,SOTA,0,0,0,,Koharu-san! Koharu-san...
+Dialogue: 0,0:21:40.70,0:21:43.15,Italics,KOHARU,0,0,0,,Gördün mü, Madoka-chan?
+Dialogue: 0,0:21:43.15,0:21:45.94,Italics,KOHARU,0,0,0,,Oshio-kun beni kurtarmak için\Nher zaman yanımda.
+Dialogue: 0,0:21:47.24,0:21:52.81,Italics,KOHARU,0,0,0,,Umarım ben de onun için\Nbir şeyler yapabilirim...
+Dialogue: 0,0:23:35.36,0:23:38.03,Default,SOTA,0,0,0,,Gelecek bölüm: “Çünkü Ben Senin Erkek Arkadaşınım.”
+Dialogue: 0,0:23:38.03,0:23:39.45,Default,KOHARU,0,0,0,,Çünkü ben senin kız arkadaşınım.
