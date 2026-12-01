@@ -1,0 +1,432 @@
+[Script Info]
+Title: pn-SomeSubs - The Cold Sato-san is Only Sweet to Me
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.709
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TopCenter,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: BottomCenter,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:10.00,BottomCenter,,0,0,0,,{\fs17\an7\fe162\b1\fad(400,400)\bord2\blur5\4a&HFF&\fnSweetest Cat Ever\pos(6,-5.67)}\N{\c&HFFFF00&\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} Umav\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Umav\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 9,0:00:00.25,0:00:02.63,BottomCenter,,0,0,0,,Buradaki her şey gerçekten çok güzel.
+Dialogue: 9,0:00:02.71,0:00:05.25,BottomCenter,,0,0,0,,Café Tutuji, Sakuraba'nın gizli kalmış cevheri.
+Dialogue: 9,0:00:05.33,0:00:08.46,BottomCenter,,0,0,0,,Mahallenin içinde saklı kalmış, bahçeli bir kafe.
+Dialogue: 9,0:00:08.54,0:00:10.71,BottomCenter,,0,0,0,,Bahçedeki masalar her zaman dolu oluyor.
+Dialogue: 9,0:00:10.79,0:00:14.58,BottomCenter,,0,0,0,,Yoğun saatlerde kapının önüne kadar sıra uzanıyor.
+Dialogue: 9,0:00:14.92,0:00:16.92,BottomCenter,,0,0,0,,Tam Minstagram'lık bir yer!
+Dialogue: 9,0:00:17.00,0:00:18.96,BottomCenter,,0,0,0,,Sıcacık. Çok lezzetli görünüyor!
+Dialogue: 9,0:00:19.04,0:00:21.75,BottomCenter,,0,0,0,,Kafenin meşhur pankekini\Nilk gördüğünüz an.
+Dialogue: 9,0:00:21.83,0:00:24.75,BottomCenter,,0,0,0,,Resimli bir kitaptan fırlamış gibi görünmesiyle.
+Dialogue: 9,0:00:24.83,0:00:27.13,BottomCenter,,0,0,0,,Gerçekten özel bir an yaşatıyor.
+Dialogue: 9,0:00:27.21,0:00:29.25,BottomCenter,,0,0,0,,Beklettiğimiz için teşekkürler.
+Dialogue: 9,0:00:29.33,0:00:32.21,BottomCenter,,0,0,0,,Çikolatalı muzlu pankekiniz hazır.
+Dialogue: 9,0:00:34.29,0:00:35.75,BottomCenter,,0,0,0,,Vay canına!
+Dialogue: 9,0:00:39.79,0:00:42.25,BottomCenter,,0,0,0,,Desteğin için teşekkürler, Sato-san.
+Dialogue: 9,0:00:42.33,0:00:44.54,BottomCenter,,0,0,0,,O-Oshio-kun...
+Dialogue: 9,0:00:44.63,0:00:49.75,BottomCenter,,0,0,0,,Pankeklerini her gördüğümde\Nşaşkınlığımı gizleyemiyorum.
+Dialogue: 9,0:00:49.83,0:00:55.21,BottomCenter,,0,0,0,,Oshio-kun'u üniformasıyla görebilmek \Niçin durmadan bu kafeye geliyorum.
+Dialogue: 9,0:00:55.29,0:00:59.04,BottomCenter,,0,0,0,,Kaçıncı kez gördüğümü sayamaz oldum.
+Dialogue: 9,0:02:30.96,0:02:33.63,TopCenter,,0,0,0,,Az önce "Vay canına!" dediğimi duydu, değil mi?
+Dialogue: 9,0:02:33.71,0:02:36.33,BottomCenter,,0,0,0,,Bunu sürekli sipariş ediyorum, ya\Nbilerek yaptığımı düşünürse?
+Dialogue: 9,0:02:36.42,0:02:38.88,BottomCenter,,0,0,0,,Ya beni çocukça bulursa?
+Dialogue: 9,0:02:38.96,0:02:41.33,BottomCenter,,0,0,0,,Bir sorun mu var, Sato-san?
+Dialogue: 9,0:02:41.42,0:02:44.88,BottomCenter,,0,0,0,,Eskiden olsaydım bunu kafama \Ntakıp durmadan düşünürdüm...
+Dialogue: 9,0:02:44.96,0:02:47.33,BottomCenter,,0,0,0,, Bir şey yok!
+Dialogue: 9,0:02:47.42,0:02:50.42,BottomCenter,,0,0,0,,Ama artık böyle şeylere\Nbozulup durmayacağım!
+Dialogue: 9,0:02:50.50,0:02:52.46,BottomCenter,,0,0,0,,Çünkü...
+Dialogue: 9,0:02:54.04,0:02:55.54,BottomCenter,,0,0,0,,Ben...
+Dialogue: 9,0:02:59.96,0:03:03.58,BottomCenter,,0,0,0,,Oshio-kun'a üç kez âşık olmuş bir kızım ben!
+Dialogue: 9,0:03:03.67,0:03:05.58,BottomCenter,,0,0,0,,Buraya oturmamın sakıncası var mı?
+Dialogue: 9,0:03:05.67,0:03:07.67,BottomCenter,,0,0,0,,T-Tabii ki!
+Dialogue: 9,0:03:07.75,0:03:10.13,BottomCenter,,0,0,0,,Ama çalışmıyor musun?
+Dialogue: 9,0:03:10.71,0:03:12.96,BottomCenter,,0,0,0,,Şimdi biraz sakinledi, bir de...
+Dialogue: 9,0:03:13.04,0:03:16.83,BottomCenter,,0,0,0,,Eski Tatlılar Kulübü'nden herkes\Nburada, sorun yok.
+Dialogue: 9,0:03:18.38,0:03:20.92,BottomCenter,,0,0,0,,Biraz mola verebilirim, değil mi baba?
+Dialogue: 9,0:03:22.04,0:03:24.08,BottomCenter,,0,0,0,,Bu, evet demek mi?
+Dialogue: 9,0:03:24.17,0:03:26.25,BottomCenter,,0,0,0,,Sato-san, son zamanlarda buraya sık geliyorsun.
+Dialogue: 9,0:03:26.33,0:03:28.58,BottomCenter,,0,0,0,,Ö-Öyle mi?
+Dialogue: 9,0:03:28.67,0:03:30.67,BottomCenter,,0,0,0,,Sanırım haftada iki\Nya da üç kez geliyorum?
+Dialogue: 9,0:03:31.04,0:03:32.00,BottomCenter,,0,0,0,,Bunu ona söyleyemem!
+Dialogue: 9,0:03:32.08,0:03:34.42,BottomCenter,,0,0,0,,Haftada dört kez sırf onun\N{\i1}üniformasını görmek için buraya geldiğimi...
+Dialogue: 9,0:03:34.50,0:03:39.00,BottomCenter,,0,0,0,,Hatta fotoğrafını çekmek\N istediğimi asla itiraf edemem!
+Dialogue: 9,0:03:39.08,0:03:43.38,BottomCenter,,0,0,0,,B-Ben sadece pankeki çok seviyorum.
+Dialogue: 9,0:03:43.46,0:03:45.17,BottomCenter,,0,0,0,,A-Anladım...
+Dialogue: 9,0:03:45.25,0:03:46.38,BottomCenter,,0,0,0,,Yuttu mu?
+Dialogue: 9,0:03:46.46,0:03:48.42,BottomCenter,,0,0,0,,İnanmış, değil mi?
+Dialogue: 9,0:03:48.83,0:03:51.92,BottomCenter,,0,0,0,,Ben öyle kabul edeyim bari.
+Dialogue: 9,0:03:52.54,0:03:54.88,BottomCenter,,0,0,0,,Sato-san...?
+Dialogue: 9,0:03:54.96,0:03:57.25,BottomCenter,,0,0,0,,Bu çok zor!
+Dialogue: 9,0:03:57.33,0:04:00.08,BottomCenter,,0,0,0,,Onunla yüz yüze gelince\Nbütün dengem bozuluyor!
+Dialogue: 9,0:04:00.17,0:04:03.42,BottomCenter,,0,0,0,,Ona yeniden "Oshio-kun" demeye\Nbaşladım bir de!
+Dialogue: 9,0:04:03.71,0:04:06.67,BottomCenter,,0,0,0,,Ama sahilde ona\Nadıyla seslendiğimde.
+Dialogue: 9,0:04:06.75,0:04:09.46,BottomCenter,,0,0,0,,Utanmış yüzünü göstermesini başarmıştım!
+Dialogue: 9,0:04:09.88,0:04:13.88,BottomCenter,,0,0,0,,Demek ki gerçekten istersem\Nböyle bir gücüm var!
+Dialogue: 9,0:04:13.96,0:04:16.38,BottomCenter,,0,0,0,,Yoksa uyudun mu?
+Dialogue: 9,0:04:16.46,0:04:17.96,BottomCenter,,0,0,0,,Kısacası...
+Dialogue: 9,0:04:18.04,0:04:21.88,BottomCenter,,0,0,0,,Onun utangaç yüzünü yeniden görmek istiyorum!
+Dialogue: 9,0:04:21.96,0:04:24.42,BottomCenter,,0,0,0,,Uyuyor musun?
+Dialogue: 9,0:04:25.13,0:04:26.42,BottomCenter,,0,0,0,,Vay!
+Dialogue: 9,0:04:27.25,0:04:30.58,BottomCenter,,0,0,0,,Seni şaşırtmışım galiba, Oshio-kun!
+Dialogue: 9,0:04:31.33,0:04:34.92,BottomCenter,,0,0,0,,H-Hadi, "Aaa" de, Oshio-kun.
+Dialogue: 9,0:04:35.92,0:04:37.17,BottomCenter,,0,0,0,,Şaşırdı mı?!
+Dialogue: 9,0:04:37.25,0:04:41.63,BottomCenter,,0,0,0,,Hayır, ben utanıyorsam\No da utanmalı!
+Dialogue: 9,0:04:41.71,0:04:43.96,BottomCenter,,0,0,0,,Hadi, o utangaç yüzünü göster!
+Dialogue: 9,0:04:44.04,0:04:46.67,BottomCenter,,0,0,0,,Kulaklarına kadar kızardığın hâlini!
+Dialogue: 9,0:04:48.92,0:04:50.00,BottomCenter,,0,0,0,,Ne?
+Dialogue: 9,0:04:51.71,0:04:54.17,BottomCenter,,0,0,0,,Evet. Her zamanki gibi nefis.
+Dialogue: 9,0:04:54.25,0:04:55.88,BottomCenter,,0,0,0,,Teşekkürler, Sato-san.
+Dialogue: 9,0:04:55.96,0:04:58.88,BottomCenter,,0,0,0,,Hayal ettiğim şey bu değildi!
+Dialogue: 9,0:04:58.96,0:05:01.17,BottomCenter,,0,0,0,,R-Rica ederim.
+Dialogue: 9,0:05:01.25,0:05:03.13,BottomCenter,,0,0,0,,Bu çatalla ne yapmalıyım?
+Dialogue: 9,0:05:03.21,0:05:04.96,BottomCenter,,0,0,0,,Dolaylı yoldan öpüşmüş olacağız!
+Dialogue: 9,0:05:06.25,0:05:08.00,BottomCenter,,0,0,0,,Bu arada, Sato-san.
+Dialogue: 9,0:05:08.08,0:05:09.42,BottomCenter,,0,0,0,,E-Evet?
+Dialogue: 9,0:05:09.50,0:05:11.46,BottomCenter,,0,0,0,,Yaz tatilinin sonunda düzenlenen..
+Dialogue: 9,0:05:11.54,0:05:13.42,BottomCenter,,0,0,0,,Omi festivalini biliyor musun?
+Dialogue: 9,0:05:13.50,0:05:16.42,BottomCenter,,0,0,0,,H-Hayır, hiç duymadım.
+Dialogue: 9,0:05:16.50,0:05:18.54,BottomCenter,,0,0,0,,Benimle gelmek ister misin?
+Dialogue: 9,0:05:18.63,0:05:20.00,BottomCenter,,0,0,0,,Gerçekten mi?!
+Dialogue: 9,0:05:21.58,0:05:24.83,BottomCenter,,0,0,0,,Şey... y-yalnızca ikimiz mi?
+Dialogue: 9,0:05:25.63,0:05:26.79,BottomCenter,,0,0,0,,Elbette.
+Dialogue: 9,0:05:26.88,0:05:28.29,BottomCenter,,0,0,0,,Yaşasın!
+Dialogue: 9,0:05:28.38,0:05:30.04,BottomCenter,,0,0,0,,N-Ne zaman?
+Dialogue: 9,0:05:30.13,0:05:32.96,BottomCenter,,0,0,0,,Ayın 29'unda, cumartesi günü\Ngitmeyi düşünüyorum.
+Dialogue: 9,0:05:33.04,0:05:34.79,BottomCenter,,0,0,0,,Festivalin en hareketli günü o.
+Dialogue: 9,0:05:34.88,0:05:36.63,BottomCenter,,0,0,0,,29'unda mı?
+Dialogue: 9,0:05:36.71,0:05:38.58,BottomCenter,,0,0,0,,O gün...
+Dialogue: 9,0:05:38.67,0:05:40.42,BottomCenter,,0,0,0,,O gün müsait misin?
+Dialogue: 9,0:05:40.50,0:05:42.58,BottomCenter,,0,0,0,,H-Hayır! Müsaitim!
+Dialogue: 9,0:05:42.67,0:05:45.33,BottomCenter,,0,0,0,,Gidelim! Festivale gidelim!
+Dialogue: 9,0:05:45.42,0:05:49.33,BottomCenter,,0,0,0,,Zaten o günü ne olursa olsun\NOshio-kun'la geçirmek istiyordum.
+Dialogue: 9,0:05:49.42,0:05:52.04,BottomCenter,,0,0,0,,Harika. O zaman birlikte gidelim.
+Dialogue: 9,0:05:52.13,0:05:53.00,BottomCenter,,0,0,0,,Evet!
+Dialogue: 9,0:05:53.50,0:05:55.88,BottomCenter,,0,0,0,,— Aa, ama...\N— Ne?
+Dialogue: 9,0:05:55.96,0:06:01.17,BottomCenter,,0,0,0,,Bütün yaz tatili boyunca\Nseninle birlikteymişim gibi hissediyorum.
+Dialogue: 9,0:06:01.25,0:06:03.88,BottomCenter,,0,0,0,,Şey, umarım sana\Nsorun çıkarmıyorumdur...
+Dialogue: 9,0:06:05.38,0:06:08.50,BottomCenter,,0,0,0,,Hiç de değil. Ben senin erkek arkadaşınım, Sato-san.
+Dialogue: 9,0:06:10.00,0:06:11.96,BottomCenter,,0,0,0,,O-Olamaz.
+Dialogue: 9,0:06:12.04,0:06:13.75,BottomCenter,,0,0,0,,Ne oldu?
+Dialogue: 9,0:06:22.04,0:06:23.79,BottomCenter,,0,0,0,,S-Sato-san?
+Dialogue: 9,0:06:25.96,0:06:28.54,BottomCenter,,0,0,0,,P-Pankekler için teşekkür ederim!
+Dialogue: 9,0:06:30.38,0:06:33.08,BottomCenter,,0,0,0,,H-Hesabı hemen ödeyeceğim.
+Dialogue: 9,0:06:33.17,0:06:35.75,BottomCenter,,0,0,0,,Aa, tamam. Sorun değil...
+Dialogue: 9,0:06:35.83,0:06:37.00,BottomCenter,,0,0,0,,Bunu becerebildim mi?
+Dialogue: 9,0:06:37.08,0:06:38.38,BottomCenter,,0,0,0,,Bunu becerebildim mi—
+Dialogue: 9,0:06:38.46,0:06:40.08,BottomCenter,,0,0,0,,Yani! Elbette becerdim!
+Dialogue: 9,0:06:40.17,0:06:41.29,BottomCenter,,0,0,0,,Biliyordum!
+Dialogue: 9,0:06:42.04,0:06:43.00,BottomCenter,,0,0,0,,Bir dakika...
+Dialogue: 9,0:06:43.08,0:06:44.25,BottomCenter,,0,0,0,,Ne?
+Dialogue: 9,0:06:44.33,0:06:47.00,BottomCenter,,0,0,0,,P-Parayı buraya bırakıyorum, tamam mı?
+Dialogue: 9,0:06:47.08,0:06:49.46,BottomCenter,,0,0,0,,Bir de... bir de festival!
+Dialogue: 9,0:06:49.54,0:06:51.54,BottomCenter,,0,0,0,,Dört gözle bekliyorum!
+Dialogue: 9,0:06:51.63,0:06:54.00,BottomCenter,,0,0,0,,Tekrar çok teşekkür ederim!
+Dialogue: 9,0:06:54.67,0:06:58.54,BottomCenter,,0,0,0,,B-Ben teşekkür ederim...
+Dialogue: 9,0:07:06.13,0:07:08.00,BottomCenter,,0,0,0,,"B-Ben senin erkek arkadaşınım" mı?
+Dialogue: 9,0:07:08.08,0:07:10.13,BottomCenter,,0,0,0,,Bu söz beni mahvetti!
+Dialogue: 9,0:07:10.21,0:07:12.08,BottomCenter,,0,0,0,,Ama her neyse, ayın 29'u!
+Dialogue: 9,0:07:13.83,0:07:17.33,BottomCenter,,0,0,0,,Ona doğum günü hediyesi almak istiyordum...
+Dialogue: 9,0:07:17.63,0:07:22.46,BottomCenter,,0,0,0,,Ama onun yerine, Oshio-kun'u üniformasıyla\Nseyretmeye kendimi kaptırdım.
+Dialogue: 9,0:07:22.92,0:07:26.71,BottomCenter,,0,0,0,,Hem hediyesi hem de yaz festivali için\Nparaya ihtiyacım var...
+Dialogue: 9,0:07:28.00,0:07:29.79,BottomCenter,,0,0,0,,Ama sorun değil!
+Dialogue: 9,0:07:29.88,0:07:31.96,BottomCenter,,0,0,0,,Pome-chan bana yardım edecek!
+Dialogue: 9,0:07:34.79,0:07:37.96,BottomCenter,,0,0,0,,"Aaa" demeyi iyi becerebildim mi?
+Dialogue: 9,0:07:38.96,0:07:41.46,BottomCenter,,0,0,0,,Bir de bu dolaylı öpücük sayılır, değil mi?!
+Dialogue: 9,0:07:41.88,0:07:43.63,BottomCenter,,0,0,0,,B-Baba!
+Dialogue: 9,0:07:43.71,0:07:47.67,BottomCenter,,0,0,0,,Garip bir şey söyledim mi?\NTuhaf mı davrandım?
+Dialogue: 9,0:07:50.04,0:07:53.38,BottomCenter,,0,0,0,,Böyle şeyleri babana sorman\Npek doğru değil bence.
+Dialogue: 9,0:07:53.75,0:07:55.88,BottomCenter,,0,0,0,,Neden birden bu kadar acımasız oldun?!
+Dialogue: 9,0:07:55.96,0:07:58.63,BottomCenter,,0,0,0,,Artık sana çocuk gibi davranmayı\Nbırakmamın zamanı geldi.
+Dialogue: 9,0:07:58.71,0:08:03.75,BottomCenter,,0,0,0,,Elbette seni hâlâ sırt kaslarımı sevdiğim kadar seviyorum!
+Dialogue: 9,0:08:03.83,0:08:07.13,BottomCenter,,0,0,0,,Beni sırt kaslarını sevdiğin kadar mı seviyorsun?!
+Dialogue: 9,0:08:07.42,0:08:12.63,BottomCenter,,0,0,0,,Birine danışman gerekiyorsa\NTatlılar Kulübü'ndeki çocuklara sor.
+Dialogue: 9,0:08:17.71,0:08:19.88,BottomCenter,,0,0,0,,Ş-Şey...
+Dialogue: 9,0:08:19.96,0:08:22.88,BottomCenter,,0,0,0,,Siz ne düşünüyorsunuz,\NTatlılar Kulübü üyeleri?
+Dialogue: 9,0:08:22.96,0:08:24.17,BottomCenter,,0,0,0,,Fazla tatlısın!
+Dialogue: 9,0:08:24.25,0:08:25.83,BottomCenter,,0,0,0,,Erkek arkadaş olarak döktürüyorsun!
+Dialogue: 9,0:08:25.92,0:08:29.67,BottomCenter,,0,0,0,,Böylesine klişe bir laf bulmak için\Nherhâlde gecelerce uyumadın!
+Dialogue: 9,0:08:30.54,0:08:32.88,BottomCenter,,0,0,0,,Onlara sormakla hata ettim.
+Dialogue: 9,0:08:33.54,0:08:37.96,BottomCenter,,0,0,0,,Ama Sato-san'ı festivale davet ettiğime göre...
+Dialogue: 9,0:08:38.04,0:08:40.83,BottomCenter,,0,0,0,,Yapmam gereken bir şey var.
+Dialogue: 9,0:08:40.92,0:08:44.13,BottomCenter,,0,0,0,,Son tarih 29 Ağustos.
+Dialogue: 9,0:08:44.54,0:08:48.08,BottomCenter,,0,0,0,,Önümüzdeki iki hafta içinde\Nmümkün olduğunca çok para kazanmam gerek!
+Dialogue: 9,0:08:48.17,0:08:50.88,BottomCenter,,0,0,0,,İlk aşkını kalbinin bir köşesine mi sakladın?
+Dialogue: 9,0:08:50.96,0:08:52.38,BottomCenter,,0,0,0,,Kes sesini!
+Dialogue: 9,0:08:55.04,0:08:57.21,BottomCenter,,0,0,0,,Pome-chan, lütfen!
+Dialogue: 9,0:09:07.79,0:09:09.71,BottomCenter,,0,0,0,,Hepsi bu mu?!
+Dialogue: 9,0:09:09.79,0:09:12.79,BottomCenter,,0,0,0,,Sorun değil! Birikim hesabım var!
+Dialogue: 9,0:09:13.88,0:09:15.25,BottomCenter,,0,0,0,,İnanamıyorum!
+Dialogue: 9,0:09:16.00,0:09:19.42,BottomCenter,,0,0,0,,Bu... Bu olamaz...
+Dialogue: 9,0:09:19.50,0:09:21.71,BottomCenter,,0,0,0,,Yardımına ihtiyacım var, Pome-chan!
+Dialogue: 9,0:09:23.42,0:09:25.75,BottomCenter,,0,0,0,,Biraz para çekeceğim.
+Dialogue: 9,0:09:27.29,0:09:30.17,BottomCenter,,0,0,0,,Gerçekten hepsini harcamışım!
+Dialogue: 9,0:09:30.50,0:09:31.96,BottomCenter,,0,0,0,,Ama ne yapabilirdim ki?
+Dialogue: 9,0:09:32.04,0:09:35.25,BottomCenter,,0,0,0,,Oshio-kun'u üniformasıyla görmeyi\Ngerçekten çok istiyordum!
+Dialogue: 9,0:09:36.46,0:09:41.00,BottomCenter,,0,0,0,,Acaba bütün parasını bir host'a harcayanların\Nhissettiği şey böyle bir şey mi?
+Dialogue: 9,0:09:43.63,0:09:44.96,BottomCenter,,0,0,0,,Teşekkürler!
+Dialogue: 9,0:09:45.04,0:09:46.42,BottomCenter,,0,0,0,,Teşekkürler, kendinize iyi bakın!
+Dialogue: 9,0:09:47.42,0:09:48.33,TopCenter,,0,0,0,,SATO KOHARU
+Dialogue: 9,0:09:48.42,0:09:49.88,BottomCenter,,0,0,0,,Acaba ne oldu?
+Dialogue: 9,0:09:49.96,0:09:51.75,BottomCenter,,0,0,0,,Hey, kusura bakma. Şu an işteyim.
+Dialogue: 9,0:09:51.83,0:09:55.00,BottomCenter,,0,0,0,,Madoka-chan... Y-Yardım et...
+Dialogue: 9,0:09:55.08,0:09:57.50,BottomCenter,,0,0,0,,Ne oldu? Bir şey mi yaşandı?
+Dialogue: 9,0:09:57.58,0:09:59.96,BottomCenter,,0,0,0,,Bütün paramı bitirdim!
+Dialogue: 9,0:10:00.04,0:10:01.00,BottomCenter,,0,0,0,,Ha?
+Dialogue: 9,0:10:01.08,0:10:03.04,BottomCenter,,0,0,0,,Ne?!
+Dialogue: 9,0:10:03.58,0:10:06.79,TopCenter,,0,0,0,,15 AĞUSTOS (CUMARTESİ)\NFESTİVALE 14 GÜN KALDI
+Dialogue: 9,0:10:09.79,0:10:13.00,BottomCenter,,0,0,0,,Sanırım artık bir iş bulmanın zamanı geldi.
+Dialogue: 9,0:10:13.08,0:10:16.88,BottomCenter,,0,0,0,,Yani, bunca zamandır \Nmasraflarını nasıl karşılıyordun?
+Dialogue: 9,0:10:16.96,0:10:21.00,BottomCenter,,0,0,0,,Sota'nın kafesine haftada dört kez gitmek\Nbirikince epey masraf çıkarır.
+Dialogue: 9,0:10:21.08,0:10:22.13,BottomCenter,,0,0,0,,Şey...
+Dialogue: 9,0:10:22.21,0:10:25.50,BottomCenter,,0,0,0,,Yeni yıl harçlığımı azar azar harcıyordum...
+Dialogue: 9,0:10:25.58,0:10:29.54,BottomCenter,,0,0,0,,Yeni yıl harçlığı, ha?\NBunca zamandır yetmesine şaşırdım.
+Dialogue: 9,0:10:29.63,0:10:32.58,BottomCenter,,0,0,0,,On yaşından beri ona\Nhiç dokunmamıştım.
+Dialogue: 9,0:10:33.25,0:10:36.08,BottomCenter,,0,0,0,,Yok artık! On yaşından beri biriktirdiğin\Nbütün parayı erkek arkadaşının kafesinde mi...
+Dialogue: 9,0:10:36.17,0:10:38.42,BottomCenter,,0,0,0,,Harcadığını söylüyorsun?
+Dialogue: 9,0:10:38.50,0:10:40.33,BottomCenter,,0,0,0,,Farkına bile varmadan oldu.
+Dialogue: 9,0:10:40.42,0:10:41.79,BottomCenter,,0,0,0,,Aman Tanrım!
+Dialogue: 9,0:10:41.88,0:10:45.42,BottomCenter,,0,0,0,,Koharu, finans işlerini öğrenmek için\Nşimdi iyi bir zaman.
+Dialogue: 9,0:10:45.50,0:10:49.50,BottomCenter,,0,0,0,,Üniversiteye gittiğinde\Ntek başına yaşaman gerekebilir.
+Dialogue: 9,0:10:49.58,0:10:52.67,BottomCenter,,0,0,0,,Madoka-chan, sen bunları şimdiden mi düşünüyorsun?
+Dialogue: 9,0:10:52.75,0:10:54.25,BottomCenter,,0,0,0,,Ne kadar da olgunsun!
+Dialogue: 9,0:10:54.33,0:10:58.29,BottomCenter,,0,0,0,,Yani, harçlık istiyorsan\Nkendin kazanman gerek, değil mi?
+Dialogue: 9,0:10:58.38,0:11:00.96,BottomCenter,,0,0,0,,Çevrendeki herkesin\Nbir işi var, değil mi?
+Dialogue: 9,0:11:05.83,0:11:07.75,BottomCenter,,0,0,0,,H-Haklısın.
+Dialogue: 9,0:11:07.83,0:11:13.25,BottomCenter,,0,0,0,,İş o noktaya gelirse babamdan\Npara istemeyi bile düşünüyordum!
+Dialogue: 9,0:11:15.92,0:11:18.13,BottomCenter,,0,0,0,,N-Ne yapmalıyım, Madoka-chan?
+Dialogue: 9,0:11:18.21,0:11:19.96,BottomCenter,,0,0,0,,Daha önce hiç çalışmadım!
+Dialogue: 9,0:11:20.04,0:11:21.00,BottomCenter,,0,0,0,,Evet, farkındayım.
+Dialogue: 9,0:11:21.08,0:11:24.25,BottomCenter,,0,0,0,,Yapabileceğim bir iş var mı acaba?
+Dialogue: 9,0:11:24.33,0:11:26.42,BottomCenter,,0,0,0,,Dünya kocaman bir yer.
+Dialogue: 9,0:11:26.50,0:11:29.63,BottomCenter,,0,0,0,,Senin gibi sakar biri için bile\Nbir iş mutlaka vardır.
+Dialogue: 9,0:11:30.08,0:11:32.96,BottomCenter,,0,0,0,,Madoka-chan, çok kötüsün!
+Dialogue: 9,0:11:34.33,0:11:36.54,BottomCenter,,0,0,0,,Ama haklı. Ben gerçekten çok sakarım.
+Dialogue: 9,0:11:36.63,0:11:40.00,BottomCenter,,0,0,0,,Çalışabilecek miyim?\NBeni işe alan olur mu?
+Dialogue: 9,0:11:40.08,0:11:43.38,BottomCenter,,0,0,0,,Bir iş bulamazsam festivale gidemem
+Dialogue: 9,0:11:43.46,0:11:46.54,BottomCenter,,0,0,0,,Ve ona doğum günü hediyesi de alamam.
+Dialogue: 9,0:11:47.17,0:11:49.46,BottomCenter,,0,0,0,,Sota buna çok sevinirdi.
+Dialogue: 9,0:11:50.46,0:11:51.50,BottomCenter,,0,0,0,,Biliyor musun...
+Dialogue: 9,0:11:51.58,0:11:56.96,BottomCenter,,0,0,0,,Kız arkadaşın buluşmanız için çok çalışıp para biriktirse kim mutlu olmaz ki?
+Dialogue: 9,0:11:57.04,0:11:58.33,BottomCenter,,0,0,0,,Öyle mi düşünüyorsun?
+Dialogue: 9,0:11:58.42,0:12:00.13,BottomCenter,,0,0,0,,Yüzde yüz eminim.
+Dialogue: 9,0:12:00.21,0:12:01.79,BottomCenter,,0,0,0,,Madoka-chan...
+Dialogue: 9,0:12:01.88,0:12:03.75,BottomCenter,,0,0,0,,Erkeksi birisin!
+Dialogue: 9,0:12:04.83,0:12:06.83,BottomCenter,,0,0,0,,Ne dedin sen?!
+Dialogue: 9,0:12:07.17,0:12:08.17,BottomCenter,,0,0,0,,Pekâlâ!
+Dialogue: 9,0:12:08.25,0:12:10.04,BottomCenter,,0,0,0,,Çok çalışıp buluşma için para biriktireceğim.
+Dialogue: 9,0:12:10.13,0:12:12.13,BottomCenter,,0,0,0,,Oshio-kun'un utangaç yüzünü ortaya çıkaracağım.
+Dialogue: 9,0:12:12.21,0:12:13.54,BottomCenter,,0,0,0,,Sonra da telefonumla fotoğrafını çekeceğim...
+Dialogue: 9,0:12:13.63,0:12:14.96,BottomCenter,,0,0,0,,Madoka-chan!
+Dialogue: 9,0:12:15.04,0:12:16.83,BottomCenter,,0,0,0,,Ben iş aramaya gidiyorum!
+Dialogue: 9,0:12:17.54,0:12:18.96,BottomCenter,,0,0,0,,T-Tamam.
+Dialogue: 9,0:12:19.04,0:12:22.04,BottomCenter,,0,0,0,,Ah, Koharu-chan. İşe mi gireceksin?
+Dialogue: 9,0:12:22.13,0:12:24.75,BottomCenter,,0,0,0,,Bol şans! Sana güveniyorum.
+Dialogue: 9,0:12:24.83,0:12:26.04,BottomCenter,,0,0,0,,E-Evet!
+Dialogue: 9,0:12:26.13,0:12:27.79,BottomCenter,,0,0,0,,Elimden geleni yapacağım!
+Dialogue: 9,0:12:29.46,0:12:30.79,BottomCenter,,0,0,0,,Bu arada.
+Dialogue: 9,0:12:30.88,0:12:34.33,BottomCenter,,0,0,0,,Madoka-chan, beğendiğin bir şey buldun mu?
+Dialogue: 9,0:12:34.42,0:12:36.38,BottomCenter,,0,0,0,,Mayo-san, bu kıyafetler çok güzel.
+Dialogue: 9,0:12:36.46,0:12:38.67,BottomCenter,,0,0,0,,Ama hiçbirinin bana yakışacağını sanmıyorum.
+Dialogue: 9,0:12:38.75,0:12:39.67,BottomCenter,,0,0,0,,Gerçekten mi?
+Dialogue: 9,0:12:39.75,0:12:43.33,BottomCenter,,0,0,0,,Normalde giymeyeceğin kıyafetler\N bile sana çok yakışabilir.
+Dialogue: 9,0:12:43.42,0:12:44.50,BottomCenter,,0,0,0,,Doğru.
+Dialogue: 9,0:12:44.58,0:12:45.83,BottomCenter,,0,0,0,,Evet ama...
+Dialogue: 9,0:12:45.92,0:12:48.58,BottomCenter,,0,0,0,,Bunlardan herhangi birini giyip...
+Dialogue: 9,0:12:48.67,0:12:51.54,BottomCenter,,0,0,0,,Herkesin içinde görülmekten çok utanırım.
+Dialogue: 9,0:12:51.92,0:12:56.42,BottomCenter,,0,0,0,,O zaman başka bir dükkâna bakmanı\Ntavsiye ederim, Madoka-chan.
+Dialogue: 9,0:13:01.17,0:13:03.54,BottomCenter,,0,0,0,,{\i1}Demek burası.
+Dialogue: 9,0:13:03.63,0:13:05.63,BottomCenter,,0,0,0,,Madoka-chan, daha önce buraya geldin mi?
+Dialogue: 9,0:13:05.71,0:13:08.63,BottomCenter,,0,0,0,,Sakuraba'da yaşadığım zamanlarda,\Nçok uzun zaman önce gelmiştim.
+Dialogue: 9,0:13:08.71,0:13:11.08,BottomCenter,,0,0,0,,G-Gerçekten içeri girecek miyiz?
+Dialogue: 9,0:13:11.17,0:13:15.71,BottomCenter,,0,0,0,,Başka çaremiz yok. Mayo-san burayı önerdi.
+Dialogue: 9,0:13:15.79,0:13:17.83,BottomCenter,,0,0,0,,H-Haklısın...
+Dialogue: 9,0:13:18.75,0:13:22.00,BottomCenter,,0,0,0,,Shizuku-san'ın gelip beni rahatsız edeceğine eminim
+Dialogue: 9,0:13:22.08,0:13:24.08,BottomCenter,,0,0,0,,Beni hiç rahat bırakmıyor.
+Dialogue: 9,0:13:26.13,0:13:27.83,BottomCenter,,0,0,0,,Affedersiniz.
+Dialogue: 9,0:13:27.92,0:13:30.33,BottomCenter,,0,0,0,,Aa? Shizuku-san'ı göremiyorum.
+Dialogue: 9,0:13:30.42,0:13:31.83,BottomCenter,,0,0,0,,Arka tarafta mı acaba?
+Dialogue: 9,0:13:37.71,0:13:40.67,BottomCenter,,0,0,0,,Shizuku-san! Madoka geldi!
+Dialogue: 9,0:13:40.75,0:13:42.21,BottomCenter,,0,0,0,,Burada mısın?
+Dialogue: 9,0:13:42.92,0:13:46.63,BottomCenter,,0,0,0,,Burada kimse yok mu?\NNe kadar da sorumsuzca...
+Dialogue: 9,0:13:46.71,0:13:48.54,BottomCenter,,0,0,0,,Burada değilse yapacak bir şey yok.
+Dialogue: 9,0:13:48.63,0:13:50.83,BottomCenter,,0,0,0,,H-Hadi gidelim, Madoka-chan! Çabuk.
+Dialogue: 9,0:13:51.17,0:13:53.04,BottomCenter,,0,0,0,,Aşırı korkmuş görünüyorsun.
+Dialogue: 9,0:13:53.13,0:13:54.04,BottomCenter,,0,0,0,,Ha?
+Dialogue: 9,0:13:55.67,0:13:57.42,BottomCenter,,0,0,0,,Ah, Madoka.
+Dialogue: 9,0:13:57.50,0:13:59.17,BottomCenter,,0,0,0,,R-Ren?!
+Dialogue: 9,0:13:59.25,0:14:00.71,BottomCenter,,0,0,0,,Ren-kun da burada mı çalışıyor?!
+Dialogue: 9,0:14:02.13,0:14:04.46,BottomCenter,,0,0,0,,Ah, Sato-san. Sen de buradaymışsın.
+Dialogue: 9,0:14:04.54,0:14:05.71,BottomCenter,,0,0,0,,Yippee!
+Dialogue: 9,0:14:05.79,0:14:07.67,BottomCenter,,0,0,0,,Y-Yippee.
+Dialogue: 9,0:14:07.75,0:14:09.88,BottomCenter,,0,0,0,,Midorikawa'dan buraya kadar mı geldin?
+Dialogue: 9,0:14:09.96,0:14:12.54,BottomCenter,,0,0,0,,R-Ren, sen neden buradasın?
+Dialogue: 9,0:14:12.63,0:14:14.00,BottomCenter,,0,0,0,,Ne demek istiyorsun?
+Dialogue: 9,0:14:14.08,0:14:15.96,BottomCenter,,0,0,0,,Burada yaşıyorum ya.
+Dialogue: 9,0:14:16.04,0:14:17.54,BottomCenter,,0,0,0,,Ş-Şey, çünkü...
+Dialogue: 9,0:14:17.63,0:14:21.38,BottomCenter,,0,0,0,,Ailenin dükkânında çalışmaktansa\Nölmeyi tercih edeceğini söylemiştin.
+Dialogue: 9,0:14:21.46,0:14:23.58,BottomCenter,,0,0,0,,Bunu hatırlamana inanamıyorum.
+Dialogue: 9,0:14:23.67,0:14:25.33,BottomCenter,,0,0,0,,O ilkokuldayken olmuştu, değil mi?
+Dialogue: 9,0:14:26.96,0:14:29.88,BottomCenter,,0,0,0,,{\i1}Ren-kun'u gerçekten ama gerçekten\Nçok seviyor, değil mi?
+Dialogue: 9,0:14:29.96,0:14:33.08,BottomCenter,,0,0,0,,Normalde burada ablam çalışır.
+Dialogue: 9,0:14:33.17,0:14:35.21,BottomCenter,,0,0,0,,Ama bu sabah...
+Dialogue: 9,0:14:36.17,0:14:39.54,BottomCenter,,0,0,0,,Hava çok sıcak, Sendai'ye gidip\Nzunda shake içerek serinleyeceğim!
+Dialogue: 9,0:14:39.63,0:14:40.63,BottomCenter,,0,0,0,,Yippee!
+Dialogue: 9,0:14:40.71,0:14:43.46,BottomCenter,,0,0,0,,Bir anda çekip gitti, ben de\Nmecburen işe bakmak zorunda kaldım.
+Dialogue: 9,0:14:43.54,0:14:45.17,BottomCenter,,0,0,0,,Gerçekten baş belası biri.
+Dialogue: 9,0:14:45.25,0:14:46.67,BottomCenter,,0,0,0,,{\i1}Tam da böyle bir şey söylerdi.
+Dialogue: 9,0:14:46.75,0:14:49.17,BottomCenter,,0,0,0,,İşte bugün bu yüzden buradayım.
+Dialogue: 9,0:14:49.25,0:14:50.96,BottomCenter,,0,0,0,,A-Anladım.
+Dialogue: 9,0:14:51.04,0:14:52.67,BottomCenter,,0,0,0,,Peki, seni buraya getiren ne?
+Dialogue: 9,0:14:52.75,0:14:56.38,BottomCenter,,0,0,0,,H-Hiç... Sadece selam vermek için uğradım.
+Dialogue: 9,0:14:56.46,0:14:58.96,BottomCenter,,0,0,0,,Neyse, ben artık gideyim.
+Dialogue: 9,0:14:59.04,0:15:00.04,BottomCenter,,0,0,0,,Hadi Koharu!
+Dialogue: 9,0:15:02.46,0:15:04.67,BottomCenter,,0,0,0,,Hey, ne yapıyorsun?
+Dialogue: 9,0:15:04.75,0:15:06.50,BottomCenter,,0,0,0,,Daha işin bitmedi!
+Dialogue: 9,0:15:06.58,0:15:08.21,BottomCenter,,0,0,0,,H-Hey, ne yapıyorsun—?!
+Dialogue: 9,0:15:08.58,0:15:09.83,BottomCenter,,0,0,0,,R-Ren-kun!
+Dialogue: 9,0:15:09.92,0:15:12.42,BottomCenter,,0,0,0,,Madoka-chan kendine yeni bir kıyafet arıyor.
+Dialogue: 9,0:15:12.50,0:15:14.13,BottomCenter,,0,0,0,,Ona bir kombin seçebilir misin?
+Dialogue: 9,0:15:15.00,0:15:16.92,BottomCenter,,0,0,0,,Koharu! Cidden ama!
+Dialogue: 9,0:15:17.92,0:15:19.71,BottomCenter,,0,0,0,,Yine bana vurdun!
+Dialogue: 9,0:15:19.79,0:15:21.08,BottomCenter,,0,0,0,,Hak ettin!
+Dialogue: 9,0:15:21.17,0:15:24.88,BottomCenter,,0,0,0,,Madoka, sanırım bizden daha önce\Nhiçbir şey satın almadın.
+Dialogue: 9,0:15:24.96,0:15:27.88,BottomCenter,,0,0,0,,Pekâlâ, sana güzel birkaç parça seçeyim.
+Dialogue: 9,0:15:27.96,0:15:29.50,BottomCenter,,0,0,0,,Ne?!
+Dialogue: 9,0:15:32.42,0:15:34.88,BottomCenter,,0,0,0,,Vay canına! Çok havalı görünüyorsun!
+Dialogue: 9,0:15:34.96,0:15:36.88,BottomCenter,,0,0,0,,İngiliz bir rock grubunun tişörtü.
+Dialogue: 9,0:15:36.96,0:15:39.17,BottomCenter,,0,0,0,,Haki yeşili, hafif bir askerî ceket.
+Dialogue: 9,0:15:39.25,0:15:41.13,BottomCenter,,0,0,0,,Ve yüksek bilekli spor ayakkabılarla tamamlanmış.
+Dialogue: 9,0:15:41.21,0:15:44.88,BottomCenter,,0,0,0,,Ceket, üzerine özel desenler \Nboyanmış benzersiz bir parça.
+Dialogue: 9,0:15:44.96,0:15:47.88,BottomCenter,,0,0,0,,Madoka-chan! Fotoğrafını çekeyim!
+Dialogue: 9,0:15:47.96,0:15:48.92,BottomCenter,,0,0,0,,Ne?
+Dialogue: 9,0:15:49.38,0:15:51.96,BottomCenter,,0,0,0,,Hey, fotoğraf çekmene kim izin verdi?!
+Dialogue: 9,0:15:52.04,0:15:53.38,BottomCenter,,0,0,0,,Güzel oldu, değil mi?
+Dialogue: 9,0:15:53.46,0:15:56.96,BottomCenter,,0,0,0,,Bacakların uzun, o yüzden\Nher kıyafeti taşıyabilirsin.
+Dialogue: 9,0:16:01.88,0:16:05.04,BottomCenter,,0,0,0,,Ren, bu tarzı seviyor musun?
+Dialogue: 9,0:16:05.50,0:16:07.25,BottomCenter,,0,0,0,,Ona sordu!
+Dialogue: 9,0:16:07.33,0:16:10.79,BottomCenter,,0,0,0,,Elbette seviyorum! Havalı görünüyor, değil mi?
+Dialogue: 9,0:16:13.04,0:16:14.29,BottomCenter,,0,0,0,,Anladım...
+Dialogue: 9,0:16:15.04,0:16:16.88,BottomCenter,,0,0,0,,Bunları seçtiğin için teşekkürler.
+Dialogue: 9,0:16:16.96,0:16:18.75,BottomCenter,,0,0,0,,Hepsini alacağım. Ne kadar tuttu?
+Dialogue: 9,0:16:18.83,0:16:20.75,BottomCenter,,0,0,0,,Epey cömertsin.
+Dialogue: 9,0:16:22.17,0:16:23.96,BottomCenter,,0,0,0,,Bir dakika bekle.
+Dialogue: 9,0:16:24.04,0:16:25.46,BottomCenter,,0,0,0,,Bu arada, Madoka.
+Dialogue: 9,0:16:26.42,0:16:29.04,BottomCenter,,0,0,0,,Yakında Omi'de bir yaz festivali var.
+Dialogue: 9,0:16:29.13,0:16:30.13,BottomCenter,,0,0,0,,Evet.
+Dialogue: 9,0:16:30.21,0:16:34.33,BottomCenter,,0,0,0,,Oldukça büyük bir festival.\NBeraber gitmek ister misin?
+Dialogue: 9,0:16:34.42,0:16:35.42,BottomCenter,,0,0,0,,Olur, gidelim.
+Dialogue: 9,0:16:38.98,0:16:40.65,BottomCenter,,0,0,0,,Şey... sıcak hava nedeniyle\Nyüzde %30 indirim var...
+Dialogue: 9,0:16:40.71,0:16:43.08,BottomCenter,,0,0,0,,Seni ilk kez çalışırken görüyorum.
+Dialogue: 9,0:16:43.71,0:16:46.21,BottomCenter,,0,0,0,,Bu işi çok iyi yapıyorsun, Ren.
+Dialogue: 9,0:16:50.29,0:16:52.29,BottomCenter,,0,0,0,,Kazandım.
+Dialogue: 9,0:16:52.38,0:16:54.67,BottomCenter,,0,0,0,,Ne demek istediğini anlamıyorum.
+Dialogue: 9,0:16:54.75,0:16:56.38,BottomCenter,,0,0,0,,Toplam bu kadar.
+Dialogue: 9,0:17:05.29,0:17:08.29,BottomCenter,,0,0,0,,Koharu! Bunu nasıl yaparsın—
+Dialogue: 9,0:17:08.38,0:17:09.75,BottomCenter,,0,0,0,,Ama bir dakika, Madoka-chan.
+Dialogue: 9,0:17:09.83,0:17:11.33,BottomCenter,,0,0,0,,Az önce Ren-kun'la birlikte festivale gitmek için...
+Dialogue: 9,0:17:11.42,0:17:13.29,BottomCenter,,0,0,0,,Gizlice plan yapmadınız mı?
+Dialogue: 9,0:17:13.38,0:17:15.83,BottomCenter,,0,0,0,,Ne?! Ne zaman—
+Dialogue: 9,0:17:16.75,0:17:18.21,BottomCenter,,0,0,0,,Birlikte gitmek ister misin?
+Dialogue: 9,0:17:18.29,0:17:19.38,BottomCenter,,0,0,0,,Olur, gidelim.
+Dialogue: 9,0:17:20.08,0:17:22.38,BottomCenter,,0,0,0,,Ha? Haklısın...
+Dialogue: 9,0:17:22.46,0:17:24.75,BottomCenter,,0,0,0,,Festivale gitmek için gerçekten sözleşmişiz...
+Dialogue: 9,0:17:25.54,0:17:27.25,BottomCenter,,0,0,0,,Ciddi misin?!
+Dialogue: 9,0:17:27.33,0:17:29.83,BottomCenter,,0,0,0,,Yaşasın! Artık ikimiz adına da heyecanlandım.
+Dialogue: 9,0:17:35.13,0:17:38.71,BottomCenter,,0,0,0,,Hey Koharu. İş aramıyor muydun?
+Dialogue: 9,0:17:38.79,0:17:40.13,BottomCenter,,0,0,0,,E-Evet...
+Dialogue: 9,0:17:40.46,0:17:44.08,BottomCenter,,0,0,0,,Benim çalıştığım sahil kafesinde\Nçalışmak ister misin?
+Dialogue: 9,0:17:44.17,0:17:45.42,BottomCenter,,0,0,0,,G-Gerçekten mi?
+Dialogue: 9,0:17:45.50,0:17:48.96,BottomCenter,,0,0,0,,Evet. Geçici olarak birini arıyorlar.
+Dialogue: 9,0:17:49.04,0:17:49.96,BottomCenter,,0,0,0,,Ne zaman?!
+Dialogue: 9,0:17:50.04,0:17:51.58,BottomCenter,,0,0,0,,Yarın. Çok mu ani oldu?
+Dialogue: 9,0:17:51.67,0:17:52.83,BottomCenter,,0,0,0,,H-Hiç de değil!
+Dialogue: 9,0:17:52.92,0:17:56.04,BottomCenter,,0,0,0,,Hep şık bir kafede çalışmak istemişimdir!
+Dialogue: 9,0:17:56.13,0:17:58.08,BottomCenter,,0,0,0,,İ-İyi oldu, sevindim.
+Dialogue: 9,0:17:58.17,0:18:00.38,BottomCenter,,0,0,0,,Arkadaşlar gerçekten\Nhayattaki en güzel şey.
+Dialogue: 9,0:18:00.46,0:18:02.63,BottomCenter,,0,0,0,,Ah, arkadaşlardan söz açılmışken!
+Dialogue: 9,0:18:02.71,0:18:04.50,BottomCenter,,0,0,0,,H-Hey! Koharu?!
+Dialogue: 9,0:18:04.58,0:18:07.13,BottomCenter,,0,0,0,,Burada beni bekle!\NHemen döneceğim!
+Dialogue: 9,0:18:07.92,0:18:11.17,BottomCenter,,0,0,0,,{\i1}Madoka beni gerçekten hazırlıksız yakaladı.
+Dialogue: 9,0:18:11.50,0:18:16.04,BottomCenter,,0,0,0,,{\i1}Onu festivale sadece biraz\Nkızdırmak için davet etmiştim.
+Dialogue: 9,0:18:16.96,0:18:20.79,BottomCenter,,0,0,0,,{\i1}Eskiden böyle şeyler söyleyen biri\Nhiç değildi.
+Dialogue: 9,0:18:25.46,0:18:26.75,BottomCenter,,0,0,0,,Ren-kun!
+Dialogue: 9,0:18:27.17,0:18:29.67,BottomCenter,,0,0,0,,Pardon, sana bir şey sormak istiyordum.
+Dialogue: 9,0:18:30.67,0:18:32.17,BottomCenter,,0,0,0,,Sato-san?
+Dialogue: 9,0:18:32.96,0:18:33.88,BottomCenter,,0,0,0,,Şey...
+Dialogue: 9,0:18:33.96,0:18:37.63,BottomCenter,,0,0,0,,Oshio-kun'un şu sıralar gerçekten istediği\Nbir şey var mı, biliyor musun?
+Dialogue: 9,0:18:37.71,0:18:39.67,BottomCenter,,0,0,0,,Sota'nın gerçekten istediği bir şey mi?
+Dialogue: 9,0:18:39.75,0:18:43.17,BottomCenter,,0,0,0,,{\i1}Aferin, sonunda gerçekten\Nkız arkadaşı gibi davranıyorsun.
+Dialogue: 9,0:18:43.46,0:18:47.96,BottomCenter,,0,0,0,,Düşününce, geçen gün işteyken\Nsaatinin bozulduğundan bahsetmişti.
+Dialogue: 9,0:18:48.04,0:18:50.42,BottomCenter,,0,0,0,,Bir saat! Markasını biliyor musun?
+Dialogue: 9,0:18:50.50,0:18:53.21,BottomCenter,,0,0,0,,Markasını mı demek istiyorsun?
+Dialogue: 9,0:18:54.04,0:18:56.71,BottomCenter,,0,0,0,,{\i1}Bari bana bir iyilik borçlu kalsın.
+Dialogue: 9,0:18:57.00,0:18:58.38,BottomCenter,,0,0,0,,Al, bunun hakkında ne düşünüyorsun?
+Dialogue: 9,0:18:58.46,0:19:00.42,BottomCenter,,0,0,0,,20.000 yen'e oldukça uygun.
+Dialogue: 9,0:19:00.50,0:19:02.13,BottomCenter,,0,0,0,,Vay! Güzelmiş.
+Dialogue: 9,0:19:02.21,0:19:03.96,BottomCenter,,0,0,0,,Ona çok yakışır.
+Dialogue: 9,0:19:04.04,0:19:05.67,BottomCenter,,0,0,0,,Teşekkürler, Ren-kun!
+Dialogue: 9,0:19:07.04,0:19:11.29,BottomCenter,,0,0,0,,Şey... Ren-kun,\Nsana bir şey daha sorabilir miyim?
+Dialogue: 9,0:19:11.38,0:19:12.25,BottomCenter,,0,0,0,,Nedir?
+Dialogue: 9,0:19:12.67,0:19:15.46,BottomCenter,,0,0,0,,Gerçekten sıcak havalarda indirim oluyor mu?
+Dialogue: 9,0:19:18.17,0:19:20.92,BottomCenter,,0,0,0,,Oluyor. Almak istediğin\Nbir şey mi var?
+Dialogue: 9,0:19:21.00,0:19:23.96,BottomCenter,,0,0,0,,H-Hayır, sadece merak ettim.
+Dialogue: 9,0:19:24.04,0:19:26.25,BottomCenter,,0,0,0,,Neyse, Madoka-chan'la tekrar\Ngeleceğimizden emin olabilirsin!
+Dialogue: 9,0:19:26.33,0:19:27.54,BottomCenter,,0,0,0,,Teşekkürler.
+Dialogue: 9,0:19:32.04,0:19:36.08,BottomCenter,,0,0,0,,Yoksa düşündüğümden daha mı dikkatlidir? Bilmiyorum...
+Dialogue: 9,0:19:36.92,0:19:41.50,BottomCenter,,0,0,0,,Ama Madoka'nın değişmesinin \Nnedeni belki de Sato-san'dır.
+Dialogue: 9,0:19:45.83,0:19:47.71,BottomCenter,,0,0,0,,Her neyse...
+Dialogue: 9,0:19:48.50,0:19:51.83,BottomCenter,,0,0,0,,{\i1}Onu da izleme listeme eklesem iyi olacak.
+Dialogue: 9,0:19:51.92,0:19:53.88,BottomCenter,,0,0,0,,Kusura bakma, Madoka-chan!
+Dialogue: 9,0:19:53.96,0:19:56.46,BottomCenter,,0,0,0,,Çok uzun sürdü! Dışarısı fena sıcak!
+Dialogue: 9,0:20:00.67,0:20:03.17,TopCenter,,0,0,0,,FESTİVAL BÜTÇESİ: YAKLAŞIK 3.000 YEN? / SAAT: 20.000 YEN
+Dialogue: 9,0:20:07.67,0:20:10.17,BottomCenter,,0,0,0,,{\i1}Sahil kenarında bir kafe, ha?
+Dialogue: 9,0:20:10.92,0:20:12.92,BottomCenter,,0,0,0,,Acaba nasıl bir yer!
+Dialogue: 9,0:20:15.21,0:20:16.67,TopCenter,,0,0,0,,YEMEKHANE
+Dialogue: 9,0:20:16.75,0:20:18.71,TopCenter,,0,0,0,,BUGÜNÜN ÖĞLE YEMEĞİ
+Dialogue: 9,0:20:19.29,0:20:20.46,BottomCenter,,0,0,0,,Burası kafe değil.
+Dialogue: 9,0:20:20.54,0:20:21.88,BottomCenter,,0,0,0,,Kafe işte!
+Dialogue: 9,0:20:21.96,0:20:23.17,BottomCenter,,0,0,0,,Madoka-chan.
+Dialogue: 9,0:20:23.25,0:20:24.42,BottomCenter,,0,0,0,,Şunu görüyor musun?
+Dialogue: 9,0:20:24.50,0:20:26.25,BottomCenter,,0,0,0,,Kahve servis ediyoruz.
+Dialogue: 9,0:20:27.63,0:20:30.58,BottomCenter,,0,0,0,,Bu mantıkla otomat da\Nkafe sayılır o zaman!
+Dialogue: 9,0:20:30.67,0:20:32.92,BottomCenter,,0,0,0,,Çalışanlara sınırsız kahve!
+Dialogue: 9,0:20:33.00,0:20:36.17,BottomCenter,,0,0,0,,Ben... hiç kahve içemem.
+Dialogue: 9,0:20:36.46,0:20:38.79,BottomCenter,,0,0,0,,Her neyse, çabuk hazırlan artık!
+Dialogue: 9,0:20:41.21,0:20:43.54,BottomCenter,,0,0,0,,Pekâlâ, gidip müdüre\Nmerhaba diyelim.
+Dialogue: 9,0:20:43.63,0:20:44.79,BottomCenter,,0,0,0,,T-Tamam!
+Dialogue: 9,0:20:46.21,0:20:47.88,BottomCenter,,0,0,0,,Ah, çok heyecanlandım!
+Dialogue: 9,0:20:47.96,0:20:50.58,BottomCenter,,0,0,0,,Umarım müdür iyi biridir.
+Dialogue: 9,0:20:56.25,0:20:57.13,BottomCenter,,0,0,0,,Ha?
+Dialogue: 9,0:21:01.13,0:21:03.13,BottomCenter,,0,0,0,,Ç-Çok korkunç görünüyor!
+Dialogue: 9,0:21:04.04,0:21:06.88,BottomCenter,,0,0,0,,Hey Koharu. Neden öylece kaldın?
+Dialogue: 9,0:21:06.96,0:21:08.46,BottomCenter,,0,0,0,,Hadi, kendini tanıt!
+Dialogue: 9,0:21:08.54,0:21:10.88,BottomCenter,,0,0,0,,B-Ben Sato Koharu!
+Dialogue: 9,0:21:10.96,0:21:13.21,BottomCenter,,0,0,0,,Beni işe aldığınız için teşekkür ederim!
+Dialogue: 9,0:21:13.29,0:21:16.08,BottomCenter,,0,0,0,,Ushio... Gen...
+Dialogue: 9,0:21:16.54,0:21:18.17,BottomCenter,,0,0,0,,{\i1}Kızgın mı acaba?
+Dialogue: 9,0:21:18.58,0:21:19.75,BottomCenter,,0,0,0,,O halde, müdürüm!
+Dialogue: 9,0:21:19.83,0:21:23.33,BottomCenter,,0,0,0,,Ön tarafla biz ilgileniriz,\Nsiz de geri kalanını halledersiniz.
+Dialogue: 9,0:21:25.71,0:21:27.25,BottomCenter,,0,0,0,,Tamam, hadi gidelim Koharu.
+Dialogue: 9,0:21:27.33,0:21:29.33,BottomCenter,,0,0,0,,B-Bekle, kendimi toparlamak için\Nbiraz zamana ihtiyacım var...
+Dialogue: 9,0:21:29.79,0:21:31.17,BottomCenter,,0,0,0,,Ne demek istiyorsun?
+Dialogue: 9,0:21:31.25,0:21:34.13,BottomCenter,,0,0,0,,Hadi, kendine gel.\NBirazdan açılıyoruz.
+Dialogue: 9,0:21:34.83,0:21:36.88,BottomCenter,,0,0,0,,Ne? Eğitim yok mu?
+Dialogue: 9,0:21:38.88,0:21:42.08,BottomCenter,,0,0,0,,Sadece siparişleri al, yemekleri götür ve\Nfırsat buldukça bulaşıkları yıka.
+Dialogue: 9,0:21:42.17,0:21:43.08,BottomCenter,,0,0,0,,Hepsi bu!
+Dialogue: 9,0:21:43.17,0:21:44.58,BottomCenter,,0,0,0,,Bu hiç açıklayıcı olmadı!
+Dialogue: 9,0:21:44.67,0:21:46.38,BottomCenter,,0,0,0,,İçeri girebilir miyiz?
+Dialogue: 9,0:21:48.00,0:21:50.46,BottomCenter,,0,0,0,,Başlıyoruz! Sadece benim yaptığımı yap.
+Dialogue: 9,0:21:50.54,0:21:51.42,BottomCenter,,0,0,0,,Ne?
+Dialogue: 9,0:21:51.83,0:21:53.67,BottomCenter,,0,0,0,,Hoş geldiniz!
+Dialogue: 9,0:21:53.75,0:21:54.83,BottomCenter,,0,0,0,,Şey! ah!
+Dialogue: 9,0:21:54.92,0:21:59.00,BottomCenter,,0,0,0,,H-H-Hoş geldiniz!
+Dialogue: 9,0:23:35.42,0:23:37.33,BottomCenter,,0,0,0,,Gelecek bölüm: "Café Ushio."
+Dialogue: 9,0:23:37.42,0:23:39.17,BottomCenter,,0,0,0,,Sato-san'ı benden çaldılar!
