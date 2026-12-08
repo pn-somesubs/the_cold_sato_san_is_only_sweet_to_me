@@ -1,0 +1,449 @@
+[Script Info]
+Title: pn-SomeSubs - The Cold Sato-san is Only Sweet to Me
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Default Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.00,Default,MADOKA,0,0,0,,{\fs17\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever\pos(6,-5.67)}\N{\pos(20,1)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} Umav\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Umav\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:00:04.30,0:00:05.57,Default,MADOKA,0,0,0,,Hey, Koharu!
+Dialogue: 0,0:00:05.57,0:00:07.90,Default,MADOKA,0,0,0,,7 numaralı masaya su vermeyi unuttun!
+Dialogue: 0,0:00:07.90,0:00:09.44,Default,KOHARU,0,0,0,,T-Tamam!
+Dialogue: 0,0:00:09.44,0:00:11.61,Default,MALE CUSTOMER A,0,0,0,,Of, hava çok sıcak.
+Dialogue: 0,0:00:11.61,0:00:15.24,Default,KOHARU,0,0,0,,B-Beklettiğim için özür dilerim...
+Dialogue: 0,0:00:15.24,0:00:17.92,Default,KOHARU,0,0,0,,S-Sularınız... buyurun...
+Dialogue: 0,0:00:17.92,0:00:20.45,Default,MALE CUSTOMER A,0,0,0,,İ-İyi misiniz genç hanım?
+Dialogue: 0,0:00:20.45,0:00:22.35,Default,MALE CUSTOMER B,0,0,0,,Bir şey mi oldu?
+Dialogue: 0,0:01:55.39,0:01:57.09,Default Top,KOHARU,0,0,0,,U-Ushio-san!
+Dialogue: 1,0:01:55.30,0:01:59.80,Default,SIGN,0,0,0,,{\fad(527,471)\fnArial\fs16\bord1\shad1\c&H3CAB77&\4c&HFFF5FF&\3c&HDDFFEE&\pos(136,271)}10. Bölüm
+Dialogue: 0,0:01:55.30,0:01:59.80,Default,SIGN,0,0,0,,{\fad(527,471)\p1\bord0\an8\shad0\c&H3CAB77&\frz359.9\pos(135.5,272)\fscx31\fscy2}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:01:55.30,0:01:59.80,Default,SIGN,0,0,0,,{\fad(527,471)\fnArial\fs20\bord1\shad1\c&H3CAB77&\4c&HFFF5FF&\3c&HDDFFEE&\pos(133,349)}Ushio Kafe
+Dialogue: 0,0:01:55.30,0:01:59.80,Default,SIGN,0,0,0,,{\fad(527,471)\p1\bord0\an8\shad0\c&HF77BE7&\frz359.9\pos(134.5,350)\fscx39\fscy2}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 0,0:01:57.09,0:01:59.48,Default Top,KOHARU,0,0,0,,Dört deniz ürünlü pilav kasesi, lütfen!
+Dialogue: 0,0:02:05.81,0:02:08.47,Default,KOHARU,0,0,0,,Bir dakika... Deniz ürünlü kase mi?
+Dialogue: 0,0:02:08.47,0:02:10.29,Default,KOHARU,0,0,0,,Hem de bir kafede mi?
+Dialogue: 0,0:02:10.29,0:02:12.33,Default,MADOKA,0,0,0,,Koharu! C-3 masasına su götür!
+Dialogue: 0,0:02:12.33,0:02:14.28,Default,KOHARU,0,0,0,,T-Tamam!
+Dialogue: 0,0:02:14.28,0:02:16.28,Default,SIGN,0,0,0,,{\an9\b1\c&H07CCC5&\shad0\bord3\3c&H262B31&}Şoke Eden Fotoğraf!
+Dialogue: 0,0:02:14.28,0:02:16.28,Default,SIGN,0,0,0,,{\an7\b1\shad0\bord3\3c&H902721&}Sudan Çıkan Karanlık Bir Gölge
+Dialogue: 0,0:02:16.28,0:02:19.28,Italics,KOHARU,0,0,0,,Bu kez heyecanlanmamalıyım...
+Dialogue: 0,0:02:19.28,0:02:22.03,Default,SIGN,0,0,0,,{\an7\fs22\b1\shad0\bord3\3c&H902721&}Sudan Çıkan Karanlık Bir Gölge\N{\fs26\c&H4F01AC&\3c&HFFFFFF&\4c&HAA7C27&\shad2}Tahmini Uzunluk: 10 Metre
+Dialogue: 0,0:02:23.25,0:02:25.64,Default,KOHARU,0,0,0,,B-Beklettiğim için özür dilerim.
+Dialogue: 0,0:02:25.64,0:02:26.91,Default,KOHARU,0,0,0,,Suyunuz, buyurun.
+Dialogue: 0,0:02:31.12,0:02:33.43,Default,KOHARU,0,0,0,,B-Beyefendi! B-Bakar mısınız...
+Dialogue: 0,0:02:33.43,0:02:35.71,Default,KOHARU,0,0,0,,Ş-Şey, burada sigara içmek... yasak...
+Dialogue: 0,0:02:35.71,0:02:37.42,Default,KOHARU,0,0,0,,Sigaranızı... Söndürür müsünüz lütfen...
+Dialogue: 0,0:02:38.54,0:02:39.86,Default,MALE CUSTOMER C,0,0,0,,Ne dedin sen?
+Dialogue: 0,0:02:40.90,0:02:44.12,Default,MALE CUSTOMER C,0,0,0,,Daha bunun şu kadarı var.
+Dialogue: 0,0:02:44.12,0:02:46.73,Default,MALE CUSTOMER C,0,0,0,,Şimdi söndürürsem\Nyazık olmaz mı?
+Dialogue: 0,0:02:47.08,0:02:49.22,Default,KOHARU,0,0,0,,A-Ama yine de...
+Dialogue: 0,0:02:51.46,0:02:56.36,Default,MALE CUSTOMER C,0,0,0,,Hem soğuksun hem de hiç sevimli değilsin.\NÜstelik düşünceli bile değilsin.
+Dialogue: 0,0:02:56.36,0:02:59.29,Default,MALE CUSTOMER C,0,0,0,,Gerçek hayatta nasıl\Nayakta kalacaksın böyle?
+Dialogue: 0,0:03:02.32,0:03:06.04,Italics,KOHARU,0,0,0,,Eyvah. Şimdi ağlarsam\Ndaha çok sorun çıkar.
+Dialogue: 0,0:03:06.04,0:03:10.45,Default,MALE CUSTOMER C,0,0,0,,Bu gidişle kimse seninle\Nevlenmek istemeyecek.
+Dialogue: 0,0:03:15.76,0:03:16.96,Default,KOHARU,0,0,0,,Söndürün.
+Dialogue: 0,0:03:21.01,0:03:24.79,Default,MALE CUSTOMER C,0,0,0,,Bu tavırlar da ne—
+Dialogue: 0,0:03:26.27,0:03:30.36,Default,KOHARU,0,0,0,,Sigaranızı söndürün. Hemen.
+Dialogue: 0,0:03:35.28,0:03:38.24,Default,MALE CUSTOMER C,0,0,0,,P-Peki, tamam...
+Dialogue: 0,0:03:39.52,0:03:40.56,Default,KOHARU,0,0,0,,Siparişiniz?
+Dialogue: 0,0:03:40.56,0:03:41.33,Default,MALE CUSTOMER C,0,0,0,,Ha?
+Dialogue: 0,0:03:41.33,0:03:42.46,Default,KOHARU,0,0,0,,Ne sipariş edeceksiniz?
+Dialogue: 0,0:03:42.46,0:03:44.56,Default,MALE CUSTOMER C,0,0,0,,B-Bir ramen.
+Dialogue: 0,0:03:44.56,0:03:46.76,Default,KOHARU,0,0,0,,Hemen getiriyorum.
+Dialogue: 0,0:03:55.56,0:03:59.97,Default,KOHARU,0,0,0,,B-Ben ne yaptım?!
+Dialogue: 0,0:03:59.97,0:04:02.08,Default,MADOKA,0,0,0,,Koharu, fenasın!
+Dialogue: 0,0:04:02.29,0:04:03.98,Default,MADOKA,0,0,0,,Çok iyi hallettin!
+Dialogue: 0,0:04:03.98,0:04:07.01,Default,MADOKA,0,0,0,,O sinir bozucu ihtiyarı susturdun!
+Dialogue: 0,0:04:07.01,0:04:09.09,Default,KOHARU,0,0,0,,B-Başarılı mıydım?
+Dialogue: 0,0:04:09.09,0:04:11.52,Default,MADOKA,0,0,0,,Resmen deneyimli bir garson gibiydin.
+Dialogue: 0,0:04:11.52,0:04:13.16,Default,MADOKA,0,0,0,,Seni hafife almışım!
+Dialogue: 0,0:04:11.89,0:04:13.16,Default Top,KOHARU,0,0,0,,Ah!
+Dialogue: 0,0:04:13.80,0:04:15.40,Default,MADOKA,0,0,0,,Madem öyle...
+Dialogue: 0,0:04:14.41,0:04:15.40,Default Top,COUPLE MAN,0,0,0,,Gerçekten mi?
+Dialogue: 0,0:04:15.40,0:04:18.28,Default,MADOKA,0,0,0,,C-5 ve C-6 masalarındaki \N aşk kuşlarıyla ilgilenir misin?
+Dialogue: 0,0:04:19.13,0:04:22.90,Default,MADOKA,0,0,0,,Yemeklerini bitireli iki saat oldu ama\Nhâlâ sohbet edip duruyorlar!
+Dialogue: 0,0:04:22.90,0:04:25.91,Default,MADOKA,0,0,0,,O kadar uzun oturacaklarsa\Nbir kafeye gitmeliler, değil mi?
+Dialogue: 0,0:04:25.91,0:04:26.88,Default,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:04:27.40,0:04:29.78,Default,KOHARU,0,0,0,,Gördün mü? Burası sonuçta kafe değilmiş!
+Dialogue: 0,0:04:36.63,0:04:40.60,Default,KOHARU,0,0,0,,Ah öyle davrandığıma\Ninanamıyorum...
+Dialogue: 0,0:04:40.60,0:04:44.86,Default,MADOKA,0,0,0,,Koharu, bugün senin sayende\Nmasalarımız çok hızlı boşaldı.
+Dialogue: 0,0:04:44.86,0:04:48.58,Default,MADOKA,0,0,0,,Ortalık sakinleşti. Git biraz dinlen.
+Dialogue: 0,0:04:48.58,0:04:49.57,Default,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:04:49.57,0:04:51.68,Default,KOHARU,0,0,0,,Peki ya sen, Madoka-chan?
+Dialogue: 0,0:04:51.68,0:04:54.56,Default,MADOKA,0,0,0,,Önce ben senin yerine bakarım, sonra değişiriz.
+Dialogue: 0,0:04:54.56,0:04:55.91,Default,MADOKA,0,0,0,,Çok yoruldun, değil mi?
+Dialogue: 0,0:04:55.91,0:04:57.40,Default,MALE CUSTOMER D,0,0,0,,Bakar mısınız!
+Dialogue: 0,0:04:57.40,0:04:58.89,Default,MADOKA,0,0,0,,Hemen geliyorum!
+Dialogue: 0,0:04:58.89,0:04:59.94,Default,MADOKA,0,0,0,,Hadi, sen molana çık.
+Dialogue: 0,0:05:01.90,0:05:04.40,Default,KOHARU,0,0,0,,T-Teşekkürler!
+Dialogue: 0,0:05:08.46,0:05:09.99,Default,KOHARU,0,0,0,,Affedersiniz.
+Dialogue: 0,0:05:13.76,0:05:15.32,Default,KOHARU,0,0,0,,Ç-Çok özür dilerim!
+Dialogue: 0,0:05:15.32,0:05:17.90,Default,KOHARU,0,0,0,,Ben kimim ki mola vermeyi hak ettiğimi düşüneyim?
+Dialogue: 0,0:05:17.90,0:05:20.36,Default,KOHARU,0,0,0,,Bayılana kadar çalışacağım, lütfen beni affedin!
+Dialogue: 0,0:05:21.58,0:05:22.36,Default,KOHARU,0,0,0,,Ha?
+Dialogue: 0,0:05:25.48,0:05:27.76,Default,GEN,0,0,0,,Kahve...
+Dialogue: 0,0:05:27.76,0:05:31.01,Default,KOHARU,0,0,0,,Benim için mi?
+Dialogue: 0,0:05:33.02,0:05:35.26,Default,KOHARU,0,0,0,,T-Teşekkür ederim.
+Dialogue: 0,0:05:43.38,0:05:45.19,Default,KOHARU,0,0,0,,Acı değil.
+Dialogue: 0,0:05:45.19,0:05:46.90,Default,KOHARU,0,0,0,,Çok lezzetli.
+Dialogue: 0,0:05:50.86,0:05:52.50,Default,KOHARU,0,0,0,,Sütlü kahve.
+Dialogue: 0,0:05:52.50,0:05:53.91,Default,KOHARU,0,0,0,,Yoksa.
+Dialogue: 0,0:05:53.91,0:05:56.41,Flashback,MADOKA,0,0,0,,{\fad(277,1)}Çalışanlara sınırsız kahve!
+Dialogue: 0,0:05:56.41,0:05:59.92,Flashback,KOHARU,0,0,0,,Ben hiç kahve içemem ki.
+Dialogue: 0,0:05:59.92,0:06:02.38,Flashback,MADOKA,0,0,0,,Her neyse, hadi çabuk hazırlan!
+Dialogue: 0,0:06:05.00,0:06:07.88,Default,MALE CUSTOMER E,0,0,0,,Diyorum ya! Bugün hiç yoktu!
+Dialogue: 0,0:06:11.20,0:06:15.90,Default,MALE CUSTOMER E,0,0,0,,Bunun içinde eskiden tatlı karides olurdu!\NNe oldu onlara?
+Dialogue: 0,0:06:15.90,0:06:17.87,Default,MADOKA,0,0,0,,Dediğim gibi, deniz ürünlü\N kasemizin malzemeleri...
+Dialogue: 0,0:06:17.87,0:06:21.28,Default,MADOKA,0,0,0,,Mevsime göre değişiyor.
+Dialogue: 0,0:06:21.28,0:06:25.02,Default,MALE CUSTOMER E,0,0,0,,İçinde olmadığını bilseydim\Nasla sipariş vermezdim!
+Dialogue: 0,0:06:25.30,0:06:27.72,Default,MADOKA,0,0,0,,Ama neredeyse hepsini yedin zaten.
+Dialogue: 0,0:06:28.49,0:06:31.49,Default,MALE CUSTOMER E,0,0,0,,Ne?\N Bu tavırlar da ne?
+Dialogue: 0,0:06:31.49,0:06:36.00,Default,MALE CUSTOMER E,0,0,0,,O saçın ve piercinglerinle...
+Dialogue: 0,0:06:36.00,0:06:38.75,Default,MALE CUSTOMER E,0,0,0,,Müşteri hizmetlerini pek\Nciddiye almadığın belli, değil mi?
+Dialogue: 0,0:06:44.50,0:06:46.39,Default,KOHARU,0,0,0,,Bir sorun mu var?
+Dialogue: 0,0:06:46.39,0:06:47.12,Default,MALE CUSTOMER E,0,0,0,,Ha?
+Dialogue: 0,0:06:47.12,0:06:48.25,Default,MADOKA,0,0,0,,Koharu!
+Dialogue: 0,0:06:51.00,0:06:55.21,Default,MALE CUSTOMER E,0,0,0,,O bakış da ne?\NBir şey mi söylemek istiyorsun?
+Dialogue: 0,0:06:56.73,0:06:58.84,Default,MADOKA,0,0,0,,Koharu, sorun yok. Ben hallederim.
+Dialogue: 0,0:06:59.99,0:07:02.52,Default,MALE CUSTOMER E,0,0,0,,Bana müdürü çağır!
+Dialogue: 0,0:07:02.52,0:07:05.02,Default,MALE CUSTOMER E,0,0,0,,Sorumlu kişiyi getir buraya!
+Dialogue: 0,0:07:05.02,0:07:08.03,Default,MALE CUSTOMER E,0,0,0,,Çabuk ol!
+Dialogue: 0,0:07:08.03,0:07:10.78,Default,GEN,0,0,0,,Beklettiğim için özür dilerim.
+Dialogue: 0,0:07:11.81,0:07:14.99,Default,MALE CUSTOMER E,0,0,0,,Hey, bu deniz ürünlü kaseyle\Nilgili ne oluyor—
+Dialogue: 0,0:07:18.46,0:07:21.25,Default,GEN,0,0,0,,Buranın müdürüyüm.
+Dialogue: 0,0:07:21.25,0:07:24.76,Default,GEN,0,0,0,,Dilerseniz dondurulmuş karides servis edebiliriz.
+Dialogue: 0,0:07:24.76,0:07:27.87,Default,MALE CUSTOMER E,0,0,0,,Y-Yok, aslında burada epey\Nuzun kaldım zaten.
+Dialogue: 0,0:07:27.87,0:07:29.01,Default,MALE CUSTOMER E,0,0,0,,A-Artık gitsem iyi olacak.
+Dialogue: 0,0:07:29.01,0:07:31.24,Default,GEN,0,0,0,,Öyle mi? Anladım.
+Dialogue: 0,0:07:31.60,0:07:36.80,Default,GEN,0,0,0,,Eksik kaldığımız başka bir konu olursa\Nlütfen doğrudan bana bildirin.
+Dialogue: 0,0:07:39.02,0:07:40.74,Default,MALE CUSTOMER E,0,0,0,,Yemek için teşekkürler.
+Dialogue: 0,0:07:41.52,0:07:43.38,Default,MADOKA,0,0,0,,Yine bekleriz!
+Dialogue: 0,0:07:46.02,0:07:47.09,Default,KOHARU,0,0,0,,Şey...
+Dialogue: 0,0:07:47.09,0:07:50.04,Default,GEN,0,0,0,,Çok korkutucuydu!
+Dialogue: 0,0:07:49.04,0:07:50.04,Default Top,KOHARU,0,0,0,,Ha?
+Dialogue: 0,0:07:50.04,0:07:51.20,Default,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:07:52.52,0:07:53.78,Default,KOHARU,0,0,0,,Ha?
+Dialogue: 0,0:07:57.04,0:07:59.36,Default,MALE CUSTOMER F,0,0,0,,Hey! Çok iyiydin, Ushio-san!
+Dialogue: 0,0:07:59.36,0:08:02.04,Default,MALE CUSTOMER G,0,0,0,,Senin gibi korkağın bunu\Nbaşarabilmesine inanamıyorum!
+Dialogue: 0,0:08:02.04,0:08:03.91,Default,KOHARU,0,0,0,,Ne? K-Korkak mı?
+Dialogue: 0,0:08:03.91,0:08:06.29,Default,MADOKA,0,0,0,,Aynen öyle, doğru duydun.
+Dialogue: 0,0:08:06.29,0:08:08.80,Default,MADOKA,0,0,0,,Müdür, iyi misin?
+Dialogue: 0,0:08:09.52,0:08:15.51,Default,MADOKA,0,0,0,,Aslında cüssesine rağmen ödlekliğiyle\Nburada epey meşhurdur.
+Dialogue: 0,0:08:15.51,0:08:17.10,Default,MADOKA,0,0,0,,Üstelik eskiden balıkçılık yaparmış.
+Dialogue: 0,0:08:17.10,0:08:20.56,Default,MADOKA,0,0,0,,O yüzden balıklarla uğraşmaktan\Npek konuşkan biri olamamış.
+Dialogue: 0,0:08:20.56,0:08:23.05,Italics,KOHARU,0,0,0,,Onu çok iyi anlıyorum.
+Dialogue: 0,0:08:23.05,0:08:25.16,Default,MADOKA,0,0,0,,Kusura bakmayın, Müdür.
+Dialogue: 0,0:08:25.16,0:08:27.76,Default,MADOKA,0,0,0,,Sen de hemen yardıma koştuğun için\Nteşekkürler, Koharu.
+Dialogue: 0,0:08:27.76,0:08:29.07,Default,KOHARU,0,0,0,,Ö-Öyle değil.
+Dialogue: 0,0:08:29.07,0:08:31.58,Default,MALE CUSTOMER F,0,0,0,,Evet, sen de harikaydın genç hanım!
+Dialogue: 0,0:08:31.58,0:08:33.58,Default,MALE CUSTOMER G,0,0,0,,Etrafına biraz tuz serpmelisin.
+Dialogue: 0,0:08:32.44,0:08:33.58,Default Top,FEMALE CUSTOMER A,0,0,0,,Aferin sana!
+Dialogue: 0,0:08:37.26,0:08:38.83,Default,SOTA,0,0,0,,Affedersiniz.
+Dialogue: 0,0:08:38.83,0:08:41.13,Default,SOTA,0,0,0,,Bir Midorikawa yumuşak dondurması alabilir miyim?
+Dialogue: 0,0:08:41.13,0:08:42.64,Default,KOHARU,0,0,0,,H-Hoş geldiniz!
+Dialogue: 0,0:08:42.64,0:08:45.21,Default,KOHARU,0,0,0,,Hemen geliyorum.\N Ha?
+Dialogue: 0,0:08:45.21,0:08:46.97,Default,KOHARU,0,0,0,,Oshio-kun?
+Dialogue: 0,0:08:47.51,0:08:48.97,Default,SOTA,0,0,0,,Sato-san?
+Dialogue: 0,0:08:48.97,0:08:50.70,Default,SOTA,0,0,0,,Burada ne yapıyorsun?
+Dialogue: 0,0:08:50.70,0:08:53.09,Default,KOHARU,0,0,0,,Şey... Yani...
+Dialogue: 0,0:08:53.98,0:08:56.22,Default,KOHARU,0,0,0,,Göbek... deliği mi?
+Dialogue: 0,0:08:56.52,0:08:57.60,Default,SOTA,0,0,0,,Göbek deliği mi?
+Dialogue: 0,0:08:58.22,0:09:00.02,Default,KOHARU,0,0,0,,A-Ah, onu demek istemedim!
+Dialogue: 0,0:09:00.02,0:09:02.48,Default,KOHARU,0,0,0,,Şey, burada yarı zamanlı çalışıyorum!
+Dialogue: 0,0:09:02.48,0:09:04.46,Default,SOTA,0,0,0,,Gerçekten mi? Sen de mi?
+Dialogue: 0,0:09:04.46,0:09:06.99,Default,SOTA,0,0,0,,Ben de şu anda Kanami\Nnine için çalışıyorum.
+Dialogue: 0,0:09:06.99,0:09:07.74,Default,SOTA,0,0,0,,Moladayım.
+Dialogue: 0,0:09:07.74,0:09:08.64,Default,MADOKA,0,0,0,,Bak sen.
+Dialogue: 0,0:09:08.64,0:09:12.12,Default,MADOKA,0,0,0,,Koharu da şu an molada,\Nhadi siz ikiniz gidin!
+Dialogue: 0,0:09:13.42,0:09:14.87,Default,KOHARU,0,0,0,,Madoka-chan!
+Dialogue: 0,0:09:14.87,0:09:17.90,Default,MADOKA,0,0,0,,Hadi gidin, acele etmenize gerek yok, tamam mı?
+Dialogue: 0,0:09:19.70,0:09:25.38,Italics,KOHARU,0,0,0,,B-Bekle! Ama şu an\Nonun göbek deliğini düşünmeden edemiyorum!
+Dialogue: 0,0:09:29.45,0:09:31.64,Default,KOHARU,0,0,0,,Özür dilerim, Oshio-kun.
+Dialogue: 0,0:09:31.64,0:09:32.56,Default,SOTA,0,0,0,,Ha?
+Dialogue: 0,0:09:32.56,0:09:36.31,Default,KOHARU,0,0,0,,İlk kez külah dondurma hazırladım,\No yüzden pek güzel görünmüyor.
+Dialogue: 0,0:09:36.31,0:09:37.64,Default,SOTA,0,0,0,,Ş-Şey...
+Dialogue: 0,0:09:37.94,0:09:40.95,Default,SOTA,0,0,0,,Dert etme! Nasıl göründüğünün\Nönemi yok, yiyince hepsi aynı!
+Dialogue: 0,0:09:42.04,0:09:43.89,Default,SOTA,0,0,0,,Neyse...
+Dialogue: 0,0:09:43.89,0:09:45.98,Default,SOTA,0,0,0,,Biraz uzakta durmuyor musun?
+Dialogue: 0,0:09:46.37,0:09:48.86,Default,SOTA,0,0,0,,Üstüm ter mi kokuyor?\N
+Dialogue: 0,0:09:48.86,0:09:50.48,Default,KOHARU,0,0,0,,H-Hayır! Hiç de değil!
+Dialogue: 0,0:09:50.48,0:09:51.85,Default,KOHARU,0,0,0,,Çünkü.
+Dialogue: 0,0:09:51.85,0:09:56.55,Default,KOHARU,0,0,0,,Bütün gün makyajımı tazelemedim,\No yüzden beni böyle görmeni istemiyorum.
+Dialogue: 0,0:09:58.99,0:10:01.74,Default,SOTA,0,0,0,,P-Peki.
+Dialogue: 0,0:10:02.03,0:10:03.65,Italics,SOTA,0,0,0,,“Peki” mi?!
+Dialogue: 0,0:10:03.65,0:10:06.83,Italics,SOTA,0,0,0,,O kadar tatlı ki kalbim\Npatlayacak sandım!
+Dialogue: 0,0:10:06.83,0:10:09.24,Italics,SOTA,0,0,0,,Nasıl bu kadar sevimli olabilir?!
+Dialogue: 0,0:10:12.52,0:10:14.81,Default,SOTA,0,0,0,,Bu arada, fotoğrafların\Nnasıl gidiyor?
+Dialogue: 0,0:10:14.81,0:10:16.56,Default,SOTA,0,0,0,,Son zamanlarda fotoğraf çektin mi?
+Dialogue: 0,0:10:17.56,0:10:20.52,Default,KOHARU,0,0,0,,Minsta hesabıma bakıyorsun, değil mi?
+Dialogue: 0,0:10:20.52,0:10:22.10,Default,SOTA,0,0,0,,Evet, bakıyorum.
+Dialogue: 0,0:10:22.10,0:10:24.55,Default,KOHARU,0,0,0,,Sence nasıl görünüyorlar?
+Dialogue: 0,0:10:24.55,0:10:27.20,Default,KOHARU,0,0,0,,Sence kendimi geliştiriyor muyum?
+Dialogue: 0,0:10:27.20,0:10:29.81,Default,SOTA,0,0,0,,Hmm...\N Öncekilerden daha iyiler.
+Dialogue: 0,0:10:30.88,0:10:33.24,Default,KOHARU,0,0,0,,Evet, hâlâ pek iyi olmadıklarını biliyorum.
+Dialogue: 0,0:10:33.24,0:10:35.07,Default,KOHARU,0,0,0,,Daha çok pratik yapmalıyım!
+Dialogue: 0,0:10:35.07,0:10:37.74,Default,SOTA,0,0,0,,Sato-san, neden fotoğraf çekiyorsun?
+Dialogue: 0,0:10:37.74,0:10:40.26,Default,KOHARU,0,0,0,,Çünkü daha önce de söylediğim gibi.
+Dialogue: 0,0:10:40.26,0:10:42.75,Default,KOHARU,0,0,0,,Minsta kullanırsam özgüven kazanmama...
+Dialogue: 0,0:10:42.75,0:10:44.82,Default,KOHARU,0,0,0,,Ve daha fazla arkadaş edinmeme yardımcı olmasını umuyorum.
+Dialogue: 0,0:10:44.82,0:10:45.88,Default,SOTA,0,0,0,,Öyleyse.
+Dialogue: 0,0:10:45.88,0:10:48.84,Default,SOTA,0,0,0,,Fotoğrafların bu kadar iyi\Nolması gerçekten şart mı?
+Dialogue: 0,0:10:49.84,0:10:51.16,Default,SOTA,0,0,0,,Yani, demek istediğim...
+Dialogue: 0,0:10:51.16,0:10:55.09,Default,SOTA,0,0,0,,Fotoğraf çekme konusunda kendini geliştirmek\Niçin gösterdiğin çabayı küçümsemiyorum ama...
+Dialogue: 0,0:10:55.56,0:10:59.84,Default,SOTA,0,0,0,,Sato-san, senin için asıl önemli olan ne?
+Dialogue: 0,0:10:59.84,0:11:02.10,Default,KOHARU,0,0,0,,Benim için asıl önemli olan mı?
+Dialogue: 0,0:11:02.10,0:11:04.25,Default,SOTA,0,0,0,,Minstagram fenomeni olmak mı?
+Dialogue: 0,0:11:05.13,0:11:06.36,Default,KOHARU,0,0,0,,Hayır.
+Dialogue: 0,0:11:06.72,0:11:09.42,Default,KOHARU,0,0,0,,Güzel bulduğum şeyleri fotoğraflamak.
+Dialogue: 0,0:11:09.42,0:11:12.88,Default,KOHARU,0,0,0,,Unutmak istemediğim anları yakalamak.
+Dialogue: 0,0:11:13.85,0:11:16.48,Default,SOTA,0,0,0,,Öyleyse bence bunu\Nzaten başarıyorsun.
+Dialogue: 0,0:11:16.48,0:11:18.88,Default,SOTA,0,0,0,,En azından Minsta hesabına her baktığımda.
+Dialogue: 0,0:11:18.88,0:11:20.99,Default,SOTA,0,0,0,,Beğen butonuna basmak istiyorum.
+Dialogue: 0,0:11:22.26,0:11:24.64,Default,KOHARU,0,0,0,,O zaman şu an senin fotoğrafını çekebilir miyim?
+Dialogue: 0,0:11:24.64,0:11:25.62,Default,SOTA,0,0,0,,Asla.
+Dialogue: 0,0:11:25.62,0:11:29.16,Default,KOHARU,0,0,0,,Ama unutmak istemediğim\Nanları yakalamak istiyorum!
+Dialogue: 0,0:11:29.16,0:11:31.43,Default,KOHARU,0,0,0,,Seni tişörtle görmek pek mümkün olmuyor!
+Dialogue: 0,0:11:31.43,0:11:34.44,Default,SOTA,0,0,0,,Biraz daha düzgün giyindiğimde\Nfotoğrafımı çekebilirsin.
+Dialogue: 0,0:11:34.44,0:11:36.62,Default,KOHARU,0,0,0,,Rahat ve tasasız hâlini yakalamak istiyorum.
+Dialogue: 0,0:11:36.62,0:11:37.38,Default,KOHARU,0,0,0,,Lütfen!
+Dialogue: 0,0:11:37.38,0:11:39.80,Default,KOHARU,0,0,0,,Lütfen, lütfen, lütfen!
+Dialogue: 0,0:11:39.80,0:11:41.14,Default,SOTA,0,0,0,,Bekle biraz, Sato-san!
+Dialogue: 0,0:11:44.85,0:11:46.19,Default,KOHARU,0,0,0,,Oshio-kun?
+Dialogue: 0,0:11:46.19,0:11:50.40,Default,SOTA,0,0,0,,Ah, acaba burada bugün\Nfestival mi var?
+Dialogue: 0,0:11:51.89,0:11:54.65,Default,SOTA,0,0,0,,Yukata giyen çok kişi var.
+Dialogue: 0,0:11:56.15,0:11:58.74,Default,KOHARU,0,0,0,,O-Oshio-kun, yukata giymeyi sever misin?
+Dialogue: 0,0:11:58.74,0:12:01.14,Default,SOTA,0,0,0,,Ha? Evet, severim.
+Dialogue: 0,0:12:01.14,0:12:03.16,Default,SOTA,0,0,0,,Yaz havası veriyor, bir de çok güzel.
+Dialogue: 0,0:12:05.52,0:12:07.20,Default,KOHARU,0,0,0,,B-Bunu unutmuşum.
+Dialogue: 0,0:12:07.20,0:12:10.03,Default,KOHARU,0,0,0,,Acaba ne kadarlar?\N3.000 yen mi? Yoksa 5.000 mi?
+Dialogue: 0,0:12:10.03,0:12:11.78,Default,KOHARU,0,0,0,,O zaman daha çok çalışmalıyım.
+Dialogue: 0,0:12:13.46,0:12:15.05,Default,KOHARU,0,0,0,,İşe geri dönmeliyim!
+Dialogue: 0,0:12:15.05,0:12:16.29,Default,KOHARU,0,0,0,,Kusura bakma, Oshio-kun.
+Dialogue: 0,0:12:16.29,0:12:20.11,Default,SOTA,0,0,0,,Beni dert etme.\Nİşinde kolay gelsin!
+Dialogue: 0,0:12:20.11,0:12:22.16,Default,KOHARU,0,0,0,,T-Tamam! Teşekkürler!
+Dialogue: 0,0:12:22.16,0:12:25.09,Default,KOHARU,0,0,0,,Festival için çok heyecanlıyım!
+Dialogue: 0,0:12:27.56,0:12:28.97,Default,SOTA,0,0,0,,Sato-san.
+Dialogue: 0,0:12:28.97,0:12:33.36,Default,SOTA,0,0,0,,En çok benim fotoğrafımı çekmek\Nistediğini söyleyeceğini hiç beklemiyordum.
+Dialogue: 0,0:12:31.56,0:12:34.31,Default,SIGN,0,0,0,,{\blur0.5\bord0\shad0\fs30\t(0,4630,\fs30)\c&H433F40&\t(3984,4651,\c&H000000&)\fnGeorgia\frx4\fry6\frz14.41\move(279.33,256.66,304,255.67,24,2735)}Sota
+Dialogue: 0,0:12:31.56,0:12:34.31,Default,SIGN,0,0,0,,{\blur0.5\bord0\shad0\fs30\t(0,4630,\fs30)\c&H6C6165&\t(3984,4651,\c&H000000&)\fnComic Sans MS\b1\frz17.73\frx4\fry6\move(159,120.33,186.67,118.67,24,2735)}Ko{\c&H7B686D&\t(3984,4651,\c&H000000&)}haru
+Dialogue: 0,0:12:36.13,0:12:37.31,Default,KOHARU,0,0,0,,Döndüm!
+Dialogue: 0,0:12:37.63,0:12:40.14,Default,MADOKA,0,0,0,,Ah, hemen mi döndün?
+Dialogue: 0,0:12:40.14,0:12:42.28,Default,MADOKA,0,0,0,,Acele etmene gerek olmadığını söylemiştim!
+Dialogue: 0,0:12:42.28,0:12:44.78,Default,KOHARU,0,0,0,,Çalışmak için öyle bir enerjiyle doldum ki!
+Dialogue: 0,0:12:44.78,0:12:46.67,Default,KOHARU,0,0,0,,Şu an bir sürü işi halledebilirim!
+Dialogue: 0,0:12:46.67,0:12:49.04,Default,KOHARU,0,0,0,,Yani, aslında halletmek zorundayım!
+Dialogue: 0,0:12:49.04,0:12:50.64,Default,MADOKA,0,0,0,,Gerçekten de çok heveslisin.
+Dialogue: 0,0:12:50.64,0:12:52.81,Default,MADOKA,0,0,0,,Burada çalışmayı bu kadar mı seviyorsun?
+Dialogue: 0,0:12:52.81,0:12:53.91,Default,KOHARU,0,0,0,,Evet!
+Dialogue: 0,0:12:53.91,0:12:58.04,Default,MADOKA,0,0,0,,Şu anda müşteri de yok,\Nyıkanacak bulaşık da.
+Dialogue: 0,0:12:58.04,0:13:01.16,Default,KOHARU,0,0,0,,O zaman seninle fotoğraf\N çekebilir miyim, Madoka-chan?
+Dialogue: 0,0:13:01.16,0:13:02.20,Default,MADOKA,0,0,0,,Ne?!
+Dialogue: 0,0:13:02.20,0:13:04.76,Default,KOHARU,0,0,0,,Mümkünse seninle de, Ushio-san?
+Dialogue: 0,0:13:05.54,0:13:07.37,Default,MADOKA,0,0,0,,Gerçekten de aklına eseni yapıyorsun.
+Dialogue: 0,0:13:07.37,0:13:08.39,Default,KOHARU,0,0,0,,Hatıra fotoğrafı işte!
+Dialogue: 0,0:13:08.39,0:13:10.01,Default,KOHARU,0,0,0,,Sonuçta bu benim ilk işim!
+Dialogue: 0,0:13:10.99,0:13:13.12,Default,MADOKA,0,0,0,,Burayı gerçekten sevmişsin, ha?
+Dialogue: 0,0:13:13.12,0:13:16.03,Default,MADOKA,0,0,0,,Müdür de seni sevmiş gibi görünüyor.
+Dialogue: 0,0:13:16.03,0:13:20.27,Default,MADOKA,0,0,0,,Ama bugün bizimle geçireceğin\Ntek gün olması üzücü, değil mi Müdür?
+Dialogue: 0,0:13:20.69,0:13:21.55,Default,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:13:20.32,0:13:22.11,Default,SIGN,0,0,0,,{\b1\fs40\shad0\c&H6A1E11&\3c&HDABABC&\pos(146,66)\fad(938,1)}Sadece
+Dialogue: 0,0:13:20.32,0:13:22.11,Default,SIGN,0,0,0,,{\b1\fs40\shad0\c&H6A1E11&\3c&HDABABC&\pos(509,67)\fad(938,1)}Bugün
+Dialogue: 0,0:13:22.11,0:13:23.99,Default,KOHARU,0,0,0,,S-Sadece bugün mü?
+Dialogue: 0,0:13:23.99,0:13:26.99,Default,KOHARU,0,0,0,,Bugünden sonra burada çalışamayacak mıyım?
+Dialogue: 0,0:13:26.99,0:13:27.91,Default,MADOKA,0,0,0,,Sana söylememiş miydim?
+Dialogue: 0,0:13:27.91,0:13:32.05,Default,MADOKA,0,0,0,,Normalde müdürün eşi burada\N çalışıyorama bugün gelemedi.
+Dialogue: 0,0:13:32.05,0:13:35.22,Default,MADOKA,0,0,0,,Bu yüzden yalnızca bugünlüğüne\Nonun yerine birini arıyorduk.
+Dialogue: 0,0:13:35.22,0:13:35.91,Default,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:13:36.24,0:13:37.71,Default,KOHARU,0,0,0,,Sadece bugün mü?
+Dialogue: 0,0:13:37.71,0:13:39.06,Default,KOHARU,0,0,0,,Bugün benim son günüm mü?
+Dialogue: 0,0:13:39.06,0:13:42.01,Italics,KOHARU,0,0,0,,Peki ya Oshio-kun ile\Nfestival randevum?
+Dialogue: 0,0:13:42.45,0:13:45.06,Italics,KOHARU,0,0,0,,Ona alacağım hediyenin parasını\Nnasıl biriktireceğim yukatanın?
+Dialogue: 0,0:13:45.06,0:13:45.96,Italics,KOHARU,0,0,0,,Mahvoldum mu yani?
+Dialogue: 0,0:13:45.96,0:13:47.01,Default,MADOKA,0,0,0,,H-Hey!
+Dialogue: 0,0:13:47.01,0:13:47.89,Default,MADOKA,0,0,0,,Koharu?
+Dialogue: 0,0:13:47.89,0:13:49.20,Default Top,MADOKA,0,0,0,,Koharu!
+Dialogue: 0,0:13:48.26,0:13:50.02,Italics,KOHARU,0,0,0,,Mahvoldum!
+Dialogue: 0,0:13:50.01,0:13:51.26,Default,SIGN,0,0,0,,{\bord0\fax-0.26\shad0\b1\fs30\fnTimes New Roman\c&H1F2E57&\3c&HECEDEA&\frz15.78\frx2\fry354\pos(284,92)}Kanami Konukevi
+Dialogue: 0,0:13:56.89,0:13:58.35,Default,SIGN,0,0,0,,{\an8\fs20\shad0\bord0\b1\c&H5D5D5F&\pos(368,149)\frz11.12}Koharu Sato bir fotoğraf\Npaylaştı.
+Dialogue: 0,0:14:02.60,0:14:06.07,Default,SOTA,0,0,0,,Sato-san neden bu kadar bitkin görünüyor?
+Dialogue: 0,0:14:07.27,0:14:09.44,Default,SOTA,0,0,0,,Yine de beğen butonuna basacağım.
+Dialogue: 0,0:14:11.28,0:14:15.04,Default,SIGN,0,0,0,,{\b1\an7\fs24\shad0\fnArial\3c&HF6FCFA&\c&H9C5EEC&}Bu ayki kazanç: 7.200 yen\N{\c&H9C5EEC&}Hedefe ulaşmak için 18.800 yen kaldı!!
+Dialogue: 0,0:14:16.55,0:14:18.04,Default,FEMALE SHOPPER A,0,0,0,,Acıkmaya başladım. Ne yapsak?
+Dialogue: 0,0:14:18.04,0:14:19.75,Default,SOTA,0,0,0,,Şey.
+Dialogue: 0,0:14:19.75,0:14:23.00,Default,SOTA,0,0,0,,Dango! Dango isteyen var mı?
+Dialogue: 0,0:14:23.00,0:14:27.76,Default,SIGN,0,0,0,,{\frz7.41\fs12\an7\pos(68,55)\c&H545A99&\3c&HF0F2FA&\shad0}Kyoto Dango\N{\fs19}Iroha
+Dialogue: 0,0:14:23.27,0:14:27.23,Default,SOTA,0,0,0,,Sınırlı bir süre için\Nburada satıştalar!
+Dialogue: 0,0:14:31.51,0:14:33.60,Default,SOTA,0,0,0,,Hiç satış yapamıyorum.
+Dialogue: 0,0:14:34.31,0:14:36.39,Default,SIGN,0,0,0,,{\an8\shad0\c&H5C6168&\3c&HF5F5F5&}Ren
+Dialogue: 0,0:14:37.53,0:14:40.52,Flashback,REN,0,0,0,,{\c&H5C6077&\3c&HF9F9F9&\shad0\b1}Senpai’ye iş fırsatı olup olmadığını sordum.
+Dialogue: 0,0:14:40.52,0:14:44.99,Flashback,REN,0,0,0,,{\b1\c&H5C6077&\3c&HF9F9F9&\shad0}Bu çarşamba Kotobuki Süpermarket’te\Nkısa süreli çalışacak birini arıyorlarmış.
+Dialogue: 0,0:14:44.99,0:14:48.28,Flashback,SOTA,0,0,0,,Baş belası biri ama çevresi geniş bir\Narkadaşının olması güzel.
+Dialogue: 0,0:14:48.60,0:14:50.33,Flashback,SOTA,0,0,0,,{\c&H5C6077&\3c&H84FDDA&\shad0\b1}Teşekkürler, çok işime yaradı!
+Dialogue: 0,0:14:50.33,0:14:53.33,Flashback,SOTA,0,0,0,,{\c&H5C6077&\3c&H84FDDA&\shad0\b1}Önerdiğin şeyi de alabildim.
+Dialogue: 0,0:14:53.33,0:14:55.67,Flashback,REN,0,0,0,,{\c&H5C6077&\3c&HF9F9F9&\shad0\b1}Bana bir iyilik borçlusun, tamam mı?
+Dialogue: 0,0:14:55.67,0:14:57.83,Flashback,SOTA,0,0,0,,{\c&H5C6077&\3c&H84FDDA&\shad0\b1}Kasiyerlik gibi bir iş mi?
+Dialogue: 0,0:14:57.83,0:15:00.04,Flashback,REN,0,0,0,,{\c&H5C6077&\3c&HF9F9F9&\shad0\b1}Hayır, dango satacaksın.
+Dialogue: 0,0:15:00.04,0:15:01.60,Flashback Top,SOTA,0,0,0,,Dango!
+Dialogue: 0,0:15:00.32,0:15:01.60,Flashback,REN,0,0,0,,{\c&H5C6077&\3c&HF9F9F9&\shad0\b1}Bildiğim tek şey bu.
+Dialogue: 0,0:15:01.60,0:15:03.84,Flashback Top,SOTA,0,0,0,,Dango!
+Dialogue: 0,0:15:02.12,0:15:03.23,Flashback,SOTA,0,0,0,,Dango mu?
+Dialogue: 0,0:15:03.65,0:15:05.17,Flashback,SOTA,0,0,0,,Gerçekten mi?
+Dialogue: 0,0:15:05.17,0:15:05.71,Default,SIGN,0,0,0,,{\an7\shad0\b1\c&H5C6077&\3c&HF9F9F9&}Hayır, dango satacaksın.
+Dialogue: 0,0:15:05.71,0:15:07.38,Default,SIGN,0,0,0,,{\b1\an7\shad0\c&H5C6077&\3c&HF9F9F9&}Bildiğim tek şey bu.
+Dialogue: 0,0:15:05.63,0:15:07.38,Default,SIGN,0,0,0,,{\b1\an9\shad0\c&H5C6077&\3c&H84FDDA&}Tamam, yaparım. Teşekkürler.
+Dialogue: 0,0:15:07.42,0:15:09.66,Default,SOTA,0,0,0,,Yapacağımı söyledim...
+Dialogue: 0,0:15:10.76,0:15:13.17,Default,SOTA,0,0,0,,Ama daha hiç satamadım.
+Dialogue: 0,0:15:15.69,0:15:18.70,Default,MIKA,0,0,0,,Başkan yine çok kızacak!
+Dialogue: 0,0:15:18.99,0:15:21.45,Default,MIKA,0,0,0,,B-Böyle giderse sözleşmemi\Niptal edecekler.
+Dialogue: 0,0:15:21.45,0:15:24.54,Default,MIKA,0,0,0,,Bu olmadan bu ayki kredi kartı\Nborcumu ödeyemem.
+Dialogue: 0,0:15:25.56,0:15:29.69,Italics,SOTA,0,0,0,,Yaydığı negatif enerji\Ninsanları uzaklaştırıyor olmalı.
+Dialogue: 0,0:15:30.36,0:15:33.39,Default,SOTA,0,0,0,,Şey, Ayanokoji-san, iyi misiniz?
+Dialogue: 0,0:15:33.39,0:15:36.08,Default,MIKA,0,0,0,,Hiç iyi değilim.\NKarnım ağrımaya başladı.
+Dialogue: 0,0:15:36.40,0:15:39.63,Default,MIKA,0,0,0,,Oshio-san, bu konuda ne yapmalıyız?
+Dialogue: 0,0:15:39.63,0:15:41.85,Default,SOTA,0,0,0,,Bir çaresine bakmaya çalışalım.
+Dialogue: 0,0:15:42.28,0:15:44.58,Default,MIKA,0,0,0,,Şimdi de başım ağrımaya başladı.
+Dialogue: 0,0:15:44.58,0:15:48.11,Default,MIKA,0,0,0,,Böyle giderse işimi kaybedip\Nülkeme geri gönderileceğim.
+Dialogue: 0,0:15:48.11,0:15:50.01,Default,MIKA,0,0,0,,Yaşım geçtiği için kimse benimle evlenmeyecek.
+Dialogue: 0,0:15:50.01,0:15:52.35,Default,MIKA,0,0,0,,Ben de hâlâ ailemin\Nyardımına muhtaç olacağım.
+Dialogue: 0,0:15:52.35,0:15:57.60,Default,MIKA,0,0,0,,Memleketteki arkadaşlarım bana\N“Parazit Mika” demeye başlayacak!
+Dialogue: 0,0:15:58.77,0:16:02.32,Default,SOTA,0,0,0,,Aslında birkaç önerim var.
+Dialogue: 0,0:16:02.32,0:16:03.28,Default,MIKA,0,0,0,,Ha?
+Dialogue: 0,0:16:03.85,0:16:06.10,Default,SOTA,0,0,0,,Biraz ürünü kaldıracağız.
+Dialogue: 0,0:16:06.10,0:16:07.88,Default,MIKA,0,0,0,,N-Ne yapıyorsun?!
+Dialogue: 0,0:16:07.88,0:16:09.11,Default,SOTA,0,0,0,,Hey! Daha bitirmedim!
+Dialogue: 0,0:16:09.11,0:16:12.11,Default,MIKA,0,0,0,,Hepsini satmamız gerek,\Nyoksa başkanımız kızacak!
+Dialogue: 0,0:16:12.11,0:16:16.61,Default,MIKA,0,0,0,,Bana pes edip hemen\Nülkeme dönmemi mi söylüyorsun?!
+Dialogue: 0,0:16:16.61,0:16:19.37,Italics,SOTA,0,0,0,,Şu an her şeyi\Nkendisiyle ilgili sanıyor.
+Dialogue: 0,0:16:19.37,0:16:23.13,Default,SOTA,0,0,0,,Hayır! Bütün ürünleri\Nkaldırmıyorum.
+Dialogue: 0,0:16:23.13,0:16:23.84,Default,MIKA,0,0,0,,Ne?
+Dialogue: 0,0:16:24.52,0:16:29.26,Default,SOTA,0,0,0,,Böyle ağzına kadar doldurunca\Nkimse almıyormuş gibi görünüyor.
+Dialogue: 0,0:16:29.27,0:16:32.63,Default,SOTA,0,0,0,,Bu yüzden birazını\Nyeniden kutuya koyacağız.
+Dialogue: 0,0:16:32.63,0:16:37.04,Default,MIKA,0,0,0,,Ama şimdi de bazı çeşitler\Nazalmış gibi görünüyor.
+Dialogue: 0,0:16:37.04,0:16:38.64,Default,SOTA,0,0,0,,İstediğimiz de bu.
+Dialogue: 0,0:16:38.64,0:16:41.09,Default,SOTA,0,0,0,,Böyle düzenleyince ürünlerin...
+Dialogue: 0,0:16:41.09,0:16:42.60,Default,SOTA,0,0,0,,Çok satıldığı izlenimini veriyor.
+Dialogue: 0,0:16:42.60,0:16:44.71,Default,SOTA,0,0,0,,Ve insanları satın almaya teşvik ediyor.
+Dialogue: 0,0:16:45.36,0:16:47.64,Default,MIKA,0,0,0,,Öyle olsaydı bu kadar\Nçalışmamıza gerek kalmazdı.
+Dialogue: 0,0:16:48.28,0:16:52.17,Default,FEMALE CUSTOMER A,0,0,0,,Affedersiniz, bir paket mitarashi\Nve anko almak istiyorum.
+Dialogue: 0,0:16:52.17,0:16:53.15,Default,MIKA,0,0,0,,Ne?!
+Dialogue: 0,0:16:53.15,0:16:55.89,Default,SOTA,0,0,0,,Hemen. 600 yen tutuyor.
+Dialogue: 0,0:16:56.54,0:16:57.83,Default,SOTA,0,0,0,,Siparişiniz, buyurun.
+Dialogue: 0,0:16:57.83,0:16:58.88,Default,FEMALE CUSTOMER A,0,0,0,,Teşekkür ederim.
+Dialogue: 0,0:16:59.57,0:17:01.33,Default,SOTA,0,0,0,,Teşekkür ederiz!
+Dialogue: 0,0:17:02.32,0:17:04.83,Default,MIKA,0,0,0,,İ-İşe yaradı gerçekten!
+Dialogue: 0,0:17:04.83,0:17:06.44,Default,MIKA,0,0,0,,Sen kimsin böyle, Oshio-san?!
+Dialogue: 0,0:17:06.44,0:17:09.84,Default,MIKA,0,0,0,,Başkanımızın gönderdiği\Nüst düzey gizli bir danışman mısınız yoksa?!
+Dialogue: 0,0:17:09.84,0:17:12.83,Default,SOTA,0,0,0,,Aslında ailem bir kafe işletiyor.\NBu yüzden sürekli.
+Dialogue: 0,0:17:12.83,0:17:17.99,Default,SOTA,0,0,0,,Ürünlerin ve dükkânın sunuluş biçiminin\Nmüşterilere nasıl göründüğünü düşünüyorum.
+Dialogue: 0,0:17:17.99,0:17:19.08,Default,MIKA,0,0,0,,Ne?
+Dialogue: 0,0:17:20.60,0:17:22.87,Default,SIGN,0,0,0,,{\p1\bord0\an8\shad0\c&HF8F7F2&\fscx69\fscy8\pos(373.5,139)\frz351.3}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:17:20.60,0:17:22.87,Default,SIGN,0,0,0,,{\fs12\fax-0.26\shad0\bord0\c&H5D5D5F&\b1\pos(377,153)\frz351.8}Gönderiler     Takipçiler     Takip Edilenler
+Dialogue: 0,0:17:20.60,0:17:22.87,Default,SIGN,0,0,0,,{\p1\bord0\an8\shad0\c&HF8F7F2&\frz351.3\fscx96\fscy25\pos(299.5,198)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:17:20.60,0:17:22.87,Default,SIGN,0,0,0,,{\fs12\fax-0.26\shad0\bord0\c&H5D5D5F&\b1\frz350.8\an7\pos(198,188)}Huzurlu bir atmosferin tadını çıkarabileceğiniz bir kafe.
+Dialogue: 1,0:17:20.60,0:17:22.87,Default,SIGN,0,0,0,,{\fs12\fax-0.26\shad0\bord0\c&H5D5D5F&\b1\frz350.8\an7\pos(191,204)}Güneşli günlerde terasımızda lezzetli\Ntatlıların tadını çıkarın.
+Dialogue: 1,0:17:20.60,0:17:22.87,Default,SIGN,0,0,0,,{\fs12\fax-0.26\shad0\bord0\c&H5D5D5F&\b1\frz350.8\an7\pos(185,221)}\NKremalı pankeklerimizi tavsiye ederiz!
+Dialogue: 0,0:17:20.60,0:17:21.67,Default,MIKA,0,0,0,,Bu...?
+Dialogue: 0,0:17:21.67,0:17:23.25,Default,SOTA,0,0,0,,Burası bizim kafemiz.
+Dialogue: 0,0:17:23.25,0:17:25.34,Default,MIKA,0,0,0,,Beş binden fazla takipçiniz mi var?!
+Dialogue: 0,0:17:25.34,0:17:27.84,Default Top,MIKA,0,0,0,,U-Ustam!
+Dialogue: 0,0:17:26.59,0:17:28.35,Default,SOTA,0,0,0,,Lütfen yapmayın böyle.
+Dialogue: 0,0:17:28.64,0:17:33.02,Default,SOTA,0,0,0,,Her neyse, daha fazla müşteri çekmek için\Nürünleri yeniden düzenleyelim.
+Dialogue: 0,0:17:32.98,0:17:34.49,Default,SIGN,0,0,0,,{\an7\b1\shad0\c&H09080A&\3c&H4749CB&}Yüzde 50 İndirim
+Dialogue: 0,0:17:33.29,0:17:34.48,Default,MIKA,0,0,0,,Evet! Buldum!
+Dialogue: 0,0:17:34.48,0:17:38.12,Default,MIKA,0,0,0,,Neden şimdi yüzde 50 indirim\Nkampanyası yapmıyoruz?
+Dialogue: 0,0:17:39.18,0:17:41.99,Default,SOTA,0,0,0,,Bence bu kadar büyük indirimi\Nson çare olarak saklamalıyız.
+Dialogue: 0,0:17:42.30,0:17:46.48,Default,SOTA,0,0,0,,Bu, kârımızı yarıya indirir\Nve dükkânın imajına zarar verir.
+Dialogue: 0,0:17:47.72,0:17:49.84,Default,FEMALE HIGH SCHOOLER A,0,0,0,,Minsta’da paylaşmalık görünüyor!
+Dialogue: 0,0:17:49.84,0:17:52.00,Default,FEMALE HIGH SCHOOLER B,0,0,0,,Kesinlikle!
+Dialogue: 0,0:17:52.20,0:17:53.81,Default,FEMALE HIGH SCHOOLER A,0,0,0,,Hazır mısınız?
+Dialogue: 0,0:17:55.00,0:17:56.72,Default,FEMALE HIGH SCHOOLER A/B/C,0,0,0,,Yaşasın!
+Dialogue: 0,0:17:58.44,0:18:03.00,Default,SOTA,0,0,0,,Ayanokoji-san, üç renkli dangoları\Nyeniden düzenleyebilir miyim?
+Dialogue: 0,0:18:03.00,0:18:05.12,Default,MIKA,0,0,0,,Ş-Şey, tabii, buyur.
+Dialogue: 0,0:18:05.92,0:18:07.34,Default,SOTA,0,0,0,,Bitti.
+Dialogue: 0,0:18:07.34,0:18:09.35,Default,MIKA,0,0,0,,İ-İnanılmaz...
+Dialogue: 0,0:18:09.35,0:18:11.37,Default,MIKA,0,0,0,,Bu inanılmaz, Oshio-san.
+Dialogue: 0,0:18:11.77,0:18:14.14,Default,FEMALE HIGH SCHOOLER A,0,0,0,,Hey, bakın! Harika değil mi?!
+Dialogue: 0,0:18:14.14,0:18:14.78,Default,FEMALE HIGH SCHOOLER B,0,0,0,,Vay!
+Dialogue: 0,0:18:14.78,0:18:15.52,Default,FEMALE HIGH SCHOOLER C,0,0,0,,İnanılmaz!
+Dialogue: 0,0:18:15.52,0:18:17.84,Default,FEMALE HIGH SCHOOLER B,0,0,0,,Bunlar dango mu?
+Dialogue: 0,0:18:17.84,0:18:19.54,Default,FEMALE HIGH SCHOOLER C,0,0,0,,Muhteşem!
+Dialogue: 0,0:18:19.54,0:18:22.16,Default,FEMALE HIGH SCHOOLER A,0,0,0,,Affedersiniz, fotoğrafını çekebilir miyim?
+Dialogue: 0,0:18:22.17,0:18:23.61,Default,SOTA,0,0,0,,Elbette.
+Dialogue: 0,0:18:23.90,0:18:25.85,Default,FEMALE HIGH SCHOOLER A,0,0,0,,Tam Minsta’ya koymalık!
+Dialogue: 0,0:18:25.85,0:18:26.84,Default,FEMALE HIGH SCHOOLER B,0,0,0,,Aynen, aynen!
+Dialogue: 0,0:18:26.84,0:18:28.10,Default,FEMALE HIGH SCHOOLER C,0,0,0,,Ben de kendi hesabımda paylaşacağım!
+Dialogue: 0,0:18:28.10,0:18:31.12,Default,FEMALE CUSTOMER 2,0,0,0,,Affedersiniz, bir porsiyon\Nüç renkli dango alabilir miyim?
+Dialogue: 0,0:18:31.88,0:18:33.63,Default,SOTA,0,0,0,,Tabii, hemen.
+Dialogue: 0,0:18:34.12,0:18:35.60,Default,FEMALE CUSTOMER 3,0,0,0,,Ben iki tane alayım, lütfen.
+Dialogue: 0,0:18:35.60,0:18:37.14,Default,MALE CUSTOMER G,0,0,0,,Ben de iki tane alayım.
+Dialogue: 0,0:18:37.38,0:18:38.43,Default,SOTA,0,0,0,,Ayanokoji-san.
+Dialogue: 0,0:18:38.43,0:18:40.30,Default,MIKA,0,0,0,,T-Tabii! Hemen!
+Dialogue: 0,0:18:40.30,0:18:42.46,Default,SOTA,0,0,0,,Lütfen iki sıra oluşturun.
+Dialogue: 0,0:18:43.05,0:18:48.28,Default,MIKA,0,0,0,,Y-Yaşasın!
+Dialogue: 0,0:18:48.28,0:18:50.16,Default,SOTA,0,0,0,,Hoş geldiniz!
+Dialogue: 0,0:18:50.16,0:18:53.39,Default,SOTA,0,0,0,,Sınırlı süreliğine satışta olan Kyoto dangolarımız\Nşimdi harika bir fırsatla!
+Dialogue: 0,0:18:53.39,0:18:54.65,Default,RINKA,0,0,0,,Oshio-san?!
+Dialogue: 0,0:18:54.65,0:18:55.53,Default,SOTA,0,0,0,,Ha?
+Dialogue: 0,0:18:58.60,0:18:59.81,Default,SOTA,0,0,0,,Rinka-chan.
+Dialogue: 0,0:19:00.52,0:19:03.78,Default,RINKA,0,0,0,,Ne zamandan beri dango satıyorsun?
+Dialogue: 0,0:19:03.78,0:19:06.79,Default,SIGN,0,0,0,,{\an2\b1\c&H0500E4&\3c&HC095F7&\shad0\bord3}Çıkış\N{\c&H000000&\3c&HCBA7F6&\bord2}Lanetli Bebek Konağı’ndan {\c&HCBA7F6&\3c&H0500E4&}Kaçış
+Dialogue: 0,0:19:09.16,0:19:12.16,Default,KOHARU,0,0,0,,B-Burası, değil mi?
+Dialogue: 0,0:19:16.40,0:19:17.92,Default,MADOKA,0,0,0,,{\shad0\b1\c&H505661&\3c&HFAFCF9&}Çarşamba.
+Dialogue: 0,0:19:17.92,0:19:20.36,Default,MADOKA,0,0,0,,{\shad0\b1\c&H505661&\3c&HFAFCF9&}Kotobuki Süpermarket’te\Ngeçici yarı zamanlı iş.
+Dialogue: 0,0:19:20.36,0:19:22.75,Default,MADOKA,0,0,0,,{\shad0\b1\c&H505661&\3c&HFAFCF9&}Saatlik ücret yüksek. İster misin?
+Dialogue: 0,0:19:22.75,0:19:23.62,Default,KOHARU,0,0,0,,{\shad0\b1\c&H505661&\3c&HF6EFFC&}Evet!
+Dialogue: 0,0:19:23.62,0:19:25.21,Default,KOHARU,0,0,0,,{\shad0\b1\c&H505661&\3c&HF6EFFC&}Evet! Evet! Evet!
+Dialogue: 0,0:19:25.21,0:19:26.94,Default,MADOKA,0,0,0,,{\shad0\b1\c&H505661&\3c&HFAFCF9&}Sus lan, aptal!
+Dialogue: 0,0:19:26.94,0:19:31.25,Italics,KOHARU,0,0,0,,İşin bir korku evinde olduğunu\Nhiç düşünmemiştim!
+Dialogue: 0,0:19:36.69,0:19:39.47,Default,KOHARU,0,0,0,,B-Bunu yapamam!
+Dialogue: 0,0:19:39.15,0:19:44.20,Default,SIGN,0,0,0,,{\b1\an8\fs24\shad0\fnArial\3c&HF6FCFA&\c&H9C5EEC&}Bu ayki kazanç: 7.200 yen\N\N {\b1\an8\fs24\shad0\fnArial\3c&HF6FCFA&\c&H9C5EEC&}Hedefe ulaşmak için 18.800 yen kaldı!!
+Dialogue: 0,0:19:40.86,0:19:44.20,Default,KOHARU,0,0,0,,Doğru ya! Bunların hepsi\Nfestival randevumuz için!
+Dialogue: 0,0:19:44.20,0:19:45.24,Default,KOHARU,0,0,0,,Başarabilirim!
+Dialogue: 0,0:19:49.45,0:19:53.88,Default,KESHIKAWA,0,0,0,,Ben Keshikawa. Sanırım\Nbu etkinlikten ben sorumluyum.
+Dialogue: 0,0:19:53.88,0:19:55.21,Default,KESHIKAWA,0,0,0,,Tanıştığımıza memnun oldum.
+Dialogue: 0,0:19:55.21,0:19:58.40,Default,KOHARU,0,0,0,,E-Evet, çok teşekkür ederim.
+Dialogue: 0,0:20:00.22,0:20:03.74,Default,KESHIKAWA,0,0,0,,Küçük ayrıntılar için endişelenme.
+Dialogue: 0,0:20:03.74,0:20:08.22,Default,KESHIKAWA,0,0,0,,Görevin müşterileri korkutup\Nonları olabildiğince çabuk dışarı çıkarmak.
+Dialogue: 0,0:20:08.22,0:20:09.48,Default,KESHIKAWA,0,0,0,,Hepsi bu.
+Dialogue: 0,0:20:09.48,0:20:11.71,Default,KOHARU,0,0,0,,Dışarı çıkarmak... gerçekten mi?
+Dialogue: 0,0:20:13.48,0:20:14.41,Default,KESHIKAWA,0,0,0,,Aynen öyle.
+Dialogue: 0,0:20:14.76,0:20:18.49,Default,KESHIKAWA,0,0,0,,Bazen buradan sağ salim\Nçıkamayanlar oluyor.
+Dialogue: 0,0:20:18.49,0:20:21.29,Default,KOHARU,0,0,0,,B-Bu ne demek?
+Dialogue: 0,0:20:23.49,0:20:26.49,Default,KESHIKAWA,0,0,0,,Dediğim gibi, küçük ayrıntılar\Niçin endişelenme.
+Dialogue: 0,0:20:26.49,0:20:32.00,Default,KESHIKAWA,0,0,0,,Bir şey ters giderse\Nonu biz kendi tarafımızda hallederiz.
+Dialogue: 0,0:20:32.00,0:20:34.51,Default,KOHARU,0,0,0,,H-Halleder misiniz?
+Dialogue: 0,0:20:34.51,0:20:37.50,Default,KESHIKAWA,0,0,0,,Peki, şimdi gidip kostümünü\Ngiyebilir misin?
+Dialogue: 0,0:20:37.50,0:20:41.72,Default,KESHIKAWA,0,0,0,,Giyinme odası koridorun ilerisinde.
+Dialogue: 0,0:20:50.46,0:20:54.27,Default,KOHARU,0,0,0,,Gündüz olmasına rağmen\Nbu oda çok karanlık.
+Dialogue: 0,0:20:54.64,0:20:57.22,Default,KOHARU,0,0,0,,Bu bir hayalet kostümü, değil mi?
+Dialogue: 0,0:20:57.22,0:20:59.96,Default,KOHARU,0,0,0,,Daha birkaç gün önce önlük giyiyordum.
+Dialogue: 0,0:20:59.96,0:21:01.61,Default,KOHARU,0,0,0,,Bir gün beyaz bir kefen\Ngiyebileceğimi hiç düşünmezdim.
+Dialogue: 0,0:21:10.61,0:21:13.20,Default,KOHARU,0,0,0,,S-Sadece hayal görüyorum, değil mi?
+Dialogue: 0,0:21:20.38,0:21:21.20,Default,KOHARU,0,0,0,,Ne?!
+Dialogue: 0,0:21:41.36,0:21:44.03,Default,REIKO,0,0,0,,Yardım edin!
+Dialogue: 0,0:21:48.52,0:21:50.91,Default,REIKO,0,0,0,,Eyvah.
+Dialogue: 0,0:21:50.91,0:21:54.25,Default,REIKO,0,0,0,,Biraz fazla mı ileri gittim?
+Dialogue: 0,0:23:35.05,0:23:37.83,Default,KOHARU,0,0,0,,Gelecek bölüm: “Korku Evinde Bile Çalıştım!”
+Dialogue: 1,0:23:35.81,0:23:40.06,Default,SIGN,0,0,0,,{\an8\fad(528,1)\fnVerdana\fs17\shad0\c&H7E572F&\3c&HC2B8FB&\blur4\pos(115,146)}Gelecek Bölüm
+Dialogue: 0,0:23:35.81,0:23:40.06,Default,SIGN,0,0,0,,{\an8\fad(528,1)\fnVerdana\fs17\shad0\c&H7E572F&\3c&HC2B8FB&\blur4\pos(115,146)}Gelecek Bölüm
+Dialogue: 1,0:23:35.81,0:23:40.06,Default,SIGN,0,0,0,,{\an8\fad(528,1)\fnVerdana\fs23\shad0\c&H7E572F&\3c&HFEFEFE&\blur2\pos(349,136)}Korku Evinde Bile Çalıştım!
+Dialogue: 0,0:23:35.81,0:23:40.06,Default,SIGN,0,0,0,,{\an8\fad(528,1)\fnVerdana\fs23\shad0\c&HAB7C4F&\4c&HE0D4DB&\3c&HFEFEFE&\blur2\pos(349,136)}Korku Evinde Bile Çalıştım!
+Dialogue: 0,0:23:37.83,0:23:39.72,Default,SOTA,0,0,0,,Hayalet hâlinle bile çok tatlısın!
