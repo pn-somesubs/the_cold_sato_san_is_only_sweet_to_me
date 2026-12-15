@@ -1,0 +1,393 @@
+[Script Info]
+Title: pn-SomeSubs - The Cold Sato-san is Only Sweet to Me
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Default Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.42,0:00:06.00,Default,REIKO,0,0,0,,{\fs17\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever\pos(6,-5.67)}\N{\pos(20,1)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} Umav\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Umav\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:00:00.42,0:00:03.93,Default,REIKO,0,0,0,,Hey, çok özür dilerim!
+Dialogue: 0,0:00:03.93,0:00:07.99,Default,REIKO,0,0,0,,Lütfen uyan, yoksa \Nişe geç kalacağız!
+Dialogue: 0,0:00:08.98,0:00:09.99,Default,KOHARU,0,0,0,,İş...
+Dialogue: 0,0:00:15.28,0:00:16.40,Default,KOHARU,0,0,0,,Ne olur, merhamet et!
+Dialogue: 0,0:00:16.40,0:00:17.81,Default,REIKO,0,0,0,,D-Dur! Hayır!
+Dialogue: 0,0:00:17.81,0:00:19.75,Default,REIKO,0,0,0,,Ben hayalet değilim, tamam mı?
+Dialogue: 0,0:00:19.75,0:00:23.25,Default,KOHARU,0,0,0,,A-Ama ellerin kan içinde.
+Dialogue: 0,0:00:23.25,0:00:25.03,Default,REIKO,0,0,0,,Bu sahte kan!
+Dialogue: 0,0:00:25.03,0:00:27.50,Default,REIKO,0,0,0,,Her tarafıma sürdüm.
+Dialogue: 0,0:00:27.50,0:00:30.00,Default,KOHARU,0,0,0,,Ne? O zaman sen.
+Dialogue: 0,0:00:30.55,0:00:31.65,Default,KOHARU,0,0,0,,İnsan mısın?
+Dialogue: 0,0:02:04.28,0:02:06.24,Default Top,REIKO,0,0,0,,Ben Tsunashi Reiko.
+Dialogue: 1,0:02:05.06,0:02:09.56,Default,SIGN,0,0,0,,{\fad(523,471)\fnArial\fs16\bord1\shad1\c&HC58EE4&\4c&HFFF5FF&\3c&HFFF5FF&\pos(166,273)}11. Bölüm
+Dialogue: 0,0:02:05.06,0:02:09.56,Default,SIGN,0,0,0,,{\fad(523,471)\p1\bord0\an8\shad0\c&HEDA48C&\frz359.9\pos(165.5,274)\fscx31\fscy2}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 1,0:02:05.06,0:02:09.56,Default,SIGN,0,0,0,,{\fad(523,471)\fnArial\fs20\bord1\shad1\c&HA86DD2&\4c&HFFF5FF&\3c&HFFF5FF&\pos(166,349)}Hatta Perili Köşkte Bile Çalıştım!
+Dialogue: 0,0:02:05.06,0:02:09.56,Default,SIGN,0,0,0,,{\fad(523,471)\p1\bord0\an8\shad0\c&HEDA48C&\frz359.9\fscx126\fscy2\pos(167.5,350)}m 0 0 l 230 0 l 230 215 l 0 215
+Dialogue: 0,0:02:06.24,0:02:10.44,Default Top,REIKO,0,0,0,,Burada yarı zamanlı çalışıyorum ve Sakuraba Lisesi'nin \Nbirinci sınıfındayım.
+Dialogue: 0,0:02:10.44,0:02:14.14,Default,KOHARU,0,0,0,,Gerçekten mi? Ben de \NSakuraba Lisesi'ne gidiyorum.
+Dialogue: 0,0:02:14.14,0:02:16.44,Default,KOHARU,0,0,0,,İkinci sınıf öğrencilerinden Sato Koharu.
+Dialogue: 0,0:02:16.44,0:02:18.65,Default,REIKO,0,0,0,,Ah, yani sen benim Senpai'msin?
+Dialogue: 0,0:02:18.65,0:02:20.20,Default,REIKO,0,0,0,,Ne tesadüf!
+Dialogue: 0,0:02:20.20,0:02:23.01,Default,REIKO,0,0,0,,Ama burada senin Senpai'ın benim!
+Dialogue: 0,0:02:23.01,0:02:25.86,Default,REIKO,0,0,0,,Bana takma adımla,Tsuna-chan diye seslenebilirsin.
+Dialogue: 0,0:02:25.86,0:02:28.17,Default,REIKO,0,0,0,,Ben de sana takma adınla sesleneceğim, Koharun!
+Dialogue: 0,0:02:28.17,0:02:29.58,Default,KOHARU,0,0,0,,Koharun mu?
+Dialogue: 0,0:02:29.90,0:02:33.33,Default,KOHARU,0,0,0,,Ama Tsuna-chan, neden \Nbeni öyle korkuttun?
+Dialogue: 0,0:02:33.33,0:02:36.97,Default,REIKO,0,0,0,,Koharun, daha önce hiç \Nperili köşkte çalışmadın mı?
+Dialogue: 0,0:02:36.97,0:02:39.31,Default,REIKO,0,0,0,,Bunu bir tür selamlaşma olarak düşünmüştüm.
+Dialogue: 0,0:02:39.31,0:02:41.22,Default,KOHARU,0,0,0,,Gerçekten mi? Selamlaşma mı?
+Dialogue: 0,0:02:41.99,0:02:43.34,Default,REIKO,0,0,0,,Özür dilerim.
+Dialogue: 0,0:02:43.34,0:02:46.35,Default,REIKO,0,0,0,,Yeni birinin geleceğini duydum, \Nben de biraz korkutayım dedim.
+Dialogue: 0,0:02:46.35,0:02:49.80,Default,KOHARU,0,0,0,,Az kalsın kalbim duracaktı!
+Dialogue: 0,0:02:49.80,0:02:51.59,Default,REIKO,0,0,0,,Özür dilerim.
+Dialogue: 0,0:02:51.59,0:02:54.57,Default,REIKO,0,0,0,,H-Her neyse, Koharun, hangisini tercih edersin?
+Dialogue: 0,0:02:54.57,0:02:57.03,Default,KOHARU,0,0,0,,N-Ne demek istiyorsun?
+Dialogue: 0,0:02:57.94,0:03:01.08,Default,REIKO,0,0,0,,Aklını allak bullak eden \NJapon korku filmlerini mi?
+Dialogue: 0,0:03:01.64,0:03:04.41,Default,REIKO,0,0,0,,Yoksa doğrudan fiziksel korkuya odaklanan \NAmerikan korku filmlerini mi?
+Dialogue: 0,0:03:04.41,0:03:06.65,Default,REIKO,0,0,0,,İkisinin de kendine göre güzel yanları var!
+Dialogue: 0,0:03:06.65,0:03:09.83,Default,KOHARU,0,0,0,,Ö-Özür dilerim! Bu tür şeyler hakkında pek bilgim yok.
+Dialogue: 0,0:03:10.29,0:03:11.83,Default,REIKO,0,0,0,,Ah, anladım!
+Dialogue: 0,0:03:11.83,0:03:15.46,Default,SIGN,0,0,0,,{\an7\bord2\shad0\b1\bord0\c&H200FC3&\pos(33,227)}Japon
+Dialogue: 0,0:03:11.83,0:03:16.46,Default,SIGN,0,0,0,,{\an9\bord2\shad0\b1\bord0\c&HD15B08&\pos(607,227)}Amerikan
+Dialogue: 0,0:03:11.83,0:03:15.63,Default,REIKO,0,0,0,,Bir şeyleri Japon ve Amerikan diye ayırmayı \Npek sevmiyorsun, öyle mi?
+Dialogue: 0,0:03:15.63,0:03:18.34,Default,REIKO,0,0,0,,Aslında doğru. Avrupa ve Asya korku filmleri de var.
+Dialogue: 0,0:03:18.34,0:03:23.27,Default,REIKO,0,0,0,,O zaman en azından en sevdiğin \Nkorku filmini söyle.
+Dialogue: 0,0:03:23.27,0:03:27.40,Default,KOHARU,0,0,0,,Üzgünüm, aslında daha önce hiç \Nkorku filmi izlemedim.
+Dialogue: 0,0:03:28.09,0:03:30.22,Default,REIKO,0,0,0,,Peki manga okur musun?
+Dialogue: 0,0:03:30.22,0:03:34.12,Default,REIKO,0,0,0,,80'lerde çıkanlar \Nharika, değil mi?
+Dialogue: 0,0:03:34.12,0:03:36.36,Default,REIKO,0,0,0,,Şaşırtıcı derecede \Nince zevklerin var!
+Dialogue: 0,0:03:36.97,0:03:38.82,Default,KOHARU,0,0,0,,Üzgünüm, o mangaları da okumuyorum.
+Dialogue: 0,0:03:39.03,0:03:40.64,Default,REIKO,0,0,0,,Peki, roman okumayı mı tercih edersin?
+Dialogue: 0,0:03:40.57,0:03:44.28,Default,SIGN,0,0,0,,{\an7\frz11.28\pos(157,135)\shad0\c&H666257&\3c&HEFF2F2&\fad(275,1)}Tayuta
+Dialogue: 0,0:03:40.64,0:03:44.28,Default,REIKO,0,0,0,,Son zamanlarda Kore korku romanları gerçekten harika.
+Dialogue: 0,0:03:44.81,0:03:46.54,Default,KOHARU,0,0,0,,O romanları da okumuyorum.
+Dialogue: 0,0:03:47.58,0:03:49.12,Default,REIKO,0,0,0,,Peki hobin ne?
+Dialogue: 0,0:03:49.12,0:03:51.04,Default,KOHARU,0,0,0,,Hobi mi? Ah!
+Dialogue: 0,0:03:51.04,0:03:52.76,Default,KOHARU,0,0,0,,Son zamanlarda fotoğraf çekmeye merak sardım!
+Dialogue: 0,0:03:52.76,0:03:54.08,Default,REIKO,0,0,0,,Hayalet fotoğrafları mı?!
+Dialogue: 0,0:03:54.08,0:03:56.92,Default,KOHARU,0,0,0,,Hayır! Tabii ki değil!
+Dialogue: 0,0:03:56.92,0:03:58.64,Default,KOHARU,0,0,0,,Oshio-kun'la biriktirdiğim değerli anılar.
+Dialogue: 0,0:03:58.64,0:04:03.57,Default,REIKO,0,0,0,,Koharun, yoksa korku türünü \Nsevmiyor musun?
+Dialogue: 0,0:04:03.57,0:04:04.97,Default,KOHARU,0,0,0,,Şey, evet.
+Dialogue: 0,0:04:06.01,0:04:09.23,Default,REIKO,0,0,0,,Korku türünü sevmediğin hâlde \Nbu işi mi kabul ettin?
+Dialogue: 0,0:04:09.73,0:04:12.04,Default,REIKO,0,0,0,,Ah, anladım.
+Dialogue: 0,0:04:12.04,0:04:14.98,Default,REIKO,0,0,0,,Hımm, hımm...
+Dialogue: 0,0:04:16.02,0:04:21.36,Default,KOHARU,0,0,0,,Ö-Özür dilerim, korku türünü sevmiyorum \Nama yine de elimden geleni yapacağım.
+Dialogue: 0,0:04:21.36,0:04:23.44,Default,REIKO,0,0,0,,Korkutma oyunculuğu işini
+Dialogue: 0,0:04:23.44,0:04:25.90,Default,REIKO,0,0,0,,sakın hafife alma!
+Dialogue: 0,0:04:27.09,0:04:28.41,Default,KOHARU,0,0,0,,Tsuna-chan?
+Dialogue: 0,0:04:33.16,0:04:35.30,Default,KOHARU,0,0,0,,T-T-T-T-Tsuna-chan?!
+Dialogue: 0,0:04:36.00,0:04:37.85,Default,REIKO,0,0,0,,Korktun mu?
+Dialogue: 0,0:04:37.85,0:04:41.55,Default,REIKO,0,0,0,,Bu, gurur duyduğum lanetli maskem!
+Dialogue: 0,0:04:41.55,0:04:45.25,Default,REIKO,0,0,0,,Çatlaklarının ne kadar kusursuz olduğuna baksana!
+Dialogue: 0,0:04:45.25,0:04:47.48,Default,REIKO,0,0,0,,Üzerindeki kanın ne kadar \Ngerçekçi durduğuna baksana!
+Dialogue: 0,0:04:47.48,0:04:48.92,Default,KOHARU,0,0,0,,T-Tamam, anladım.
+Dialogue: 0,0:04:48.08,0:04:50.97,Default Top,REIKO,0,0,0,,Gördün mü? Gördün mü?
+Dialogue: 0,0:04:48.92,0:04:50.97,Default,KOHARU,0,0,0,,Şunu benden uzak tut yeter.
+Dialogue: 0,0:04:50.97,0:04:53.75,Default,KOHARU,0,0,0,,B-Bunu sen mi yaptın, Tsuna-chan?
+Dialogue: 0,0:04:53.75,0:04:55.97,Default,REIKO,0,0,0,,Bu sadece severek yaptığım bir şey.
+Dialogue: 0,0:04:57.07,0:04:58.49,Italics,KOHARU,0,0,0,,Etkileyici.
+Dialogue: 0,0:04:58.49,0:05:00.55,Default,KOHARU,0,0,0,,Bunu, hayalet kostümlerinin...
+Dialogue: 0,0:05:00.55,0:05:02.87,Default,KOHARU,0,0,0,,Lanetli bebek konağına yakışmadığını \Ndüşündüğün için mi yaptın?
+Dialogue: 0,0:05:02.87,0:05:05.36,Default,REIKO,0,0,0,,Vay! Anladın!
+Dialogue: 0,0:05:05.36,0:05:10.36,Default,REIKO,0,0,0,,Bunu fark eden tek çalışan sensin, Koharun!
+Dialogue: 0,0:05:10.37,0:05:12.37,Default,SIGN,0,0,0,,{\an9\b1\shad0\c&HD2EAE3&}Uzuma{\c&H245C67&}sa\N {\c&HAD829C&}Oidemase Kapısı
+Dialogue: 0,0:05:10.36,0:05:12.36,Default,KOHARU,0,0,0,,G-Gerçekten mi?
+Dialogue: 0,0:05:13.64,0:05:14.87,Default,REIKO,0,0,0,,Şuna bir bak.
+Dialogue: 0,0:05:15.12,0:05:18.12,Default,REIKO,0,0,0,,Şu ucuz beyaz kefen kostümü.
+Dialogue: 0,0:05:18.12,0:05:22.39,Default,REIKO,0,0,0,,Benim maskemle birleşince \Nçok daha korkutucu görünüyor!
+Dialogue: 0,0:05:22.75,0:05:26.38,Default,KOHARU,0,0,0,,B-Başka tarafa dönebilir misin lütfen?
+Dialogue: 0,0:05:27.68,0:05:32.24,Default,REIKO,0,0,0,,Pekâlâ, ilk müşterilerimiz \Nher an buradan geçebilir.
+Dialogue: 0,0:05:33.10,0:05:36.12,Default,REIKO,0,0,0,,Sana nasıl yapıldığını göstereyim!
+Dialogue: 0,0:05:36.12,0:05:38.04,Default,REIKO,0,0,0,,Beni takip etmeyi unutma, tamam mı?
+Dialogue: 0,0:05:38.04,0:05:39.56,Default,KOHARU,0,0,0,,T-Tamam!
+Dialogue: 0,0:05:45.51,0:05:49.23,Default,REIKO,0,0,0,,Tam kararında harap görünüyor. \NGüzel olmuş, değil mi?
+Dialogue: 0,0:05:51.09,0:05:55.28,Default,REIKO,0,0,0,,Harabe bir tapınağın \Nçok büyüleyici bir yanı var.
+Dialogue: 0,0:05:55.28,0:05:57.92,Default,KOHARU,0,0,0,,B-Böyle düşünen tek kişi sensin.
+Dialogue: 0,0:05:58.83,0:06:00.49,Default,REIKO,0,0,0,,İşte geldik.
+Dialogue: 0,0:06:00.94,0:06:02.16,Default,KOHARU,0,0,0,,N-Ne var?!
+Dialogue: 0,0:06:02.16,0:06:04.16,Default,REIKO,0,0,0,,Burası son bölüm.
+Dialogue: 0,0:06:04.16,0:06:06.40,Default,REIKO,0,0,0,,Korkutma oyuncusunun beklediği yer burası.
+Dialogue: 0,0:06:06.40,0:06:07.42,Default,KOHARU,0,0,0,,Burada mı bekleyeceğiz?
+Dialogue: 0,0:06:07.42,0:06:10.68,Default,REIKO,0,0,0,,Müşteri şu resmin önünden geçtiğinde.
+Dialogue: 0,0:06:10.68,0:06:14.00,Default,REIKO,0,0,0,,Zil çalsın diye sensör devreye giriyor.
+Dialogue: 0,0:06:15.04,0:06:18.66,Default,REIKO,0,0,0,,İşte o zaman aniden ortaya çıkıp \Nonları korkutuyoruz.
+Dialogue: 0,0:06:19.68,0:06:24.22,Default,REIKO,0,0,0,,Müşteri çıkınca \Nyeniden buraya dönüyoruz.
+Dialogue: 0,0:06:24.22,0:06:25.80,Default,REIKO,0,0,0,,Ve aynı işlemi tekrarlıyoruz.
+Dialogue: 0,0:06:25.80,0:06:27.27,Default,KOHARU,0,0,0,,Anladım.
+Dialogue: 0,0:06:28.20,0:06:30.34,Default,KOHARU,0,0,0,,T-Tsuna-chan, o ses...?
+Dialogue: 0,0:06:30.34,0:06:33.70,Default,REIKO,0,0,0,,Evet, galiba geldiler.
+Dialogue: 0,0:06:34.20,0:06:36.99,Default,REIKO,0,0,0,,Önce ben onları korkutacağım.
+Dialogue: 0,0:06:36.99,0:06:38.99,Default,KOHARU,0,0,0,,E-Emin misin?
+Dialogue: 0,0:06:38.99,0:06:41.99,Default,REIKO,0,0,0,,Elbette! Ben her korku türünün hayranıyım.
+Dialogue: 0,0:06:41.99,0:06:45.11,Default,REIKO,0,0,0,,Her dönemden ve her kültürden \Nkorku eserlerini inceledim!
+Dialogue: 0,0:06:45.11,0:06:50.51,Default,REIKO,0,0,0,,Hayal edilebilecek her tür korku burada mevcut.
+Dialogue: 0,0:06:50.52,0:06:52.72,Default,KOHARU,0,0,0,,Ç-Çok havalı.
+Dialogue: 0,0:06:53.56,0:06:56.17,Default,MALE HIGH SCHOOLER 1,0,0,0,,Her an bir hayalet çıkacak.
+Dialogue: 0,0:06:56.17,0:06:58.32,Default,MALE HIGH SCHOOLER 3,0,0,0,,Hey! Önden sen gitsene!
+Dialogue: 0,0:06:58.32,0:06:59.61,Default,MALE HIGH SCHOOLER 1,0,0,0,,Lan, düzgün durun...
+Dialogue: 0,0:06:59.61,0:07:01.32,Default,MALE HIGH SCHOOLER 2,0,0,0,,Ama korkuyorum!
+Dialogue: 0,0:07:02.03,0:07:04.47,Default,REIKO,0,0,0,,Gördün mü? Hedefimiz yaklaşıyor.
+Dialogue: 0,0:07:04.47,0:07:06.73,Default,REIKO,0,0,0,,Burada zamanlama çok önemli.
+Dialogue: 0,0:07:25.84,0:07:26.64,Default,MALE HIGH SCHOOLER 1/2/3,0,0,0,,Ha?
+Dialogue: 0,0:07:40.98,0:07:44.52,Default,KOHARU,0,0,0,,Şey... Tsuna-chan. Ne oldu öyle?
+Dialogue: 0,0:07:44.52,0:07:46.60,Default,REIKO,0,0,0,,Ne bekliyordun ki?!
+Dialogue: 0,0:07:46.60,0:07:49.98,Default,REIKO,0,0,0,,Daha önce hiç bir grup erkeği korkutmadım!
+Dialogue: 0,0:07:50.35,0:07:53.48,Default,KOHARU,0,0,0,,Peki daha önce insanları nasıl korkutuyordun?
+Dialogue: 0,0:07:53.48,0:07:55.63,Default,REIKO,0,0,0,,Diğer korkutma oyuncusu \Nyetişkinleri korkutuyordu.
+Dialogue: 0,0:07:55.63,0:07:58.33,Default,REIKO,0,0,0,,Ben ise yalnızca çocukları korkutuyordum.
+Dialogue: 0,0:07:58.33,0:08:00.12,Default,KOHARU,0,0,0,,B-Bu hiç adil değil, Tsuna-chan!
+Dialogue: 0,0:08:00.12,0:08:02.55,Default,REIKO,0,0,0,,N-Ne olmuş yani!
+Dialogue: 0,0:08:02.55,0:08:06.13,Default,REIKO,0,0,0,,Madem öyle diyorsun, \Nonları sen korkutsana!
+Dialogue: 0,0:08:06.13,0:08:07.90,Default,KOHARU,0,0,0,,B-Ben mi?
+Dialogue: 0,0:08:11.68,0:08:15.72,Default,GIRL B,0,0,0,,B-Burayı hiç sevmedim. Eve gitmek istiyorum.
+Dialogue: 0,0:08:15.72,0:08:20.35,Default,GIRL A,0,0,0,,İ-İyiyiz. Çıkışa çok az kaldı.
+Dialogue: 0,0:08:21.08,0:08:22.00,Italics,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:08:22.00,0:08:24.39,Italics,KOHARU,0,0,0,,Bu küçük çocukları ben mi korkutacağım?
+Dialogue: 0,0:08:25.17,0:08:26.63,Default Top,GIRL A,0,0,0,,Ne kadar tatlı!
+Dialogue: 0,0:08:24.95,0:08:27.51,Italics,KOHARU,0,0,0,,Birlikte yaz tatilinde güzel anılar
+Dialogue: 0,0:08:26.68,0:08:28.53,Default Top,GIRL A,0,0,0,,Hadi, içeri girelim!
+Dialogue: 0,0:08:27.51,0:08:30.23,Italics,KOHARU,0,0,0,,biriktirmek istemişlerdir muhtemelen...
+Dialogue: 0,0:08:28.57,0:08:28.94,Default Top,GIRL B,0,0,0,,Tamam!
+Dialogue: 0,0:08:30.23,0:08:32.03,Italics,KOHARU,0,0,0,,Bir de benim onları korkutmam mı gerekiyor?!
+Dialogue: 0,0:08:32.96,0:08:35.34,Italics,KOHARU,0,0,0,,İçim kötü oluyor...
+Dialogue: 0,0:08:35.34,0:08:39.51,Italics,KOHARU,0,0,0,,Ama bu bir iş. \NSadece bir iş, başka bir şey değil.
+Dialogue: 0,0:08:41.57,0:08:43.87,Italics,KOHARU,0,0,0,,Pekâlâ! Haydi bakalım!
+Dialogue: 0,0:08:49.40,0:08:51.13,Default,GIRL A,0,0,0,,Bizden uzak dur!
+Dialogue: 0,0:08:56.76,0:08:59.27,Italics,KOHARU,0,0,0,,Yaptım yapacağımı...
+Dialogue: 0,0:09:00.50,0:09:03.35,Default,KOHARU,0,0,0,,Ö-Özür dilerim. Gerçekten çok özür dilerim!
+Dialogue: 0,0:09:03.35,0:09:06.52,Default,KOHARU,0,0,0,,Korkutucuydu, değil mi? \NHiçbir yerin incinmedi, değil mi?
+Dialogue: 0,0:09:08.66,0:09:10.07,Default,GIRL A,0,0,0,,Hadi gidelim!
+Dialogue: 0,0:09:13.69,0:09:16.64,Default,REIKO,0,0,0,,Koharun, fena değildin doğrusu!
+Dialogue: 0,0:09:16.64,0:09:17.61,Default,KOHARU,0,0,0,,Ben bırakıyorum.
+Dialogue: 0,0:09:17.61,0:09:18.28,Default,REIKO,0,0,0,,Ne?
+Dialogue: 0,0:09:18.28,0:09:20.32,Default,KOHARU,0,0,0,,Bu işi bırakmak istiyorum.
+Dialogue: 0,0:09:20.32,0:09:22.94,Default,KOHARU,0,0,0,,Kısa sürdü ama \Nseninle tanıştığıma memnun oldum!
+Dialogue: 0,0:09:22.94,0:09:25.16,Default,REIKO,0,0,0,,B-Bekle... Ne?!
+Dialogue: 0,0:09:25.16,0:09:27.27,Default,REIKO,0,0,0,,Sakin ol lütfen, Koharun.
+Dialogue: 0,0:09:27.27,0:09:29.53,Default,REIKO,0,0,0,,Neye bu kadar sinirlendin?
+Dialogue: 0,0:09:29.53,0:09:33.80,Default,KOHARU,0,0,0,,Her şeye! Çocukları ağlatarak \Npara kazanmak istemiyorum!
+Dialogue: 0,0:09:35.31,0:09:37.81,Default,REIKO,0,0,0,,Ama sen olmazsan, Koharun, ben...
+Dialogue: 0,0:09:38.63,0:09:42.56,Default,REIKO,0,0,0,,Ben... yapayalnız kalırım!
+Dialogue: 0,0:09:42.56,0:09:44.84,Default,KOHARU,0,0,0,,Neden böyle söylüyorsun?
+Dialogue: 0,0:09:46.04,0:09:48.40,Default,REIKO,0,0,0,,Ben... Ben...
+Dialogue: 0,0:09:48.40,0:09:51.32,Default,REIKO,0,0,0,,Sadece arkadaş istiyordum!
+Dialogue: 0,0:09:52.68,0:09:53.96,Default,KOHARU,0,0,0,,Hiç arkadaşın yok mu?
+Dialogue: 0,0:09:54.87,0:09:58.32,Default,REIKO,0,0,0,,Tabii ki yok! Ben bir korku tutkunuyum!
+Dialogue: 0,0:09:58.99,0:10:03.58,Default,REIKO,0,0,0,,Daha küçücük yaşta korku türüne merak salınca \Nbenim için her şey bitmişti!
+Dialogue: 0,0:10:03.58,0:10:07.40,Default,REIKO,0,0,0,,Farkına bile varmadan bütün arkadaşlarımı kaybettim!
+Dialogue: 0,0:10:08.34,0:10:09.58,Flashback,YOUNG REIKO,0,0,0,,Ha?
+Dialogue: 0,0:10:09.58,0:10:12.24,Default,REIKO,0,0,0,,Ne? Bende bir tuhaflık mı var?!
+Dialogue: 0,0:10:12.24,0:10:14.75,Default Top,KOHARU,0,0,0,,T-Tsuna-chan, sakin ol.
+Dialogue: 0,0:10:14.08,0:10:16.05,Default,REIKO,0,0,0,,Korku türünü bu kadar sevmem kötü bir şey mi?
+Dialogue: 0,0:10:16.05,0:10:19.34,Default,REIKO,0,0,0,,Bu yüzden insanları rahatsız mı ediyorum?!
+Dialogue: 0,0:10:19.34,0:10:26.23,Default,REIKO,0,0,0,,Arkadaşlarımla birlikte korku filmi izlemeye \Ngitmek en büyük hayallerimden biri!
+Dialogue: 0,0:10:26.23,0:10:29.97,Default,KOHARU,0,0,0,,Ö-Özür dilerim. Sana bu kadar\N acı veren bir şeyi anlattırdım.
+Dialogue: 0,0:10:30.64,0:10:34.74,Default,REIKO,0,0,0,,Ortaokulun o karanlık yıllarında \Nkorku türü beni kurtardı.
+Dialogue: 0,0:10:34.74,0:10:39.42,Default,REIKO,0,0,0,,Korkunun insanlara moral de verebildiğini \Nherkesin anlamasını istiyorum.
+Dialogue: 0,0:10:40.08,0:10:41.84,Default,KOHARU,0,0,0,,Tsuna-chan...
+Dialogue: 0,0:10:43.87,0:10:45.24,Default,SIGN,0,0,0,,{\shad0\fs21\c&HFAF3CA&\3c&H6E7647&\fad(398,1)\blur10\pos(281,197)\frz3.842}Sorumlu Keshikawa
+Dialogue: 0,0:10:45.75,0:10:48.35,Default,KOHARU,0,0,0,,M-Merhaba, ben Sato Koharu.
+Dialogue: 0,0:10:48.35,0:10:49.87,Italics,KESHIKAWA,0,0,0,,Merhaba, Sato-san.
+Dialogue: 0,0:10:49.87,0:10:54.12,Italics,KESHIKAWA,0,0,0,,Üniversite öğrencisi gibi görünen üç genç erkekten \Noluşan bir grup görüyor musun?
+Dialogue: 0,0:10:54.12,0:10:57.12,Default,KOHARU,0,0,0,,Hayır, henüz görmedim.
+Dialogue: 0,0:10:57.12,0:10:59.92,Italics,KESHIKAWA,0,0,0,,Peki, iki üniversiteli kızdan oluşan grubu?
+Dialogue: 0,0:10:59.92,0:11:02.14,Default,KOHARU,0,0,0,,Onları da görmüyorum.
+Dialogue: 0,0:11:02.14,0:11:06.89,Default,SIGN,0,0,0,,{\an9\b1\c&H6E6097&\3c&HFEFEFE&\blur4\bord4}Resepsiyon
+Dialogue: 0,0:11:02.67,0:11:06.89,Default,KESHIKAWA,0,0,0,,Tahmin ettiğim gibi. İyi ki sonraki grubu \Niçeri almamışım.
+Dialogue: 0,0:11:07.40,0:11:09.22,Italics,KOHARU,0,0,0,,Neler oluyor?
+Dialogue: 0,0:11:09.22,0:11:10.89,Default,KESHIKAWA,0,0,0,,Büyük ihtimalle...
+Dialogue: 0,0:11:10.89,0:11:12.28,Default,KOHARU,0,0,0,,Kızlara mı asılıyorlar?!
+Dialogue: 0,0:11:12.28,0:11:14.04,Default Top,COLLEGE GUY A,0,0,0,,Hey, siz ikiniz. Hadi birlikte gidelim.
+Dialogue: 0,0:11:12.28,0:11:18.02,Default,KESHIKAWA,0,0,0,,Erkek grubu muhtemelen şu anda içeride \No iki kıza asılıyor.
+Dialogue: 0,0:11:14.04,0:11:16.03,Default Top,COLLEGE GUY B/C,0,0,0,,Hadi gidelim.
+Dialogue: 0,0:11:18.31,0:11:21.40,Default,KESHIKAWA,0,0,0,,Gidin, onları korkutup \Ndışarı atın.
+Dialogue: 0,0:11:22.08,0:11:23.66,Default,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:11:23.66,0:11:26.10,Default,KOHARU,0,0,0,,N-Ne yapacağız, Tsuna-chan?!
+Dialogue: 0,0:11:26.10,0:11:27.92,Default,REIKO,0,0,0,,L-Lütfen sakin ol!
+Dialogue: 0,0:11:27.92,0:11:30.12,Default,REIKO,0,0,0,,H-H-H-Her şey yoluna girecek!
+Dialogue: 0,0:11:30.12,0:11:32.16,Default,REIKO,0,0,0,,Korku filmlerinde böyle tipler.
+Dialogue: 0,0:11:32.16,0:11:33.80,Default,REIKO,0,0,0,,Korkunç olaylarla ilk karşılaşanlar olur—
+Dialogue: 0,0:11:33.80,0:11:35.62,Default,KOHARU,0,0,0,,Asıl sen sakin ol, Tsuna-chan!
+Dialogue: 0,0:11:35.62,0:11:38.55,Default,KOHARU,0,0,0,,O korkunç olayları yaratan biziz!
+Dialogue: 0,0:11:38.55,0:11:41.41,Default,REIKO,0,0,0,,Benden büyük kimseyi korkutamam!
+Dialogue: 0,0:11:41.41,0:11:44.13,Default,KOHARU,0,0,0,,B-Ben de korkutamam.
+Dialogue: 0,0:11:45.48,0:11:49.63,Default,REIKO,0,0,0,,Sanırım bütün bunlar boşunaymış.
+Dialogue: 0,0:11:49.63,0:11:50.52,Default,KOHARU,0,0,0,,Ne?
+Dialogue: 0,0:11:51.26,0:11:54.78,Default,REIKO,0,0,0,,Sevdiğim bir şeyi yaparsam \Ndevam edebileceğimi sanmıştım.
+Dialogue: 0,0:11:54.78,0:11:57.00,Default,REIKO,0,0,0,,Ama galiba bu iş bana göre değilmiş.
+Dialogue: 0,0:11:59.33,0:12:00.77,Italics,KOHARU,0,0,0,,O bakış!
+Dialogue: 0,0:12:01.44,0:12:04.80,Italics,KOHARU,0,0,0,,İşler hayal ettiğin gibi \Ngitmediğinde kendini suçlayıp...
+Dialogue: 0,0:12:04.80,0:12:07.79,Italics,KOHARU,0,0,0,,Umutsuzluğa kapıldığında takındığın o ifade.
+Dialogue: 0,0:12:08.16,0:12:12.41,Italics,KOHARU,0,0,0,,Oshio-kun'la çıkmaya başlamadan önce \Nben de böyle görünüyordum.
+Dialogue: 0,0:12:14.27,0:12:15.41,Default,KOHARU,0,0,0,,Beni dinle.
+Dialogue: 0,0:12:16.36,0:12:17.82,Default,REIKO,0,0,0,,Koharun?
+Dialogue: 0,0:12:17.82,0:12:21.18,Default,KOHARU,0,0,0,,Korkunç şeylerden gerçekten hiç hoşlanmam.
+Dialogue: 0,0:12:21.96,0:12:26.40,Default,KOHARU,0,0,0,,Ama sanırım korkunun ne demek olduğunu \Ntam olarak bu yüzden biliyorum.
+Dialogue: 0,0:12:26.40,0:12:28.56,Default,KOHARU,0,0,0,,O yüzden Tsuna-chan...
+Dialogue: 0,0:12:28.56,0:12:30.19,Default,KOHARU,0,0,0,,Onları birlikte korkutalım.
+Dialogue: 0,0:12:33.46,0:12:36.93,Default,COLLEGE GUY A,0,0,0,,Buranın gerçek hayaletleri var, biliyor musun?
+Dialogue: 0,0:12:36.93,0:12:39.03,Default,COLLEGE GIRL A,0,0,0,,Sağ ol ama biz iyiyiz.
+Dialogue: 0,0:12:39.03,0:12:40.56,Default,COLLEGE GUY B,0,0,0,,Biz hallederiz.
+Dialogue: 0,0:12:40.56,0:12:44.67,Default,COLLEGE GUY C,0,0,0,,Hadi ama, sadece çıkışa kadar! \NBiraz daha dayan, olur mu?
+Dialogue: 0,0:12:57.55,0:12:59.55,Default,COLLEGE GUY A,0,0,0,,Teru teru bozu hayalete dönüşmüş!
+Dialogue: 0,0:12:57.55,0:12:58.55,Default,COLLEGE GUY A,0,0,0,,{\pos(311.333,60)}ÇN:Yağmurlu günlerde havanın açması için asılan bez bebek.
+Dialogue: 0,0:12:59.55,0:13:00.96,Default,COLLEGE GUY C,0,0,0,,Çok güçsüz görünüyor!
+Dialogue: 0,0:13:35.18,0:13:38.34,Default,REIKO,0,0,0,,Koharun! Başardık!
+Dialogue: 0,0:13:39.08,0:13:42.33,Default,KOHARU,0,0,0,,Üzgünüm Tsuna-chan... \NDaha fazla dayanamıyorum...
+Dialogue: 0,0:13:42.33,0:13:44.79,Default,REIKO,0,0,0,,Hey! Dikkat etsene!
+Dialogue: 0,0:13:48.60,0:13:52.48,Default,KOHARU,0,0,0,,Sanırım ilk kez birini \Nomuzlarımda taşıdım.
+Dialogue: 0,0:13:52.48,0:13:53.91,Default,REIKO,0,0,0,,Ben de.
+Dialogue: 0,0:13:53.91,0:13:57.92,Default,REIKO,0,0,0,,Liseye giderken birinin omuzlarına\N çıkacağımı hiç düşünmezdim!
+Dialogue: 0,0:14:04.66,0:14:06.40,Default,KOHARU,0,0,0,,Hey, Tsuna-chan.
+Dialogue: 0,0:14:06.40,0:14:10.42,Default,KOHARU,0,0,0,,Arkadaşın olmayı teklif etsem \Nsakıncası var mı?
+Dialogue: 0,0:14:11.04,0:14:12.50,Default,REIKO,0,0,0,,Arkadaşım mı?
+Dialogue: 0,0:14:12.50,0:14:14.80,Default,REIKO,0,0,0,,Ama korku türünü sevmiyorsun, değil mi?
+Dialogue: 0,0:14:14.80,0:14:16.33,Default,KOHARU,0,0,0,,Doğru.
+Dialogue: 0,0:14:16.33,0:14:19.80,Default,KOHARU,0,0,0,,Ama biraz merak etmeye başladım.
+Dialogue: 0,0:14:19.80,0:14:21.16,Default,REIKO,0,0,0,,Gerçekten mi?!
+Dialogue: 0,0:14:21.16,0:14:22.80,Default,KOHARU,0,0,0,,E-Evet.
+Dialogue: 0,0:14:22.80,0:14:26.80,Default,KOHARU,0,0,0,,İtiraf etmek istemesem de benim de \Npek fazla arkadaşım yok.
+Dialogue: 0,0:14:26.80,0:14:30.14,Default,KOHARU,0,0,0,,Bu yüzden arkadaş olursak \Nçok mutlu olurum.
+Dialogue: 0,0:14:31.28,0:14:33.40,Default,REIKO,0,0,0,,Ko-Ko...
+Dialogue: 0,0:14:33.40,0:14:36.44,Default,REIKO,0,0,0,,Koharun!
+Dialogue: 0,0:14:37.40,0:14:40.63,Default,REIKO,0,0,0,,İşte şimdi gaza geldim!
+Dialogue: 0,0:14:40.63,0:14:43.03,Default,REIKO,0,0,0,,Artık tek başıma bile \Nherkesi korkutabilirmişim gibi hissediyorum!
+Dialogue: 0,0:14:44.34,0:14:46.03,Default,KOHARU,0,0,0,,Bu harika.
+Dialogue: 0,0:14:49.34,0:14:52.27,Default,KOHARU,0,0,0,,Tsuna-chan! İşte sıradaki müşterimiz.
+Dialogue: 0,0:14:52.27,0:14:54.32,Default,REIKO,0,0,0,,Bir iki damla gözyaşı akıtalım onlardan!
+Dialogue: 0,0:14:55.67,0:14:58.28,Italics,KOHARU,0,0,0,,Bakalım sıradaki hedefimiz kimmiş...
+Dialogue: 0,0:15:01.34,0:15:02.34,Italics,KOHARU,0,0,0,,Ne—
+Dialogue: 0,0:15:07.55,0:15:08.45,Italics,KOHARU,0,0,0,,Ne?!
+Dialogue: 0,0:15:08.92,0:15:10.93,Default,SIGN,0,0,0,,{\pos(320,268)\shad0\bord1\c&H09080A&\3c&HFFFFFF&\b1}30 Dakika Önce
+Dialogue: 0,0:15:10.93,0:15:14.93,Flashback,RINKA,0,0,0,,Oshio-san, dango satmaya ne zamandır başladın?
+Dialogue: 0,0:15:15.45,0:15:16.86,Flashback,SOTA,0,0,0,,Rinka-chan?
+Dialogue: 0,0:15:19.75,0:15:21.29,Flashback,MIKA,0,0,0,,Tam zamanında geldin!
+Dialogue: 0,0:15:21.29,0:15:23.73,Flashback,MIKA,0,0,0,,Lütfen molana çık, Usta!
+Dialogue: 0,0:15:23.73,0:15:25.86,Flashback,MIKA,0,0,0,,İstersen biraz dango da al.
+Dialogue: 0,0:15:25.86,0:15:27.08,Flashback,SOTA,0,0,0,,Ne? Ama.
+Dialogue: 0,0:15:27.83,0:15:30.06,Flashback,MIKA,0,0,0,,Bana bırak!
+Dialogue: 0,0:15:32.14,0:15:34.83,Flashback,RINKA,0,0,0,,Burada çalıştığını bilmiyordum.
+Dialogue: 0,0:15:34.83,0:15:37.08,Flashback,SOTA,0,0,0,,Sen neden buradasın, Rinka-chan?
+Dialogue: 0,0:15:37.08,0:15:40.45,Flashback,RINKA,0,0,0,,Bir arkadaşımın doğum günü için \Nhediye bakıyordum.
+Dialogue: 0,0:15:41.54,0:15:42.96,Flashback,SOTA,0,0,0,,Doğum günü...
+Dialogue: 0,0:15:42.96,0:15:43.87,Flashback,RINKA,0,0,0,,Ha?
+Dialogue: 0,0:15:43.87,0:15:46.23,Flashback,SOTA,0,0,0,,Yok, bir şey değil.
+Dialogue: 0,0:15:46.23,0:15:48.46,Flashback,SOTA,0,0,0,,Güzel bir şey bulabildin mi?
+Dialogue: 0,0:15:48.46,0:15:50.68,Flashback,RINKA,0,0,0,,Evet, buldum—
+Dialogue: 0,0:15:51.11,0:15:53.75,Flashback,RINKA,0,0,0,,Y-Yani, hayır!
+Dialogue: 0,0:15:53.75,0:15:58.76,Flashback,RINKA,0,0,0,,B-Bir erkek için olduğu için \Nne alacağımı bilemiyorum...
+Dialogue: 0,0:15:59.22,0:16:02.24,Flashback,SOTA,0,0,0,,Ah, zor olmalı.
+Dialogue: 0,0:16:03.66,0:16:06.42,Flashback Italics,RINKA,0,0,0,,Biraz daha kıskanabilirdi ama!
+Dialogue: 0,0:16:06.80,0:16:09.60,Flashback Italics,SOTA,0,0,0,,Az önce tuhaf bir şey mi söyledim?
+Dialogue: 0,0:16:09.92,0:16:11.57,Flashback,RINKA,0,0,0,,Bu arada, Oshio-san.
+Dialogue: 0,0:16:11.57,0:16:14.68,Flashback,RINKA,0,0,0,,Güzel bir şey seçmeme yardım eder misin?
+Dialogue: 0,0:16:14.68,0:16:15.44,Flashback,SOTA,0,0,0,,Yardım etmemi mi istiyorsun?
+Dialogue: 0,0:16:15.44,0:16:18.32,Flashback,RINKA,0,0,0,,Bir erkek olarak ne düşündüğünü bilmek işime yarar.
+Dialogue: 0,0:16:18.32,0:16:19.37,Flashback,SOTA,0,0,0,,Ama...
+Dialogue: 0,0:16:19.56,0:16:21.64,Flashback,RINKA,0,0,0,,Lütfen, yardım et!
+Dialogue: 0,0:16:21.64,0:16:24.85,Flashback,SOTA,0,0,0,,T-Tamam. Seninle gelirim.
+Dialogue: 0,0:16:25.38,0:16:28.13,Default,SIGN,0,0,0,,{\an2\b1\c&H0500E4&\3c&HC095F7&\shad0\bord3}Çıkış\N{\c&H000000&\3c&HCBA7F6&\bord2}Lanetli Bebek Konağı'ndan {\c&HCBA7F6&\3c&H0500E4&}Kaçış
+Dialogue: 0,0:16:29.84,0:16:31.15,Flashback,RINKA,0,0,0,,Perili ev mi?
+Dialogue: 0,0:16:31.56,0:16:34.43,Flashback,SOTA,0,0,0,,Her yıl bu zamanlarda düzenliyorlar.
+Dialogue: 0,0:16:36.56,0:16:38.14,Flashback,RINKA,0,0,0,,İçeri girelim.
+Dialogue: 0,0:16:38.14,0:16:39.28,Flashback,SOTA,0,0,0,,Ne?
+Dialogue: 0,0:16:39.28,0:16:41.13,Flashback,RINKA,0,0,0,,Perili eve girelim.
+Dialogue: 0,0:16:41.13,0:16:43.14,Flashback,RINKA,0,0,0,,Hep denemek istemişimdir!
+Dialogue: 0,0:16:43.14,0:16:45.93,Flashback,SOTA,0,0,0,,Dur, dur, dur! Peki ya \Narkadaşının hediyesi?
+Dialogue: 0,0:16:45.93,0:16:47.92,Flashback,RINKA,0,0,0,,Artık ihtiyacım yok!
+Dialogue: 0,0:16:47.92,0:16:50.88,Flashback,RINKA,0,0,0,,Aslında onunla o kadar da yakın değilim.
+Dialogue: 0,0:16:50.88,0:16:52.40,Flashback,SOTA,0,0,0,,Yazık adama!
+Dialogue: 0,0:16:52.93,0:16:57.41,Flashback,RINKA,0,0,0,,Üstelik seninle birlikte girmek istiyorum, Oshio-san.
+Dialogue: 0,0:16:57.80,0:17:01.76,Flashback,SOTA,0,0,0,,Ama şu anda sadece kısa bir moladayım.
+Dialogue: 0,0:17:01.76,0:17:05.71,Flashback,RINKA,0,0,0,,Oshio-san, evimde manga okumana\N izin vermiştim, hatırlıyor musun?
+Dialogue: 0,0:17:05.71,0:17:06.92,Flashback,SOTA,0,0,0,,E-Evet.
+Dialogue: 0,0:17:07.19,0:17:11.65,Flashback,RINKA,0,0,0,,O zaman bana bir iyilik yapacağına \Nsöz vermiştin, hatırladın mı?!
+Dialogue: 0,0:17:11.65,0:17:13.18,Flashback,SOTA,0,0,0,,Ne? Öyle mi demiştim?
+Dialogue: 0,0:17:13.18,0:17:14.80,Flashback,RINKA,0,0,0,,Demiştin, değil mi?
+Dialogue: 0,0:17:14.80,0:17:17.36,Flashback,SOTA,0,0,0,,B-Belki demişimdir.
+Dialogue: 0,0:17:18.31,0:17:20.60,Flashback,RINKA,0,0,0,,O zaman hadi içeri girelim—
+Dialogue: 0,0:17:26.44,0:17:29.96,Flashback,SOTA,0,0,0,,Rinka-chan, korkuyorsan \Niçeri girmek zorunda değiliz.
+Dialogue: 0,0:17:29.96,0:17:33.56,Flashback,RINKA,0,0,0,,K-Korkmuyorum! Hadi girelim!
+Dialogue: 0,0:17:33.56,0:17:37.06,Default,SIGN,0,0,0,,{\an9\b1\c&HA181EA&\3c&HF9F1FB&\blur4\bord4\pos(620,146)}Resepsiyon
+Dialogue: 0,0:17:33.92,0:17:37.06,Flashback,KESHIKAWA,0,0,0,,Pekâlâ, sıradaki misafirler. Buyurun, içeri girin.
+Dialogue: 0,0:17:46.36,0:17:48.32,Flashback,SOTA,0,0,0,,Rinka-chan, iyi misin?
+Dialogue: 0,0:17:48.32,0:17:52.59,Flashback,RINKA,0,0,0,,O-Oshio-kun, nasıl bu kadar sakin olabiliyorsun?
+Dialogue: 0,0:17:54.14,0:17:58.57,Flashback,SOTA,0,0,0,,Başka biri korktuğunda ben daha da sakinleşiyorum.
+Dialogue: 0,0:18:03.41,0:18:06.48,Default,SOTA,0,0,0,,Senin için çok fazlaysa \Nburada bırakabiliriz.
+Dialogue: 0,0:18:06.82,0:18:10.51,Default,RINKA,0,0,0,,Hayır! Seni davet etmek için \Nonca cesaretimi toplamışken olmaz!
+Dialogue: 0,0:18:10.51,0:18:12.12,Default,SOTA,0,0,0,,Öyle mi...
+Dialogue: 0,0:18:12.97,0:18:17.10,Italics,SOTA,0,0,0,,Galiba ağladığını görmemi istemiyor.
+Dialogue: 0,0:18:17.75,0:18:18.93,Default,SOTA,0,0,0,,Rinka-chan.
+Dialogue: 0,0:18:19.50,0:18:22.78,Default,RINKA,0,0,0,,Hayır! Pes etmeyeceğim!
+Dialogue: 0,0:18:22.78,0:18:24.20,Default,SOTA,0,0,0,,Öyle demek istemedim.
+Dialogue: 0,0:18:24.99,0:18:25.86,Default,SOTA,0,0,0,,İşte.
+Dialogue: 0,0:18:25.86,0:18:26.83,Default,RINKA,0,0,0,,Ne?
+Dialogue: 0,0:18:27.52,0:18:30.24,Default,SOTA,0,0,0,,El ele tutuşursak belki kendini daha iyi hissedersin?
+Dialogue: 0,0:18:30.51,0:18:34.14,Default,SOTA,0,0,0,,Ama bu seni küçük bir çocuk gibi hissettirdiyse özür dilerim.
+Dialogue: 0,0:18:34.14,0:18:35.39,Default Top,SOTA,0,0,0,,Pardon, unut gitsin—
+Dialogue: 0,0:18:34.51,0:18:35.39,Default,RINKA,0,0,0,,Elini tutacağım!
+Dialogue: 0,0:18:40.75,0:18:42.73,Default,SOTA,0,0,0,,O-O zaman, gidelim.
+Dialogue: 0,0:18:44.15,0:18:45.37,Default,SOTA,0,0,0,,Rinka-chan?
+Dialogue: 0,0:18:46.13,0:18:48.24,Default,SOTA,0,0,0,,Şey... İyi misin?
+Dialogue: 0,0:18:48.24,0:18:49.96,Default,RINKA,0,0,0,,İyiyim...
+Dialogue: 0,0:18:49.96,0:18:52.15,Default,SOTA,0,0,0,,Hadi gidelim, yoksa burada mahsur kalacağız.
+Dialogue: 0,0:18:53.16,0:18:54.70,Default,RINKA,0,0,0,,İyiyim...
+Dialogue: 0,0:18:56.34,0:18:59.53,Default,SOTA,0,0,0,,B-Belki ellerimizi bir anlığına bıraksak iyi olur.
+Dialogue: 0,0:19:01.18,0:19:06.91,Default,RINKA,0,0,0,,Oshio-san, sana hep söylemek istediğim bir şey var.
+Dialogue: 0,0:19:07.98,0:19:10.90,Default,SOTA,0,0,0,,B-Bunun için gerçekten doğru zaman mı?
+Dialogue: 0,0:19:10.90,0:19:12.92,Default,SOTA,0,0,0,,Önce şu perili evden çıkalım.
+Dialogue: 0,0:19:12.92,0:19:15.92,Default,RINKA,0,0,0,,Hayır! Asla bırakmayacağım!
+Dialogue: 0,0:19:15.92,0:19:19.67,Default,RINKA,0,0,0,,Lütfen, şimdi beni dinle.
+Dialogue: 0,0:19:19.67,0:19:26.12,Default,RINKA,0,0,0,,Oshio-san, ben hep... S-S—
+Dialogue: 0,0:19:26.62,0:19:28.69,Default,RINKA,0,0,0,,B-Bu ses de ne?
+Dialogue: 0,0:19:29.41,0:19:31.08,Default,SOTA,0,0,0,,Rinka-chan, şuraya bak...
+Dialogue: 0,0:19:31.08,0:19:31.68,Default,RINKA,0,0,0,,Ha?
+Dialogue: 0,0:19:43.64,0:19:45.08,Default,SOTA,0,0,0,,Rinka-chan?!
+Dialogue: 0,0:19:45.28,0:19:47.30,Default,SOTA,0,0,0,,Ayağa kalk! Rinka-chan!
+Dialogue: 0,0:19:48.08,0:19:49.32,Default,SOTA,0,0,0,,Affedersiniz!
+Dialogue: 0,0:19:57.99,0:19:59.76,Default,SOTA,0,0,0,,Ç-Çıkış orası!
+Dialogue: 0,0:20:01.52,0:20:03.13,Default,SOTA,0,0,0,,Pekâlâ...
+Dialogue: 0,0:20:03.13,0:20:04.23,Default,SOTA,0,0,0,,Artık iyi olmalız.
+Dialogue: 0,0:20:08.78,0:20:09.60,Default,REIKO,0,0,0,,Hey!
+Dialogue: 0,0:20:10.15,0:20:12.33,Default,REIKA,0,0,0,,N-Ne yaptığını sanıyorsun?!
+Dialogue: 0,0:20:13.98,0:20:16.03,Default,SOTA,0,0,0,,B-Bu bizim fırsatımız.
+Dialogue: 0,0:20:21.39,0:20:24.55,Italics,SOTA,0,0,0,,Ö-Öleceğimi sandım!
+Dialogue: 0,0:20:27.78,0:20:30.05,Default,SOTA,0,0,0,,Ö-Özür dilerim!
+Dialogue: 0,0:20:30.44,0:20:33.29,Default,SOTA,0,0,0,,Bir yerin incindi mi?
+Dialogue: 0,0:20:33.29,0:20:35.84,Default,SOTA,0,0,0,,Alo? Rinka-chan?
+Dialogue: 0,0:20:35.84,0:20:38.40,Default,RINKA,0,0,0,,Ah, evet. Şimdi gidiyorum.
+Dialogue: 0,0:20:38.40,0:20:40.69,Default,SOTA,0,0,0,,Tek başına iyi olacak mısın?
+Dialogue: 0,0:20:40.69,0:20:42.28,Default,RINKA,0,0,0,,İyiyim.
+Dialogue: 0,0:20:46.83,0:20:52.04,Default,SOTA,0,0,0,,Bu arada, az önce ne söyleyecekti acaba?
+Dialogue: 0,0:21:01.16,0:21:04.31,Italics,KOHARU,0,0,0,,Ne kadar düşünürsem o kadar sinirleniyorum!
+Dialogue: 0,0:21:08.70,0:21:13.47,Default,KOHARU,0,0,0,,B-Bu kötü! Kafam \Naz kalsın patlayacak!
+Dialogue: 0,0:21:13.91,0:21:16.51,Default,KOHARU,0,0,0,,Başka bir şey düşünmem gerek!
+Dialogue: 0,0:21:17.21,0:21:19.71,Default,SIGN,0,0,0,,{\b1\an7\fs24\shad0\fnArial\c&H6F7074&\3c&HF6FCFA&\fs24}Mevcut bakiye:\N  {\fs20}Birikim: 9.200 yen\N{\an8\shad0\fnArial\3c&HF6FCFA&\c&H9C5EEC&} Perili ev kazancı: 10.400 yen\N\N {\fs22}Hedefe ulaşmak için {\c&H6F7074&\3c&HF6FCFA&}8.400 yen daha gerekiyor!
+Dialogue: 0,0:21:19.15,0:21:21.99,Default,KOHARU,0,0,0,,Hâlâ biraz eksiğim var.
+Dialogue: 0,0:21:24.41,0:21:25.84,Default,KOHARU,0,0,0,,Ren-kun?
+Dialogue: 0,0:21:25.84,0:21:29.08,Default,REN,0,0,0,,{\c&H5C6077&\3c&HF9F9F9&\shad0\b1}Madoka'dan iş aradığını duydum.
+Dialogue: 0,0:21:29.08,0:21:31.68,Default,REN,0,0,0,,{\c&H5C6077&\3c&HF9F9F9&\shad0\b1}Eleman arayan bir yer biliyorum.
+Dialogue: 0,0:21:32.96,0:21:35.88,Default,KOHARU,0,0,0,,Günlük 8.800 yen mi?!
+Dialogue: 0,0:21:36.44,0:21:41.12,Default,KOHARU,0,0,0,,{\t(3608,4693,\c&H000000&\3c&H000000&\4c&H000000&}Evet! Kabul ediyorum! Peki, neresiymiş?
+Dialogue: 0,0:21:44.34,0:21:47.99,Default,SEIZAEMON,0,0,0,,Bugünkü yardımın için \Nteşekkür ederim, Koharu-chan.
+Dialogue: 0,0:21:47.99,0:21:49.82,Default,KOHARU,0,0,0,,Bugünlük beni işe aldığınız için teşekkür ederim.
+Dialogue: 0,0:21:50.45,0:21:52.60,Default,SOTA,0,0,0,,Yardımın için teşekkürler, Sato-san.
+Dialogue: 0,0:21:57.00,0:21:57.99,Default,SOTA,0,0,0,,Ne?
